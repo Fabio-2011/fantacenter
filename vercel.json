@@ -1,9 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install --no-audit --no-fund",
+  "buildCommand": "node scripts/scrape.mjs || true",
   "outputDirectory": "public",
-  "installCommand": null,
-  "buildCommand": null,
   "cleanUrls": true,
+  "crons": [
+    { "path": "/api/cron", "schedule": "30 4 * * *" }
+  ],
   "headers": [
     {
       "source": "/data/(.*)",
