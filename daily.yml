@@ -1,0 +1,51 @@
+name: Aggiorna dati fantacalcio
+
+on:
+  schedule:
+    # ogni giorno alle 04:30 UTC (05:30 inverno / 06:30 estate in Italia)
+    - cron: '30 4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fanta-data
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Installa dipendenze
+        run: npm install --no-audit --no-fund
+
+      - name: Scarica i dati
+        id: scrape
+        continue-on-error: true
+        run: npm run scrape
+
+      - name: Commit dei JSON (Vercel si ridistribuisce da solo)
+        run: |
+          git config user.name "fanta-bot"
+          git config user.email "fanta-bot@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica ai dati"
+          else
+            git commit -m "dati: aggiornamento $(date -u +%F)"
+            git push
+          fi
+
+      - name: Segnala eventuali errori dello scraper
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "Lo scraper ha avuto errori: guarda il log del passo 'Scarica i dati' e public/data/meta.json"
+          exit 1
