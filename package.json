@@ -1,0 +1,18 @@
+{
+  "name": "fanta-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scraper giornaliero fantacalcio.it -> JSON statici serviti da Vercel",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "check": "node --check scripts/scrape.mjs && node --check scripts/lib/http.mjs && node --check scripts/lib/parse.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
