@@ -10,7 +10,6 @@ export const PLAYER_RE = /\/serie-a\/squadre\/([^/?#]+)\/([^/?#]+)\/(\d+)\/?$/;
 export const TEAM_RE = /\/serie-a\/squadre\/([^/?#]+)\/?$/;
 const PCT_RE = /^(\d{1,3})\s*%$/;
 const FORMATION_RE = /^\d(?:-\d){1,4}$/;
-const KICKOFF_RE = /^\d{1,2}\/\d{1,2}\s+\d{1,2}:\d{2}$/;
 const DAYLINE_RE = /^(?:lun|mar|mer|gio|ven|sab|dom)\w*\s+\d{1,2}\s+\w+,\s*\d{1,2}:\d{2}$/i;
 
 const clean = (s) => (s ?? '').replace(/\s+/g, ' ').trim();
@@ -246,6 +245,8 @@ export function parseCalendarioGiornata(html, giornata, now = new Date()) {
   const out = [];
   const seen = new Set();
   let teams = [];
+  const TIME_RE = /(\d{1,2})\/(\d{1,2})\s+(\d{1,2}):(\d{2})\s*(.*)$/;
+  const DAY_RE = /^(?:lun|mar|mer|gio|ven|sab|dom)\w*\s+\d/i;
 
   for (let i = 0; i < tk.length; i++) {
     const k = tk[i];
@@ -261,29 +262,43 @@ export function parseCalendarioGiornata(html, giornata, now = new Date()) {
       const startYear = Number(m[2].split('-')[0]);
       const uniq = teams.filter((t, idx) => teams.findIndex((x) => x.slug === t.slug) === idx);
       const [home, away] = uniq.slice(-2);
-      const sc = /^(\d+)\s*-\s*(\d+)$/.exec(k.text);
+      const sc = /^(\d+)\s*-\s*(\d+)/.exec(k.text);
 
-      let dataOra = null;
+      // data/ora/stadio: possono stare nello stesso testo o in testi separati
+      const cands = [k.text];
+      for (let j = i + 1; j <= i + 5 && j < tk.length; j++) {
+        if (tk[j].t === 'a' && MATCH_RE.test(tk[j].href)) break;
+        if (tk[j].t === 'txt') cands.push(tk[j].text);
+      }
+      let dm = null;
       let stadio = null;
-      for (let j = i + 1; j <= i + 4 && j < tk.length; j++) {
-        if (tk[j].t === 'txt' && KICKOFF_RE.test(tk[j].text)) {
-          dataOra = tk[j].text;
-          const nx = tk[j + 1];
-          if (nx?.t === 'txt' && !KICKOFF_RE.test(nx.text)) stadio = nx.text;
-          break;
+      for (let c = 0; c < cands.length; c++) {
+        const r = TIME_RE.exec(cands[c]);
+        if (!r) continue;
+        dm = r;
+        const rest = clean(r[5]);
+        if (rest) stadio = rest;
+        else {
+          const nx = cands[c + 1];
+          if (nx && !TIME_RE.test(nx) && !/^\d+\s*-\s*\d+$/.test(nx) && !DAY_RE.test(nx)) stadio = nx;
         }
+        break;
       }
 
       let kickoff = null;
+      let orarioLocale = null;
       let stato = 'da_giocare';
-      if (dataOra) {
-        const dm = /^(\d{1,2})\/(\d{1,2})\s+(\d{1,2}):(\d{2})$/.exec(dataOra);
-        const [day, month, hh, mi] = dm.slice(1).map(Number);
-        const year = month >= 7 ? startYear : startYear + 1;
-        const ms = zonedToUtcMs(year, month, day, hh, mi);
-        kickoff = new Date(ms).toISOString();
-        if (now.getTime() >= ms + 2 * 3600_000) stato = 'finita';
-        else if (now.getTime() >= ms) stato = 'in_corso';
+      if (dm) {
+        const [day, month, hh, mi] = dm.slice(1, 5).map(Number);
+        const placeholder = day === 1 && month === 1 && hh === 1 && mi === 0; // "01/01 01:00" = data non ancora fissata
+        if (!placeholder) {
+          const year = month >= 7 ? startYear : startYear + 1;
+          const ms = zonedToUtcMs(year, month, day, hh, mi);
+          kickoff = new Date(ms).toISOString();
+          orarioLocale = `${dm[1]}/${dm[2]} ${dm[3]}:${dm[4]}`;
+          if (now.getTime() >= ms + 2 * 3600_000) stato = 'finita';
+          else if (now.getTime() >= ms) stato = 'in_corso';
+        }
       }
 
       out.push({
@@ -296,7 +311,7 @@ export function parseCalendarioGiornata(html, giornata, now = new Date()) {
         trasferta: away?.name || away?.slug || null,
         trasfertaSlug: away?.slug || null,
         kickoff,
-        orarioLocale: dataOra,
+        orarioLocale,
         stadio,
         stato,
         golCasa: sc && stato !== 'da_giocare' ? Number(sc[1]) : null,
@@ -410,4 +425,4 @@ export function detectSeasonFromQuotazioni(html) {
   const m = /\/api\/v1\/Excel\/prices\/(\d+)\/(\d+)/i.exec(html);
   const label = /Stagione\s+(\d{4}\/\d{2})/.exec(html)?.[1] || null;
   return m ? { id: Number(m[1]), modalita: Number(m[2]), label } : { id: null, modalita: 1, label };
-    }
+                                       }
