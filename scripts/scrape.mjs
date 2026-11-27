@@ -9,12 +9,12 @@ import {
   STATS_COLS,
   detectSeasonFromQuotazioni,
   parseCalendarioGiornata,
-  parseClassifica,
   parseExcelTable,
   parseFormazioni,
   parseHtmlPlayerTable,
   slugify,
 } from './lib/parse.mjs';
+import { buildRoleMap, calcolaClassifica, fetchClassificaEspn } from './lib/extra.mjs';
 
 const BASE = 'https://www.fantacalcio.it';
 const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
@@ -99,7 +99,7 @@ async function main() {
   if (stats) await save('statistiche.json', { aggiornato: now.toISOString(), ...stats });
   await sleep(DELAY_MS);
 
-  // --- calendario completo + classifica
+  // --- calendario completo
   const partite = [];
   for (let g = 1; g <= GIORNATE; g++) {
     const res = await step(`calendario giornata ${g}`, async () => {
@@ -122,11 +122,21 @@ async function main() {
     errors.push(`calendario: solo ${partite.length} partite trovate, file non sovrascritto`);
   }
 
+  // --- classifica (ESPN, con calcolo di riserva dal calendario)
   await step('classifica', async () => {
-    const html = await fetchText(`${BASE}/serie-a/calendario`);
-    const rows = parseClassifica(html);
-    if (rows.length !== 20) throw new Error(`attese 20 squadre, trovate ${rows.length}`);
-    await save('classifica.json', { aggiornato: now.toISOString(), squadre: rows });
+    const known = [...new Set(partite.flatMap((p) => [p.casaSlug, p.trasfertaSlug]).filter(Boolean))];
+    let rows;
+    let fonte = 'espn';
+    try {
+      rows = await fetchClassificaEspn(known);
+      if (rows.length !== 20) throw new Error(`attese 20 squadre, trovate ${rows.length}`);
+    } catch (e) {
+      log(`  classifica: ESPN non disponibile (${e.message}), la calcolo dal calendario`);
+      rows = calcolaClassifica(partite);
+      fonte = 'calcolata';
+      if (rows.length !== 20) throw new Error(`classifica calcolata con ${rows.length} squadre`);
+    }
+    await save('classifica.json', { aggiornato: now.toISOString(), fonte, squadre: rows });
   });
   await sleep(DELAY_MS);
 
@@ -141,6 +151,16 @@ async function main() {
   const probabilita = new Map(); // id giocatore -> {…}
   const indisponibili = [];
   if (matches) {
+    // ruoli (Classic e Mantra) presi dal listone
+    const roleSrc = listone ?? (await readOld('listone.json'));
+    const roleById = buildRoleMap(roleSrc?.righe ?? []);
+    const addRole = (p) => Object.assign(p, roleById.get(p.id) ?? { ruolo: null, ruoloMantra: null });
+    for (const m of matches) {
+      for (const f of m.formazioni) [...f.titolari, ...f.panchina].forEach(addRole);
+      for (const b of m.ballottaggi) b.giocatori.forEach(addRole);
+      for (const campo of ['squalificati', 'diffidati', 'infortunati', 'inDubbio']) m[campo].forEach(addRole);
+    }
+
     await save('formazioni.json', {
       aggiornato: now.toISOString(),
       giornata: matches[0]?.giornata ?? null,
@@ -179,6 +199,8 @@ async function main() {
             id: p.id,
             nome: p.nome,
             squadraSlug: p.squadraSlug,
+            ruolo: p.ruolo ?? null,
+            ruoloMantra: p.ruoloMantra ?? null,
             stato,
             nota: p.nota,
             matchId: m.matchId,
