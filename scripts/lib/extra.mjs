@@ -113,42 +113,74 @@ function orarioRoma(iso) {
   return `${p.day}/${p.month} ${p.hour}:${p.minute}`;
 }
 
+function rowFromEvent(ev, known) {
+  const c = ev.competitions?.[0];
+  const home = c?.competitors?.find((x) => x.homeAway === 'home');
+  const away = c?.competitors?.find((x) => x.homeAway === 'away');
+  if (!home || !away || !ev.date) return null;
+  const state = ev.status?.type?.state ?? c.status?.type?.state;
+  const stato = state === 'post' ? 'finita' : state === 'in' ? 'in_corso' : 'da_giocare';
+  const sc = (s) => {
+    if (s == null) return null;
+    const n = Number(typeof s === 'object' ? (s.value ?? s.displayValue) : s);
+    return Number.isFinite(n) ? n : null;
+  };
+  const hn = home.team?.displayName ?? home.team?.name;
+  const an = away.team?.displayName ?? away.team?.name;
+  return {
+    id: ev.id,
+    key: `${mapSlug(hn, known)}|${mapSlug(an, known)}`,
+    kickoff: new Date(ev.date).toISOString(),
+    orarioLocale: orarioRoma(ev.date),
+    stadio: c.venue?.fullName ?? null,
+    stato,
+    golCasa: stato === 'da_giocare' ? null : sc(home.score),
+    golTrasferta: stato === 'da_giocare' ? null : sc(away.score),
+  };
+}
+
 export async function fetchEspnPartite(known, startYear) {
-  const out = [];
-  const months = [];
+  const byId = new Map();
+  const add = (events) => {
+    for (const ev of events) {
+      const r = rowFromEvent(ev, known);
+      if (r) byId.set(r.id, r);
+    }
+  };
+  const getEvents = async (url) => JSON.parse(await fetchText(url, { accept: 'application/json' })).events ?? [];
+
+  // Tentativo 1: scoreboard a mesi (senza limit)
   for (let i = 0; i < 11; i++) {
     const y = startYear + (i + 7 >= 12 ? 1 : 0);
-    const m = ((i + 7) % 12) + 1; // ago..giu
-    months.push([y, m]);
-  }
-  for (const [y, m] of months) {
+    const m = ((i + 7) % 12) + 1;
     const mm = String(m).padStart(2, '0');
     const last = new Date(y, m, 0).getDate();
-    const url = `${ESPN}/site/v2/sports/soccer/ita.1/scoreboard?dates=${y}${mm}01-${y}${mm}${last}&limit=500`;
     try {
-      const json = JSON.parse(await fetchText(url, { accept: 'application/json' }));
-      for (const ev of json.events ?? []) {
-        const c = ev.competitions?.[0];
-        const home = c?.competitors?.find((x) => x.homeAway === 'home');
-        const away = c?.competitors?.find((x) => x.homeAway === 'away');
-        if (!home || !away) continue;
-        const state = ev.status?.type?.state ?? c.status?.type?.state;
-        const stato = state === 'post' ? 'finita' : state === 'in' ? 'in_corso' : 'da_giocare';
-        out.push({
-          key: `${mapSlug(home.team.displayName, known)}|${mapSlug(away.team.displayName, known)}`,
-          kickoff: new Date(ev.date).toISOString(),
-          orarioLocale: orarioRoma(ev.date),
-          stadio: c.venue?.fullName ?? null,
-          stato,
-          golCasa: stato === 'da_giocare' ? null : Number(home.score),
-          golTrasferta: stato === 'da_giocare' ? null : Number(away.score),
-        });
-      }
+      add(await getEvents(`${ESPN}/site/v2/sports/soccer/ita.1/scoreboard?dates=${y}${mm}01-${y}${mm}${last}`));
     } catch (e) {
-      console.error(`  ESPN ${y}-${mm}: ${e.message}`);
+      console.error(`  ESPN scoreboard ${y}-${mm}: ${e.message}`);
     }
-    await sleep(300);
+    await sleep(250);
   }
+
+  // Tentativo 2: calendario di ogni squadra
+  if (byId.size < 300) {
+    const st = JSON.parse(await fetchText(`${ESPN}/v2/sports/soccer/ita.1/standings`, { accept: 'application/json' }));
+    const ids = (st.children?.[0]?.standings?.entries ?? []).map((e) => e.team?.id).filter(Boolean);
+    for (const id of ids) {
+      for (const q of ['', '?fixture=true']) {
+        try {
+          add(await getEvents(`${ESPN}/site/v2/sports/soccer/ita.1/teams/${id}/schedule${q}`));
+        } catch (e) {
+          console.error(`  ESPN team ${id}${q}: ${e.message}`);
+        }
+        await sleep(200);
+      }
+    }
+  }
+
+  const out = [...byId.values()];
+  console.log(`  ESPN: ${out.length} partite scaricate`);
   if (out.length < 100) throw new Error(`ESPN: trovate solo ${out.length} partite`);
   return out;
 }
@@ -187,4 +219,4 @@ export function buildRoleMap(righe) {
     });
   }
   return map;
-  }
+            }
