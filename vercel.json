@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "npm install --no-audit --no-fund",
-  "buildCommand": "node scripts/scrape.mjs || true; node scripts/debug.mjs || true",
+  "buildCommand": "node scripts/scrape.mjs || true; node scripts/oggi.mjs || true",
   "outputDirectory": "public",
   "cleanUrls": true,
   "crons": [
