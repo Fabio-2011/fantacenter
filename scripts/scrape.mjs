@@ -170,9 +170,22 @@ async function main() {
     return list;
   });
 
-  // ruoli presi dal listone
-  const lstForRoles = listone ?? (await readOld('listone.json'));
-  const roleMap = lstForRoles?.righe?.length ? buildRoleMap(lstForRoles.righe) : new Map();
+  // ruoli: dall'Excel ufficiale del listone (colonne dei ruoli Classic e Mantra)
+  const roleMap =
+    (await step('ruoli (Excel)', async () => {
+      const buf = await fetchBuffer(`${BASE}/api/v1/Excel/prices/${season.id}/${season.modalita}`, {
+        browser: true,
+        accept: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*',
+      });
+      const t = parseExcelTable(buf);
+      const map = buildRoleMap(t.righe);
+      const ok = [...map.values()].filter((v) => v.ruolo || v.ruoloMantra).length;
+      log(`  ruoli Excel: ${ok} giocatori con ruolo; colonne: ${t.colonne.join(', ')}`);
+      if (!ok) {
+        throw new Error(`colonne ruolo non riconosciute. Colonne: ${t.colonne.join(', ')}. Prima riga: ${JSON.stringify(t.righe[0])}`);
+      }
+      return map;
+    })) ?? new Map();
   const addRole = (p) => {
     const r = roleMap.get(Number(p.id));
     p.ruolo = r?.ruolo ?? null;
