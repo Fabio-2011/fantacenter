@@ -5,14 +5,18 @@ const UA =
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function fetchRaw(url, { retries = 3, accept } = {}) {
+const CHROME_UA =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
+
+export async function fetchRaw(url, { retries = 3, accept, browser = false } = {}) {
   let lastErr;
   for (let i = 0; i <= retries; i++) {
     try {
       const res = await fetch(url, {
         headers: {
-          'user-agent': UA,
+          'user-agent': browser ? CHROME_UA : UA,
           'accept-language': 'it-IT,it;q=0.9,en;q=0.5',
+          ...(browser ? { referer: 'https://www.fantacalcio.it/quotazioni-fantacalcio' } : {}),
           ...(accept ? { accept } : {}),
         },
         redirect: 'follow',
