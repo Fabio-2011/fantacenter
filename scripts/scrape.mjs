@@ -21,6 +21,7 @@ const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'publi
 const GIORNATE = Number(process.env.GIORNATE || 38);
 const DELAY_MS = Number(process.env.DELAY_MS || 600);
 
+const IMG_V = process.env.IMG_V || '971';
 const errors = [];
 const log = (...a) => console.log(...a);
 
@@ -186,7 +187,9 @@ async function main() {
       }
       return map;
     })) ?? new Map();
+  const img = (id) => (id != null ? `https://content.fantacalcio.it/web/campioncini/${season.id}/card/${id}.png?v=${IMG_V}` : null);
   const addRole = (p) => {
+    p.immagine = img(p.id);
     const r = roleMap.get(Number(p.id));
     p.ruolo = r?.ruolo ?? null;
     p.ruoloMantra = r?.ruoloMantra ?? null;
@@ -245,6 +248,7 @@ async function main() {
             squadraSlug: p.squadraSlug,
             ruolo: p.ruolo ?? null,
             ruoloMantra: p.ruoloMantra ?? null,
+            immagine: img(p.id),
             stato,
             nota: p.nota,
             matchId: m.matchId,
@@ -287,6 +291,7 @@ async function main() {
         squadraSlug: r.squadra_slug ?? (squadraNome ? slugify(squadraNome) : null),
         ruolo: ruoli?.ruolo ?? null,
         ruoloMantra: ruoli?.ruoloMantra ?? null,
+        immagine: img(id),
         quotazioni: r,
         statistiche: id != null ? (statsById.get(id) ?? null) : null,
         probabilita: id != null ? (probabilita.get(id) ?? null) : null,
