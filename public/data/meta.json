@@ -1,0 +1,32 @@
+{
+ "aggiornato": "2026-12-09T18:17:20.049Z",
+ "stagione": {
+  "id": 21,
+  "modalita": 1,
+  "label": "2026/27"
+ },
+ "conteggi": {
+  "listone": 607,
+  "statistiche": 607,
+  "partite": 380,
+  "partiteConFormazioni": 10,
+  "indisponibili": 91
+ },
+ "fonti": {
+  "listone": "html",
+  "statistiche": "html"
+ },
+ "errori": [
+  "calendario ESPN: Fetch fallito https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings: HTTP 403",
+  "ruoli (Excel): Fetch fallito https://www.fantacalcio.it/api/v1/Excel/prices/21/1: HTTP 401"
+ ],
+ "files": [
+  "giocatori.json",
+  "listone.json",
+  "statistiche.json",
+  "calendario.json",
+  "classifica.json",
+  "formazioni.json",
+  "indisponibili.json"
+ ]
+}
