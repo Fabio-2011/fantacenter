@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-09T18:17:20.049Z",
+ "aggiornato": "2026-12-10T20:02:29.629Z",
  "giornata": 15,
- "totale": 91,
+ "totale": 95,
  "giocatori": [
   {
    "id": 6680,
@@ -400,18 +400,6 @@
    "giornata": 15
   },
   {
-   "id": 6989,
-   "nome": "Tiago Gabriel",
-   "squadraSlug": "lecce",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6989.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie fisiche, in dubbio dal 1' a Cagliari",
-   "matchId": 18101,
-   "giornata": 15
-  },
-  {
    "id": 4867,
    "nome": "Turati",
    "squadraSlug": "sassuolo",
@@ -508,6 +496,18 @@
    "giornata": 15
   },
   {
+   "id": 7068,
+   "nome": "Vitik",
+   "squadraSlug": "bologna",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7068.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "tendinopatia achillea al piede sinistro, in forte dubbio contro il Como",
+   "matchId": 18097,
+   "giornata": 15
+  },
+  {
    "id": 6629,
    "nome": "Dele-Bashiru",
    "squadraSlug": "lazio",
@@ -580,6 +580,18 @@
    "giornata": 15
   },
   {
+   "id": 2296,
+   "nome": "Mancini",
+   "squadraSlug": "roma",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "trauma distorsivo alla caviglia, in dubbio dal 1' contro la Lazio",
+   "matchId": 18100,
+   "giornata": 15
+  },
+  {
    "id": 5877,
    "nome": "Carlos Augusto",
    "squadraSlug": "inter",
@@ -628,14 +640,26 @@
    "giornata": 15
   },
   {
-   "id": 7060,
-   "nome": "Cacciamani",
-   "squadraSlug": "torino",
+   "id": 152,
+   "nome": "Zielinski",
+   "squadraSlug": "inter",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
    "stato": "infortunato",
-   "nota": "elongazione al bicipite femorale della coscia sinistra, rientro dalla metà di dicembre",
+   "nota": "fastidio al piede, da valutare contro il Torino",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
+   "id": 4871,
+   "nome": "Thuram",
+   "squadraSlug": "inter",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
+   "stato": "infortunato",
+   "nota": "problema muscolare al flessore, da valutare",
    "matchId": 18098,
    "giornata": 15
   },
@@ -647,7 +671,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7220.png?v=971",
    "stato": "infortunato",
-   "nota": "infiammazione al ginocchio, assente contro l'Inter",
+   "nota": "lussazione alla spalla, tentativo rientro da inizio gennaio",
    "matchId": 18098,
    "giornata": 15
   },
@@ -659,7 +683,19 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2169.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, da valutare convocazione nella 15a",
+   "nota": "lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, da valutare convocazione nella 16a",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
+   "id": 7060,
+   "nome": "Cacciamani",
+   "squadraSlug": "torino",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "elongazione al bicipite femorale della coscia sinistra, in dubbio convocazione per Milano",
    "matchId": 18098,
    "giornata": 15
   },
@@ -682,6 +718,18 @@
    "ruolo": null,
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7235.png?v=971",
+   "stato": "diffidato",
+   "nota": null,
+   "matchId": 18103,
+   "giornata": 15
+  },
+  {
+   "id": 6664,
+   "nome": "Delprato",
+   "squadraSlug": "parma",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6664.png?v=971",
    "stato": "diffidato",
    "nota": null,
    "matchId": 18103,
