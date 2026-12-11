@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T20:02:29.629Z",
+ "aggiornato": "2026-12-11T21:16:31.029Z",
  "giornata": 15,
  "partite": [
   {
@@ -20,7 +20,7 @@
        "id": 6462,
        "nome": "Okoye",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6462.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -29,17 +29,17 @@
        "id": 6021,
        "nome": "Abankwah",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6021.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4263,
-       "nome": "Kabasele",
+       "id": 2404,
+       "nome": "Alaba",
        "squadraSlug": "udinese",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2404.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -47,7 +47,7 @@
        "id": 6956,
        "nome": "Solet",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6956.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -56,7 +56,7 @@
        "id": 4994,
        "nome": "Vojvoda",
        "squadraSlug": "udinese",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4994.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -65,7 +65,7 @@
        "id": 5850,
        "nome": "Lovric",
        "squadraSlug": "udinese",
-       "pct": 85,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -74,26 +74,8 @@
        "id": 6680,
        "nome": "Karlstrom",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6680.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 2404,
-       "nome": "Alaba",
-       "squadraSlug": "udinese",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2404.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5555,
-       "nome": "Kamara H.",
-       "squadraSlug": "udinese",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5555.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -101,8 +83,17 @@
        "id": 6684,
        "nome": "Ekkelenkamp",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6684.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 5555,
+       "nome": "Kamara H.",
+       "squadraSlug": "udinese",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5555.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -110,8 +101,17 @@
        "id": 2766,
        "nome": "Zaniolo",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2766.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7161,
+       "nome": "Bayo V.",
+       "squadraSlug": "udinese",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7161.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -145,10 +145,19 @@
        "ruoloMantra": null
       },
       {
+       "id": 4263,
+       "nome": "Kabasele",
+       "squadraSlug": "udinese",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 6925,
        "nome": "Palma",
        "squadraSlug": "udinese",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6925.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -175,7 +184,7 @@
        "id": 7418,
        "nome": "Chakvetadze",
        "squadraSlug": "udinese",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7418.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -215,15 +224,6 @@
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7652.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
-      },
-      {
-       "id": 7161,
-       "nome": "Bayo V.",
-       "squadraSlug": "udinese",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7161.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
       }
      ]
     },
@@ -236,7 +236,7 @@
        "id": 6415,
        "nome": "Palmisani",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6415.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -245,17 +245,17 @@
        "id": 6238,
        "nome": "Oyono A.",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6238.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7467,
-       "nome": "Calvani",
+       "id": 5757,
+       "nome": "Cittadini",
        "squadraSlug": "frosinone",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7467.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5757.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -263,7 +263,7 @@
        "id": 4952,
        "nome": "Monterisi",
        "squadraSlug": "frosinone",
-       "pct": 55,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4952.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -272,7 +272,7 @@
        "id": 7469,
        "nome": "Bracaglia",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7469.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -281,7 +281,7 @@
        "id": 6917,
        "nome": "Masini",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6917.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -290,7 +290,7 @@
        "id": 7472,
        "nome": "Calò",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7472.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -299,7 +299,7 @@
        "id": 6530,
        "nome": "Ghedjemis",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6530.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -308,7 +308,7 @@
        "id": 7551,
        "nome": "Schmid",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7551.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -317,7 +317,7 @@
        "id": 5998,
        "nome": "Zerbin",
        "squadraSlug": "frosinone",
-       "pct": 55,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -326,7 +326,7 @@
        "id": 7612,
        "nome": "Bobcek",
        "squadraSlug": "frosinone",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7612.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -361,11 +361,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 5757,
-       "nome": "Cittadini",
+       "id": 7467,
+       "nome": "Calvani",
        "squadraSlug": "frosinone",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5757.png?v=971",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7467.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -418,7 +418,7 @@
        "id": 6506,
        "nome": "Fini",
        "squadraSlug": "frosinone",
-       "pct": 50,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6506.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -436,7 +436,7 @@
        "id": 7550,
        "nome": "Grillitsch",
        "squadraSlug": "frosinone",
-       "pct": 30,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7550.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -463,7 +463,7 @@
        "id": 6204,
        "nome": "Kvernadze",
        "squadraSlug": "frosinone",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -478,96 +478,7 @@
      "panchina": []
     }
    ],
-   "ballottaggi": [
-    {
-     "giocatori": [
-      {
-       "id": 2404,
-       "nome": "Alaba",
-       "squadraSlug": "udinese",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2404.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6212,
-       "nome": "Zarraga",
-       "squadraSlug": "udinese",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6212.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 4994,
-       "nome": "Vojvoda",
-       "squadraSlug": "udinese",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4994.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6925,
-       "nome": "Palma",
-       "squadraSlug": "udinese",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6925.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 4952,
-       "nome": "Monterisi",
-       "squadraSlug": "frosinone",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4952.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5757,
-       "nome": "Cittadini",
-       "squadraSlug": "frosinone",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5757.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5998,
-       "nome": "Zerbin",
-       "squadraSlug": "frosinone",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6204,
-       "nome": "Kvernadze",
-       "squadraSlug": "frosinone",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    }
-   ],
+   "ballottaggi": [],
    "squalificati": [],
    "diffidati": [
     {
@@ -645,21 +556,8 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 6204,
-     "nome": "Kvernadze",
-     "squadraSlug": "frosinone",
-     "nota": "risentimento del muscolo peroneo lungo di sinistra, in dubbio impiego a Udine",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
-   "presentazione": {
-    "Udinese": "Nei friulani mister Zanetti deve decidere se schierare Alaba nell'11 titolare, dopo averlo provato in allenamento a centrocampo con Karlstrom e Lovric a svantaggio di Zarraga. Fasce presidiate da Vojvoda e Kamara, difesa diretta da Kabasele. Avanti ancora Zaniolo da falso nove supportato da Ekkelenkamp, indisponibile Davis.",
-    "Frosinone": "Nella formazione ciociara mister Alvini si affiderà ancora a Bobcek da prima punta offensiva, pronto a subentrare poi Raimondo. Sulla sinistra d'attacco pronto Zerbin, ma Kvernadze è in ripresa dall'infortunio e punta a tornare tra i convocati. Al centro della difesa dovrebbe rivedersi Calvani dall'inizio in coppia con Monterisi."
-   }
+   "inDubbio": [],
+   "presentazione": {}
   },
   {
    "matchId": 18096,
@@ -760,7 +658,7 @@
        "id": 4896,
        "nome": "Maldini",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 75,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4896.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -879,7 +777,7 @@
        "id": 7317,
        "nome": "Trepy",
        "squadraSlug": "cagliari",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7317.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -897,7 +795,7 @@
        "id": 7547,
        "nome": "Kevin Carlos",
        "squadraSlug": "cagliari",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7547.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -958,7 +856,7 @@
        "id": 5319,
        "nome": "Sohm",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 65,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5319.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -994,7 +892,7 @@
        "id": 6904,
        "nome": "Yeboah J.",
        "squadraSlug": "venezia",
-       "pct": 80,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6904.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1003,7 +901,7 @@
        "id": 7484,
        "nome": "Adams A.",
        "squadraSlug": "venezia",
-       "pct": 60,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7484.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1159,6 +1057,28 @@
     {
      "giocatori": [
       {
+       "id": 5336,
+       "nome": "Nzola",
+       "squadraSlug": "cagliari",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7547,
+       "nome": "Kevin Carlos",
+       "squadraSlug": "cagliari",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7547.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
        "id": 6010,
        "nome": "Fazzini",
        "squadraSlug": "cagliari",
@@ -1173,28 +1093,6 @@
        "squadraSlug": "cagliari",
        "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6815.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5336,
-       "nome": "Nzola",
-       "squadraSlug": "cagliari",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7317,
-       "nome": "Trepy",
-       "squadraSlug": "cagliari",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7317.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -1247,11 +1145,33 @@
     {
      "giocatori": [
       {
-       "id": 7484,
-       "nome": "Adams A.",
+       "id": 5319,
+       "nome": "Sohm",
+       "squadraSlug": "venezia",
+       "pct": 65,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5319.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7481,
+       "nome": "Dagasso",
+       "squadraSlug": "venezia",
+       "pct": 35,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7481.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
+       "id": 6904,
+       "nome": "Yeboah J.",
        "squadraSlug": "venezia",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7484.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6904.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -1385,7 +1305,7 @@
    ],
    "presentazione": {
     "Cagliari": "Al centro della difesa sarda mister Pisacane confida di recuperare in extremis Kofler, che sta smaltendo un fastidio al ginocchio; in preallarme rimane Grandu, che giocherebbe a sinistra con lo slittamento di Obert al centro. A centrocampo ci sarà Winks a dettare i tempi di gioco con Romano e Adopo, poi ultima maglia in ballo tra Fazzini e Fadera. Squalificato Mendy, spazio per Nzola in attacco con Maldini.",
-    "Venezia": "Nell'attacco dei lagunari scalpita Adorante, forte della doppietta al Sassuolo, e contende una maglia da titolare ad Adams per far coppia con Yeboah. In mediana Busio coadiuvato da Sohm e Perez, pronto a dar manforte a gara in corso Basic. Corsie esterne occupate da Hainaut e Haps, difesa guidata da Moreno con Halhal e Jesus ai lati. In porta Stankovic."
+    "Venezia": "Nell'attacco dei lagunari scalpita Adorante, forte della doppietta al Sassuolo, e contende una maglia da titolare a Yeboah per far coppia con Adams. In mediana Busio coadiuvato da Sohm e Perez, pronto a dar manforte a gara in corso Basic. Corsie esterne occupate da Hainaut e Haps, difesa guidata da Moreno con Halhal e Jesus ai lati. In porta Stankovic."
    }
   },
   {
@@ -1424,7 +1344,7 @@
        "id": 7240,
        "nome": "Siebert",
        "squadraSlug": "lecce",
-       "pct": 90,
+       "pct": 95,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7240.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1442,7 +1362,7 @@
        "id": 4502,
        "nome": "Gallo",
        "squadraSlug": "lecce",
-       "pct": 85,
+       "pct": 90,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4502.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1534,7 +1454,7 @@
        "id": 7182,
        "nome": "Ndaba",
        "squadraSlug": "lecce",
-       "pct": 55,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7182.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1543,7 +1463,7 @@
        "id": 6883,
        "nome": "Jean",
        "squadraSlug": "lecce",
-       "pct": 25,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6883.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1694,7 +1614,7 @@
        "id": 4463,
        "nome": "Esposito Se.",
        "squadraSlug": "sassuolo",
-       "pct": 90,
+       "pct": 95,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4463.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -1716,15 +1636,6 @@
        "squadraSlug": "sassuolo",
        "pct": 5,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2127.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4867,
-       "nome": "Turati",
-       "squadraSlug": "sassuolo",
-       "pct": 1,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4867.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -1868,11 +1779,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7182,
-       "nome": "Ndaba",
+       "id": 6883,
+       "nome": "Jean",
        "squadraSlug": "lecce",
        "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7182.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6883.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -2023,6 +1934,15 @@
      "ruoloMantra": null
     },
     {
+     "id": 4867,
+     "nome": "Turati",
+     "squadraSlug": "sassuolo",
+     "nota": "problema fisico, assente a Lecce",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4867.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 6219,
      "nome": "Boloca",
      "squadraSlug": "sassuolo",
@@ -2035,7 +1955,7 @@
      "id": 6717,
      "nome": "Konè I.",
      "squadraSlug": "sassuolo",
-     "nota": "rottura di tibia e perone gamba sinistra, rientro da fine dicembre",
+     "nota": "rottura di tibia e perone gamba sinistra, rientro da inizio gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6717.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -2059,17 +1979,7 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 4867,
-     "nome": "Turati",
-     "squadraSlug": "sassuolo",
-     "nota": "problema fisico, da valutare per Lecce",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4867.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {
     "Lecce": "Nella formazione salentina mister Di Francesco deve ovviare all'assenza per squalifica di Gaspar, appare recuperabile Tiago Gabriel per essere rilanciato al centro della difesa al fianco di Siebert. Torna sulla destra Veiga dall'inizio, scontato il turno di stop. In mediana Ngom con Maleh e Coulibaly, panchina per il ristabilito Kaba. Avanti N'Dri e Monteiro a dare supporto alla punta Geubbels, pronti a subentrare poi Fatah e Stulic.",
     "Sassuolo": "Nel tridente d'attacco neroverde al rilancio Esposito dal 1' minuto con Berardi e Laurientè, è squalificato infatti Bowie. A centrocampo Bakola dovrebbe vincere la concorrenza di Sulemana per affiancare Matic e Thorstvedt. In difesa rischia Caleta-Car, ballottaggio aperto con Candè per una maglia al centro. Tra i pali ci sarà Muric."
@@ -2711,7 +2621,7 @@
      "id": 7412,
      "nome": "Milla",
      "squadraSlug": "como",
-     "nota": "problema muscolare alla gamba, da valutare contro Bologna",
+     "nota": "problema muscolare alla gamba, assente contro Bologna",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7412.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -3018,11 +2928,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 2296,
-       "nome": "Mancini",
+       "id": 4705,
+       "nome": "Balerdi",
        "squadraSlug": "roma",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+       "pct": 90,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4705.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3093,7 +3003,7 @@
        "id": 309,
        "nome": "Dybala",
        "squadraSlug": "roma",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/309.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3137,15 +3047,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 4705,
-       "nome": "Balerdi",
-       "squadraSlug": "roma",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4705.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6631,
        "nome": "Ghilardi",
        "squadraSlug": "roma",
@@ -3167,7 +3068,7 @@
        "id": 22,
        "nome": "De Roon",
        "squadraSlug": "roma",
-       "pct": 40,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/22.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3226,42 +3127,20 @@
     {
      "giocatori": [
       {
-       "id": 2296,
-       "nome": "Mancini",
-       "squadraSlug": "roma",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4705,
-       "nome": "Balerdi",
-       "squadraSlug": "roma",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4705.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
        "id": 309,
        "nome": "Dybala",
        "squadraSlug": "roma",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/309.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7556,
-       "nome": "Mora",
+       "id": 6190,
+       "nome": "Pisilli",
        "squadraSlug": "roma",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7556.png?v=971",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6190.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -3300,6 +3179,15 @@
      "ruoloMantra": null
     },
     {
+     "id": 2296,
+     "nome": "Mancini",
+     "squadraSlug": "roma",
+     "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, assente contro la Lazio",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 6986,
      "nome": "Rensch",
      "squadraSlug": "roma",
@@ -3327,20 +3215,10 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 2296,
-     "nome": "Mancini",
-     "squadraSlug": "roma",
-     "nota": "trauma distorsivo alla caviglia, in dubbio dal 1' contro la Lazio",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {
     "Lazio": "Nei biancocelesti mister Gattuso torna a disporre di Tavares e Taylor: il primo andrà a sistemarsi sulla sinistra della difesa mentre l'ex Ajax agirà da mezz'ala in un centrocampo completato da Frattesi e Belahyane. Avanti Noslin con Zaccagni e Isaksen, dalla panchina Pinamonti. Squalificato Dele-Bashiru, assenti per infortunio Marusic e Sutalo.",
-    "Roma": "In casa giallorossa attenzioni rivolte alle condizioni di Mancini, che nell'allenamento di mercoledì ha rimediato un trauma distorsivo alla caviglia ed è a rischio la sua titolarità nel derby; mister Gasperini tiene in allerta Balerdi per completare il terzetto arretrato con Hermoso e Ndicka. Indisponibile Wesley, fasce occupate da Lulli e Molina. Avanti Malen sostenuto da Soulè e Dybala, ma quest'ultimo deve guardarsi dalla concorrenza di Mora e anche da quella di Pisilli."
+    "Roma": "In casa giallorossa è assente Mancini, che nell'allenamento di mercoledì ha rimediato un trauma distorsivo alla caviglia ed è a rischio operazione; mister Gasperini tiene pronto Balerdi nel derby per completare il terzetto arretrato con Hermoso e Ndicka. Indisponibile Wesley, fasce occupate da Lulli e Molina. Avanti Malen sostenuto da Soulè e Dybala, ma quest'ultimo deve guardarsi dalla concorrenza di Mora e anche da quella di Pisilli."
    }
   },
   {
@@ -3513,6 +3391,15 @@
        "ruoloMantra": null
       },
       {
+       "id": 152,
+       "nome": "Zielinski",
+       "squadraSlug": "inter",
+       "pct": 20,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 5301,
        "nome": "Luis Henrique",
        "squadraSlug": "inter",
@@ -3527,6 +3414,15 @@
        "squadraSlug": "inter",
        "pct": 10,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7307.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 4871,
+       "nome": "Thuram",
+       "squadraSlug": "inter",
+       "pct": 25,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3936,24 +3832,6 @@
      "ruoloMantra": null
     },
     {
-     "id": 152,
-     "nome": "Zielinski",
-     "squadraSlug": "inter",
-     "nota": "fastidio al piede, da valutare contro il Torino",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
-     "id": 4871,
-     "nome": "Thuram",
-     "squadraSlug": "inter",
-     "nota": "problema muscolare al flessore, da valutare",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
      "id": 7220,
      "nome": "Belghali",
      "squadraSlug": "torino",
@@ -3974,6 +3852,24 @@
    ],
    "inDubbio": [
     {
+     "id": 152,
+     "nome": "Zielinski",
+     "squadraSlug": "inter",
+     "nota": "fascite plantare, da valutare contro il Torino",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
+     "id": 4871,
+     "nome": "Thuram",
+     "squadraSlug": "inter",
+     "nota": "problema muscolare al flessore, da valutare contro il Torino",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 7060,
      "nome": "Cacciamani",
      "squadraSlug": "torino",
@@ -3984,7 +3880,7 @@
     }
    ],
    "presentazione": {
-    "Inter": "Nei nerazzurri preoccupano le condizioni di Thuram, frenato mercoledì sera a Dortmund in Champions League da un guaio muscolare alla gamba che andrà valutato; stop anche per Zielinski a causa del riacutizzarsi del problema al piede. Mister Chivu avanti si affiderà a Pio Esposito con Lautaro Martinez, mentre a centrocampo occasione in arrivo per Stankovic e Jones dall'inizio. Infortunato Carlos Augusto, in difesa spazio per Pavard. Tra i pali dovrebbe essere scelto Provedel.",
+    "Inter": "Nei nerazzurri sospiro di sollievo sulle condizioni di Thuram, frenato mercoledì sera a Dortmund in Champions League da un fastidio muscolare alla gamba che non ha presentato però lesioni; il francese potrebbe anche in extremis strappare una convocazione, mister Chivu avanti si affiderà a Pio Esposito con Lautaro Martinez. Stop anche per Zielinski a causa del riacutizzarsi del problema al piede, a centrocampo occasione in arrivo per Stankovic e Jones dall'inizio. Infortunato Carlos Augusto, in difesa spazio per Pavard. Tra i pali dovrebbe essere scelto Provedel.",
     "Torino": "Nei granata mister Abate dovrebbe affidarsi la guida della difesa al ristabilito Ismajli con ai lati Coco e Comuzzo. Metronomo di centrocampo sarà Mandragora coadiuvato da Vlasic e Casadei, mentre le fasce saranno occupate da Fortini e Patterson. In attacco rinnovata fiducia a Simeone e Adams, ma scalpitano Pellegri e Zapata che sono ben subentrati nel turno precedente a Genova. Da valutare infine la possibile convocazione di Cacciamani, che corre verso il recupero dall'infortunio."
    }
   },
@@ -4359,17 +4255,8 @@
        "id": 7410,
        "nome": "Viery",
        "squadraSlug": "fiorentina",
-       "pct": 40,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6827,
-       "nome": "Njie",
-       "squadraSlug": "fiorentina",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4377,7 +4264,7 @@
        "id": 4465,
        "nome": "Fagioli",
        "squadraSlug": "fiorentina",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4465.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4392,10 +4279,19 @@
        "ruoloMantra": null
       },
       {
+       "id": 6827,
+       "nome": "Njie",
+       "squadraSlug": "fiorentina",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 7623,
        "nome": "Gnonto",
        "squadraSlug": "fiorentina",
-       "pct": 55,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7623.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4600,20 +4496,10 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 7410,
-     "nome": "Viery",
-     "squadraSlug": "fiorentina",
-     "nota": "lesione del capo lungo del bicipite femorale della coscia sinistra, in dubbio contro il Parma",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {
     "Parma": "Nei ducali mister Gilardino orfano dello squalificato Fabbian e dell'infortunato Britschgi, a centrocampo cerca allora posto Bernabè dal 1' mentre sulla fascia verrà adattato Delprato con l'inserimento nel terzetto di difesa di Ndiaye. Avanti possibile conferma del tandem Elphege-Lontani, nel caso dalla panchina Tourè e il ristabilito Romero.",
-    "Fiorentina": "Nella Viola mister Vanoli potrebbe continuare a schierare il centrocampo a tre con Brescianini e Ndour ai lati del regista Oulai, nel caso nuova esclusione dai titolari per Fagioli. Avanti Goncalves e Mastantuono a innescare la punta Pellegrino, dalla panchina Njie e Beto. Recuperabile Viery per la difesa, ma il tecnico dovrebbe dare fiducia a Ranieri dal 1' minuto."
+    "Fiorentina": "Nella Viola mister Vanoli potrebbe continuare a schierare il centrocampo a tre con Brescianini e Ndour ai lati del regista Oulai, nel caso nuova esclusione dai titolari per Fagioli. Avanti Goncalves e Mastantuono a innescare la punta Pellegrino, dalla panchina Njie e Beto. Recuperato Viery per la difesa, ma il tecnico dovrebbe dare fiducia a Ranieri dal 1' minuto."
    }
   },
   {
@@ -4643,7 +4529,7 @@
        "id": 2816,
        "nome": "Di Lorenzo",
        "squadraSlug": "napoli",
-       "pct": 80,
+       "pct": 85,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4661,7 +4547,7 @@
        "id": 6202,
        "nome": "Beukema",
        "squadraSlug": "napoli",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6202.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4676,20 +4562,20 @@
        "ruoloMantra": null
       },
       {
-       "id": 2517,
-       "nome": "De Bruyne",
+       "id": 4220,
+       "nome": "Zambo Anguissa",
        "squadraSlug": "napoli",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 5131,
-       "nome": "Gilmour",
+       "id": 2517,
+       "nome": "De Bruyne",
        "squadraSlug": "napoli",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5131.png?v=971",
+       "pct": 75,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4715,7 +4601,7 @@
        "id": 6052,
        "nome": "Hojlund",
        "squadraSlug": "napoli",
-       "pct": 80,
+       "pct": 85,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6052.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4753,7 +4639,7 @@
        "id": 5840,
        "nome": "Olivera",
        "squadraSlug": "napoli",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5840.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4771,7 +4657,7 @@
        "id": 4664,
        "nome": "Badiashile",
        "squadraSlug": "napoli",
-       "pct": 40,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4664.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4780,17 +4666,17 @@
        "id": 6809,
        "nome": "Marianucci",
        "squadraSlug": "napoli",
-       "pct": 25,
+       "pct": 20,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4220,
-       "nome": "Zambo Anguissa",
+       "id": 5131,
+       "nome": "Gilmour",
        "squadraSlug": "napoli",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5131.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4825,7 +4711,7 @@
        "id": 6215,
        "nome": "Lucca",
        "squadraSlug": "napoli",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4868,7 +4754,7 @@
        "id": 5022,
        "nome": "Pavlovic",
        "squadraSlug": "milan",
-       "pct": 70,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5022.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4886,7 +4772,7 @@
        "id": 5295,
        "nome": "Musah",
        "squadraSlug": "milan",
-       "pct": 90,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5295.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4904,17 +4790,8 @@
        "id": 6496,
        "nome": "Bartesaghi",
        "squadraSlug": "milan",
-       "pct": 90,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6496.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6618,
-       "nome": "Cissè A.",
-       "squadraSlug": "milan",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6618.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4924,6 +4801,15 @@
        "squadraSlug": "milan",
        "pct": 90,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2423.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6618,
+       "nome": "Cissè A.",
+       "squadraSlug": "milan",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6618.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -5036,17 +4922,17 @@
        "id": 6202,
        "nome": "Beukema",
        "squadraSlug": "napoli",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6202.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6638,
-       "nome": "Marin R.",
+       "id": 4664,
+       "nome": "Badiashile",
        "squadraSlug": "napoli",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4664.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -5054,43 +4940,21 @@
     },
     {
      "giocatori": [
-      {
-       "id": 5131,
-       "nome": "Gilmour",
-       "squadraSlug": "napoli",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5131.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4287,
-       "nome": "Lobotka",
-       "squadraSlug": "napoli",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4287.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 2517,
-       "nome": "De Bruyne",
-       "squadraSlug": "napoli",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
       {
        "id": 4220,
        "nome": "Zambo Anguissa",
        "squadraSlug": "napoli",
-       "pct": 40,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 5131,
+       "nome": "Gilmour",
+       "squadraSlug": "napoli",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5131.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -5113,6 +4977,28 @@
        "squadraSlug": "milan",
        "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4751.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
+       "id": 6496,
+       "nome": "Bartesaghi",
+       "squadraSlug": "milan",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6496.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 5273,
+       "nome": "Estupinan",
+       "squadraSlug": "milan",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5273.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -5148,7 +5034,7 @@
      "id": 572,
      "nome": "Meret",
      "squadraSlug": "napoli",
-     "nota": "frattura della quinta vertebra lombare, ipotesi rientro da gennaio",
+     "nota": "frattura della quinta vertebra lombare, ipotesi rientro da fine gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/572.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -5157,7 +5043,7 @@
      "id": 2724,
      "nome": "Buongiorno",
      "squadraSlug": "napoli",
-     "nota": "problema al menisco del ginocchio destro, rientro da fine dicembre",
+     "nota": "problema al menisco del ginocchio destro, rientro dalla prima metà di gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2724.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -5175,7 +5061,7 @@
      "id": 6831,
      "nome": "Neres",
      "squadraSlug": "napoli",
-     "nota": "problema fisico, assente contro il Milan",
+     "nota": "problema fisico, rientro dalla seconda metà di dicembre",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -5184,7 +5070,7 @@
      "id": 2815,
      "nome": "Terracciano",
      "squadraSlug": "milan",
-     "nota": "noie fisiche, da valutare contro Napoli",
+     "nota": "problema alla spalla, rientro da gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2815.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -5247,8 +5133,8 @@
     }
    ],
    "presentazione": {
-    "Napoli": "Nel tridente azzurro mister Allegri si affiderà a Politano e Lang ai lati della punta Hojlund, infortunato invece Neres. Recuperabili Alisson Santos e Lobotka, quest'ultimo contende il posto in regia a Gilmour. Torna dall'inizio il ristabilito De Bruyne in mediana, difesa diretta da Rrahmani. Tra i pali ci sarà Milinkovic-Savic, indisponibile Meret.",
-    "Milan": "Rossoneri impegnati in serata nella sfida di Europa League, solo da venerdì al via la preparazione verso il match di campionato in programma domenica sera al Maradona di Napoli. Da valutare invece le condizioni di un acciaccato Gila, indisponibile invece Rabiot."
+    "Napoli": "Nel tridente azzurro mister Allegri si affiderà a Politano e Lang ai lati della punta Hojlund, infortunato invece Neres. Recuperabili Alisson Santos e Lobotka, ma in regia può essere scelto De Bruyne con ai lati McTominay e Anguissa. Difesa diretta da Rrahmani, cerca rilancio in campionato poi Badiashile che contende una maglia a Beukema. Tra i pali ci sarà Milinkovic-Savic, indisponibile Meret.",
+    "Milan": "Nei rossoneri è da valutare un acciaccato Gila, condizionato da un'infiammazione al tendine rotuleo; mister Amorim tiene in allerta Tomori per completare il terzetto di difesa con De Winter e il ristabilito Pavlovic. Indisponibile invece Rabiot, a centrocampo Musah con Modric più avanzati Pulisic e Cissè (insidiato però da Hutchinson per una maglia da titolare) alle spalle della punta Ramos. Corsie esterne presidiate da Moreira e Bartesaghi."
    }
   },
   {
@@ -5314,7 +5200,7 @@
        "id": 1850,
        "nome": "Kessiè",
        "squadraSlug": "atalanta",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5421,6 +5307,15 @@
        "ruoloMantra": null
       },
       {
+       "id": 4364,
+       "nome": "Gaetano",
+       "squadraSlug": "atalanta",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4364.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 2077,
        "nome": "Pasalic",
        "squadraSlug": "atalanta",
@@ -5444,15 +5339,6 @@
        "squadraSlug": "atalanta",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6844.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4364,
-       "nome": "Gaetano",
-       "squadraSlug": "atalanta",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4364.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -5604,7 +5490,7 @@
        "id": 6977,
        "nome": "Otoa",
        "squadraSlug": "genoa",
-       "pct": 40,
+       "pct": 15,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6977.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5613,7 +5499,7 @@
        "id": 791,
        "nome": "Sabelli",
        "squadraSlug": "genoa",
-       "pct": 25,
+       "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/791.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5622,7 +5508,7 @@
        "id": 5742,
        "nome": "Drameh",
        "squadraSlug": "genoa",
-       "pct": 20,
+       "pct": 25,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5742.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5631,7 +5517,7 @@
        "id": 7413,
        "nome": "Puczka",
        "squadraSlug": "genoa",
-       "pct": 40,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7413.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5640,7 +5526,7 @@
        "id": 7390,
        "nome": "Doucouré M.",
        "squadraSlug": "genoa",
-       "pct": 10,
+       "pct": 20,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7390.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5685,7 +5571,7 @@
        "id": 5823,
        "nome": "Baldanzi",
        "squadraSlug": "genoa",
-       "pct": 25,
+       "pct": 15,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5734,17 +5620,17 @@
        "id": 1850,
        "nome": "Kessiè",
        "squadraSlug": "atalanta",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 2077,
-       "nome": "Pasalic",
+       "id": 4364,
+       "nome": "Gaetano",
        "squadraSlug": "atalanta",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2077.png?v=971",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4364.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -5806,11 +5692,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 6977,
-       "nome": "Otoa",
+       "id": 7413,
+       "nome": "Puczka",
        "squadraSlug": "genoa",
        "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6977.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7413.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -5881,14 +5767,14 @@
      "id": 5823,
      "nome": "Baldanzi",
      "squadraSlug": "genoa",
-     "nota": "noie fisiche, da valutare contro Atalanta",
+     "nota": "noie muscolari al polpaccio, da valutare contro Atalanta",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
     }
    ],
    "presentazione": {
-    "Atalanta": "La Dea impegnata in serata nella sfida di Conference League, solo da venerdì al via la preparazione verso il match di campionato in programma lunedì tra le mura amiche contro il Genoa. Da valutare le condizioni di un acciaccato Kessiè che proverà a recuperare in extremis, indisponibili Raspadori, Carnesecchi e Hien.",
+    "Atalanta": "Nella Dea appare recuperabile Kessiè che proverà a scendere in campo dal 1', in alternativa a centrocampo scalda i motori Gaetano per far coppia con Ederson. Avanti Krstovic sostenuto da De Ketelaere e dalle ali Elmas e Zalewski. Difesa guidata da Kristensen dinanzi la porta di Sportiello. Indisponibili Raspadori, Carnesecchi e Hien.",
     "Genoa": "Nel Grifone mister De Rossi dovrebbe confermare Sow in mezzo al campo coadiuvato da Traorè e Frendrup, fasce poi presidiate da Ellertsson e Mitaj. Davanti Osmajic sostenuto da Messias, dalla panchina El Shaarawy e Vitinha. Terzetto di difesa guidato da Marcandalli, complice l'assenza per infortunio di Ostigard."
    }
   },
@@ -6141,20 +6027,20 @@
        "ruoloMantra": null
       },
       {
-       "id": 6659,
-       "nome": "Lucchesi",
+       "id": 4925,
+       "nome": "Carboni A.",
        "squadraSlug": "monza",
-       "pct": 70,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
+       "pct": 80,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4925.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 5838,
-       "nome": "Birindelli",
+       "id": 7146,
+       "nome": "Tourè I.",
        "squadraSlug": "monza",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5838.png?v=971",
+       "pct": 90,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7146.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -6251,19 +6137,10 @@
        "ruoloMantra": null
       },
       {
-       "id": 4925,
-       "nome": "Carboni A.",
-       "squadraSlug": "monza",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4925.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 5399,
        "nome": "Antov",
        "squadraSlug": "monza",
-       "pct": 10,
+       "pct": 15,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5399.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -6283,15 +6160,6 @@
        "squadraSlug": "monza",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7574.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7146,
-       "nome": "Tourè I.",
-       "squadraSlug": "monza",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7146.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -6326,8 +6194,17 @@
        "id": 6593,
        "nome": "Akinsanmiro",
        "squadraSlug": "monza",
-       "pct": 10,
+       "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6593.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6592,
+       "nome": "Forson O.",
+       "squadraSlug": "monza",
+       "pct": 10,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6592.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -6406,28 +6283,6 @@
        "squadraSlug": "juventus",
        "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5520.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5838,
-       "nome": "Birindelli",
-       "squadraSlug": "monza",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5838.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7146,
-       "nome": "Tourè I.",
-       "squadraSlug": "monza",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7146.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -6547,6 +6402,24 @@
      "ruoloMantra": null
     },
     {
+     "id": 6659,
+     "nome": "Lucchesi",
+     "squadraSlug": "monza",
+     "nota": "infiammazione al ginocchio, da valutare contro la Juve",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
+     "id": 5838,
+     "nome": "Birindelli",
+     "squadraSlug": "monza",
+     "nota": "problema alla caviglia, assente contro la Juve",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5838.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 6145,
      "nome": "Ngonge",
      "squadraSlug": "monza",
@@ -6557,15 +6430,6 @@
     }
    ],
    "inDubbio": [
-    {
-     "id": 5838,
-     "nome": "Birindelli",
-     "squadraSlug": "monza",
-     "nota": "noie fisiche, in dubbio dal 1' contro la Juve",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5838.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
     {
      "id": 6593,
      "nome": "Akinsanmiro",
@@ -6586,8 +6450,8 @@
     }
    ],
    "presentazione": {
-    "Juventus": "Bianconeri impegnati in serata nella sfida di Europa League, solo da venerdì al via la preparazione verso il match di campionato in programma lunedì sera tra le mura amiche contro il Monza. Recuperati Woltemade e Koopmeiners, assente per squalifica invece Kolo Muani.",
-    "Monza": "Campanello d'allarme in casa brianzola, infatti Varela nei giorni scorsi in allenamento ha lamentato un lieve fastidio muscolare e le sue condizioni vengono monitorate dallo staff medico; mister Juric tiene in allerta Cutrone da prima punta in caso di assenza del portoghese. Non al meglio neppure Birindelli, a rischio forfait e pronto Tourè a farne le veci sulla fascia destra. In difesa conferma per Ziolkowski con Koaudio e Lucchesi dinanzi i pali di Thiam."
+    "Juventus": "Nei bianconeri sono pienamente recuperati Woltemade e Koopmeiners, che si candidano per partire titolari: l'olandese in mezzo al campo mentre il tedesco in avanti sarà sostenuto da Conceicao e Alajbegovic. Sarà invece ancora assente per squalifica Kolo Muani. Difesa diretta da Bremer dinanzi la porta di Vicario.",
+    "Monza": "Campanello d'allarme in casa brianzola, infatti Varela nei giorni scorsi in allenamento ha lamentato un lieve fastidio muscolare e le sue condizioni vengono monitorate dallo staff medico; mister Juric tiene in allerta Cutrone da prima punta in caso di assenza del portoghese. Infortunato Birindelli, pronto Tourè a farne le veci sulla fascia destra. In difesa conferma per Ziolkowski con Koaudio e Carboni, non al meglio neppure Lucchesi."
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-10T20:02:29.629Z",
+ "aggiornato": "2026-12-11T21:16:31.029Z",
  "giornata": 15,
- "totale": 95,
+ "totale": 94,
  "giocatori": [
   {
    "id": 6680,
@@ -96,18 +96,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7610.png?v=971",
    "stato": "infortunato",
    "nota": "problema muscolare al bicipite femorale destro, rientro metà dicembre",
-   "matchId": 18104,
-   "giornata": 15
-  },
-  {
-   "id": 6204,
-   "nome": "Kvernadze",
-   "squadraSlug": "frosinone",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "risentimento del muscolo peroneo lungo di sinistra, in dubbio impiego a Udine",
    "matchId": 18104,
    "giornata": 15
   },
@@ -352,6 +340,18 @@
    "giornata": 15
   },
   {
+   "id": 4867,
+   "nome": "Turati",
+   "squadraSlug": "sassuolo",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4867.png?v=971",
+   "stato": "infortunato",
+   "nota": "problema fisico, assente a Lecce",
+   "matchId": 18101,
+   "giornata": 15
+  },
+  {
    "id": 6219,
    "nome": "Boloca",
    "squadraSlug": "sassuolo",
@@ -371,7 +371,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6717.png?v=971",
    "stato": "infortunato",
-   "nota": "rottura di tibia e perone gamba sinistra, rientro da fine dicembre",
+   "nota": "rottura di tibia e perone gamba sinistra, rientro da inizio gennaio",
    "matchId": 18101,
    "giornata": 15
   },
@@ -400,18 +400,6 @@
    "giornata": 15
   },
   {
-   "id": 4867,
-   "nome": "Turati",
-   "squadraSlug": "sassuolo",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4867.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "problema fisico, da valutare per Lecce",
-   "matchId": 18101,
-   "giornata": 15
-  },
-  {
    "id": 5298,
    "nome": "Pobega",
    "squadraSlug": "bologna",
@@ -431,7 +419,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7412.png?v=971",
    "stato": "infortunato",
-   "nota": "problema muscolare alla gamba, da valutare contro Bologna",
+   "nota": "problema muscolare alla gamba, assente contro Bologna",
    "matchId": 18097,
    "giornata": 15
   },
@@ -544,6 +532,18 @@
    "giornata": 15
   },
   {
+   "id": 2296,
+   "nome": "Mancini",
+   "squadraSlug": "roma",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+   "stato": "infortunato",
+   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, assente contro la Lazio",
+   "matchId": 18100,
+   "giornata": 15
+  },
+  {
    "id": 6986,
    "nome": "Rensch",
    "squadraSlug": "roma",
@@ -576,18 +576,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/530.png?v=971",
    "stato": "infortunato",
    "nota": "lesione di alto grado in corrispondenza della giunzione muscolo - tendinea distale del muscolo semitendinoso della coscia destra, rientro dalla fine di dicembre",
-   "matchId": 18100,
-   "giornata": 15
-  },
-  {
-   "id": 2296,
-   "nome": "Mancini",
-   "squadraSlug": "roma",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "trauma distorsivo alla caviglia, in dubbio dal 1' contro la Lazio",
    "matchId": 18100,
    "giornata": 15
   },
@@ -640,30 +628,6 @@
    "giornata": 15
   },
   {
-   "id": 152,
-   "nome": "Zielinski",
-   "squadraSlug": "inter",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
-   "stato": "infortunato",
-   "nota": "fastidio al piede, da valutare contro il Torino",
-   "matchId": 18098,
-   "giornata": 15
-  },
-  {
-   "id": 4871,
-   "nome": "Thuram",
-   "squadraSlug": "inter",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema muscolare al flessore, da valutare",
-   "matchId": 18098,
-   "giornata": 15
-  },
-  {
    "id": 7220,
    "nome": "Belghali",
    "squadraSlug": "torino",
@@ -684,6 +648,30 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2169.png?v=971",
    "stato": "infortunato",
    "nota": "lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, da valutare convocazione nella 16a",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
+   "id": 152,
+   "nome": "Zielinski",
+   "squadraSlug": "inter",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "fascite plantare, da valutare contro il Torino",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
+   "id": 4871,
+   "nome": "Thuram",
+   "squadraSlug": "inter",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "problema muscolare al flessore, da valutare contro il Torino",
    "matchId": 18098,
    "giornata": 15
   },
@@ -784,18 +772,6 @@
    "giornata": 15
   },
   {
-   "id": 7410,
-   "nome": "Viery",
-   "squadraSlug": "fiorentina",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "lesione del capo lungo del bicipite femorale della coscia sinistra, in dubbio contro il Parma",
-   "matchId": 18103,
-   "giornata": 15
-  },
-  {
    "id": 572,
    "nome": "Meret",
    "squadraSlug": "napoli",
@@ -803,7 +779,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/572.png?v=971",
    "stato": "infortunato",
-   "nota": "frattura della quinta vertebra lombare, ipotesi rientro da gennaio",
+   "nota": "frattura della quinta vertebra lombare, ipotesi rientro da fine gennaio",
    "matchId": 18102,
    "giornata": 15
   },
@@ -815,7 +791,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2724.png?v=971",
    "stato": "infortunato",
-   "nota": "problema al menisco del ginocchio destro, rientro da fine dicembre",
+   "nota": "problema al menisco del ginocchio destro, rientro dalla prima metà di gennaio",
    "matchId": 18102,
    "giornata": 15
   },
@@ -839,7 +815,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
    "stato": "infortunato",
-   "nota": "problema fisico, assente contro il Milan",
+   "nota": "problema fisico, rientro dalla seconda metà di dicembre",
    "matchId": 18102,
    "giornata": 15
   },
@@ -851,7 +827,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2815.png?v=971",
    "stato": "infortunato",
-   "nota": "noie fisiche, da valutare contro Napoli",
+   "nota": "problema alla spalla, rientro da gennaio",
    "matchId": 18102,
    "giornata": 15
   },
@@ -1007,7 +983,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
    "stato": "in_dubbio",
-   "nota": "noie fisiche, da valutare contro Atalanta",
+   "nota": "noie muscolari al polpaccio, da valutare contro Atalanta",
    "matchId": 18095,
    "giornata": 15
   },
@@ -1096,14 +1072,14 @@
    "giornata": 15
   },
   {
-   "id": 6145,
-   "nome": "Ngonge",
+   "id": 6659,
+   "nome": "Lucchesi",
    "squadraSlug": "monza",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6145.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
    "stato": "infortunato",
-   "nota": "noie fisiche, assente contro la Juve",
+   "nota": "infiammazione al ginocchio, da valutare contro la Juve",
    "matchId": 18099,
    "giornata": 15
   },
@@ -1114,8 +1090,20 @@
    "ruolo": null,
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5838.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie fisiche, in dubbio dal 1' contro la Juve",
+   "stato": "infortunato",
+   "nota": "problema alla caviglia, assente contro la Juve",
+   "matchId": 18099,
+   "giornata": 15
+  },
+  {
+   "id": 6145,
+   "nome": "Ngonge",
+   "squadraSlug": "monza",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6145.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie fisiche, assente contro la Juve",
    "matchId": 18099,
    "giornata": 15
   },
