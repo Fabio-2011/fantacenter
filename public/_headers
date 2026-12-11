@@ -1,0 +1,4 @@
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=0, s-maxage=300, must-revalidate
+  Content-Type: application/json; charset=utf-8
