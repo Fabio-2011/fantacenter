@@ -1,11 +1,10 @@
-// JSON live delle partite di oggi (Serie A) -> https://fantacenter.vercel.app/api/oggi
-// Legge ESPN ad ogni richiesta (cache 30 secondi) e restituisce lo stesso formato di /data/oggi.json
+// JSON live delle partite di oggi (Serie A) -> /api/oggi
 const E = 'https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard';
 const rome = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome' }).format(d);
 const ora = (d) =>
   new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d);
 
-export default async function handler(req, res) {
+export default async function handler() {
   const now = new Date();
   const oggi = rome(now);
   const eventi = new Map();
@@ -48,7 +47,15 @@ export default async function handler(req, res) {
     })
     .sort((a, b) => a.kickoff.localeCompare(b.kickoff));
 
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Cache-Control', 'public, s-maxage=30, stale-while-revalidate=30');
-  res.status(200).json({ aggiornato: now.toISOString(), giorno: oggi, totale: partite.length, errori, partite });
-          }
+  return new Response(
+    JSON.stringify({ aggiornato: now.toISOString(), giorno: oggi, totale: partite.length, errori, partite }),
+    {
+      status: 200,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Access-Control-Allow-Origin': '*',
+        'Cache-Control': 'public, max-age=30',
+      },
+    }
+  );
+    }
