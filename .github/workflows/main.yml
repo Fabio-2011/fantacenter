@@ -2,8 +2,10 @@ name: Aggiorna Dati Fantacalcio
 
 on:
   schedule:
-    # ogni 25 minuti, dalle 09:00 alle 23:59 ora italiana (in inverno) = 08-22 UTC
-    - cron: '*/25 8-22 * * *'
+    # Circa ogni 25 minuti, 24 ore su 24 (orari UTC: nessun problema con ora legale/solare).
+    # Il cron non sa fare "ogni 25 minuti" esatti: ogni ora scatta ai minuti 07, 32 e 57
+    # (distanze 25, 25 e 10 minuti). Evito il minuto :00 perche' GitHub e' piu' lento allo scoccare dell'ora.
+    - cron: '7,32,57 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +31,8 @@ jobs:
       - name: Installa dipendenze
         run: npm install --no-audit --no-fund
 
+      # listone, statistiche, calendario, classifica, formazioni, indisponibili
+      # (oggi.json qui e' solo lo snapshot di riserva: quello "vero" lo genera il Worker)
       - name: Genera JSON
         run: |
           node scripts/scrape.mjs || true
@@ -44,6 +48,9 @@ jobs:
             echo "Nessun dato cambiato: niente da pubblicare"
           else
             git commit -m "Aggiornamento automatico JSON"
-            git pull --rebase
-            git push
+            for i in 1 2 3; do
+              git pull --rebase && git push && exit 0
+              sleep 5
+            done
+            exit 1
           fi
