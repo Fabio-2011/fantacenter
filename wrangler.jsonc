@@ -4,6 +4,9 @@
   "compatibility_date": "2026-12-08",
   "assets": {
     "directory": "./public",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
+    // Senza questa riga Cloudflare serve direttamente il vecchio public/data/oggi.json
+    // e il Worker non viene mai eseguito per quel file.
+    "run_worker_first": ["/data/oggi.json", "/api/*"]
   }
 }
