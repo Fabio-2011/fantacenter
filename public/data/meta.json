@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T21:16:31.029Z",
+ "aggiornato": "2026-12-13T08:18:39.302Z",
  "stagione": {
   "id": 21,
   "modalita": 1,
@@ -10,14 +10,13 @@
   "statistiche": 607,
   "partite": 380,
   "partiteConFormazioni": 10,
-  "indisponibili": 94
+  "indisponibili": 92
  },
  "fonti": {
   "listone": "html",
   "statistiche": "html"
  },
  "errori": [
-  "calendario ESPN: Fetch fallito https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings: HTTP 403",
   "ruoli (Excel): Fetch fallito https://www.fantacalcio.it/api/v1/Excel/prices/21/1: HTTP 401"
  ],
  "files": [

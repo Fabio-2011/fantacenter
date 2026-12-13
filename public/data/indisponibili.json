@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-11T21:16:31.029Z",
+ "aggiornato": "2026-12-13T08:18:39.302Z",
  "giornata": 15,
- "totale": 94,
+ "totale": 92,
  "giocatori": [
   {
    "id": 6680,
@@ -232,18 +232,6 @@
    "giornata": 15
   },
   {
-   "id": 7532,
-   "nome": "Kofler",
-   "squadraSlug": "cagliari",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7532.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "sovraccarico post-traumatico al ginocchio destro, in dubbio dal 1' contro il Venezia",
-   "matchId": 18096,
-   "giornata": 15
-  },
-  {
    "id": 6632,
    "nome": "Gaspar K.",
    "squadraSlug": "lecce",
@@ -448,14 +436,14 @@
    "giornata": 15
   },
   {
-   "id": 7533,
-   "nome": "Happonen",
+   "id": 7068,
+   "nome": "Vitik",
    "squadraSlug": "bologna",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7533.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7068.png?v=971",
    "stato": "infortunato",
-   "nota": "trauma distorsivo del quinto dito della mano sinistra, rientro dalla metà di dicembre",
+   "nota": "tendinopatia achillea al piede sinistro, assente contro il Como",
    "matchId": 18097,
    "giornata": 15
   },
@@ -484,18 +472,6 @@
    "giornata": 15
   },
   {
-   "id": 7068,
-   "nome": "Vitik",
-   "squadraSlug": "bologna",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7068.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "tendinopatia achillea al piede sinistro, in forte dubbio contro il Como",
-   "matchId": 18097,
-   "giornata": 15
-  },
-  {
    "id": 6629,
    "nome": "Dele-Bashiru",
    "squadraSlug": "lazio",
@@ -508,14 +484,14 @@
    "giornata": 15
   },
   {
-   "id": 2188,
-   "nome": "Marusic",
+   "id": 5620,
+   "nome": "Tavares N.",
    "squadraSlug": "lazio",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2188.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema muscolare alla gamba, rientro da inizio gennaio",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5620.png?v=971",
+   "stato": "diffidato",
+   "nota": null,
    "matchId": 18100,
    "giornata": 15
   },
@@ -628,6 +604,30 @@
    "giornata": 15
   },
   {
+   "id": 152,
+   "nome": "Zielinski",
+   "squadraSlug": "inter",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
+   "stato": "infortunato",
+   "nota": "fascite plantare, da valutare contro il Torino",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
+   "id": 7060,
+   "nome": "Cacciamani",
+   "squadraSlug": "torino",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
+   "stato": "infortunato",
+   "nota": "elongazione al bicipite femorale della coscia sinistra, da valutare convocazione nella 16a giornata",
+   "matchId": 18098,
+   "giornata": 15
+  },
+  {
    "id": 7220,
    "nome": "Belghali",
    "squadraSlug": "torino",
@@ -652,18 +652,6 @@
    "giornata": 15
   },
   {
-   "id": 152,
-   "nome": "Zielinski",
-   "squadraSlug": "inter",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "fascite plantare, da valutare contro il Torino",
-   "matchId": 18098,
-   "giornata": 15
-  },
-  {
    "id": 4871,
    "nome": "Thuram",
    "squadraSlug": "inter",
@@ -672,18 +660,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
    "stato": "in_dubbio",
    "nota": "problema muscolare al flessore, da valutare contro il Torino",
-   "matchId": 18098,
-   "giornata": 15
-  },
-  {
-   "id": 7060,
-   "nome": "Cacciamani",
-   "squadraSlug": "torino",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "elongazione al bicipite femorale della coscia sinistra, in dubbio convocazione per Milano",
    "matchId": 18098,
    "giornata": 15
   },
@@ -724,14 +700,14 @@
    "giornata": 15
   },
   {
-   "id": 7255,
-   "nome": "Britschgi",
+   "id": 4137,
+   "nome": "Diego Carlos",
    "squadraSlug": "parma",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4137.png?v=971",
    "stato": "infortunato",
-   "nota": "distrazione di basso grado al flessore della coscia destra, rientro dalla seconda metà di dicembre",
+   "nota": "risentimento muscolare alla gamba sinistra, assente contro la Fiorentina",
    "matchId": 18103,
    "giornata": 15
   },
@@ -844,6 +820,18 @@
    "giornata": 15
   },
   {
+   "id": 5273,
+   "nome": "Estupinan",
+   "squadraSlug": "milan",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5273.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie fisiche, assente a Napoli",
+   "matchId": 18102,
+   "giornata": 15
+  },
+  {
    "id": 4892,
    "nome": "Saelemaekers",
    "squadraSlug": "milan",
@@ -863,7 +851,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4199.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione muscolare al flessore, da valutare convocazione contro il Napoli",
+   "nota": "lesione muscolare al flessore, da valutare convocazione nella 16a giornata",
    "matchId": 18102,
    "giornata": 15
   },
@@ -972,18 +960,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4923.png?v=971",
    "stato": "infortunato",
    "nota": "lesione del legamento crociato anteriore del ginocchio destro, stagione finita",
-   "matchId": 18095,
-   "giornata": 15
-  },
-  {
-   "id": 5823,
-   "nome": "Baldanzi",
-   "squadraSlug": "genoa",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie muscolari al polpaccio, da valutare contro Atalanta",
    "matchId": 18095,
    "giornata": 15
   },
