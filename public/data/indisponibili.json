@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-13T08:18:39.302Z",
+ "aggiornato": "2026-12-14T00:02:22.116Z",
  "giornata": 15,
- "totale": 92,
+ "totale": 91,
  "giocatori": [
   {
    "id": 6680,
@@ -652,18 +652,6 @@
    "giornata": 15
   },
   {
-   "id": 4871,
-   "nome": "Thuram",
-   "squadraSlug": "inter",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4871.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "problema muscolare al flessore, da valutare contro il Torino",
-   "matchId": 18098,
-   "giornata": 15
-  },
-  {
    "id": 6206,
    "nome": "Fabbian",
    "squadraSlug": "parma",
@@ -744,6 +732,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5449.png?v=971",
    "stato": "infortunato",
    "nota": "infortunio al legamento crociato, rientro dalla seconda metà di dicembre",
+   "matchId": 18103,
+   "giornata": 15
+  },
+  {
+   "id": 7625,
+   "nome": "Goncalves P.",
+   "squadraSlug": "fiorentina",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
+   "stato": "infortunato",
+   "nota": "affaticamento muscolare alla gamba, in tribuna a Parma",
    "matchId": 18103,
    "giornata": 15
   },
@@ -876,18 +876,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4856.png?v=971",
    "stato": "infortunato",
    "nota": "rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra, ipotesi rientro da aprile",
-   "matchId": 18102,
-   "giornata": 15
-  },
-  {
-   "id": 5833,
-   "nome": "Gila",
-   "squadraSlug": "milan",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5833.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "infiammazione al tendine rotuleo, in dubbio dal 1' a Napoli",
    "matchId": 18102,
    "giornata": 15
   },
