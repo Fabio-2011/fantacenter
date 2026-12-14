@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T00:02:22.116Z",
+ "aggiornato": "2026-12-14T13:52:45.809Z",
  "giornata": 15,
  "partite": [
   {
@@ -4380,7 +4380,7 @@
        "id": 1850,
        "nome": "Kessiè",
        "squadraSlug": "atalanta",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4389,7 +4389,7 @@
        "id": 5792,
        "nome": "Ederson D.S.",
        "squadraSlug": "atalanta",
-       "pct": 80,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5792.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4438,15 +4438,6 @@
        "squadraSlug": "atalanta",
        "pct": 5,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7626.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7653,
-       "nome": "Sonzogni",
-       "squadraSlug": "atalanta",
-       "pct": 1,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7653.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4703,15 +4694,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 7390,
-       "nome": "Doucouré M.",
-       "squadraSlug": "genoa",
-       "pct": 15,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7390.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 7608,
        "nome": "Wiafe",
        "squadraSlug": "genoa",
@@ -4797,10 +4779,32 @@
     {
      "giocatori": [
       {
+       "id": 5792,
+       "nome": "Ederson D.S.",
+       "squadraSlug": "atalanta",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5792.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 2077,
+       "nome": "Pasalic",
+       "squadraSlug": "atalanta",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2077.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
        "id": 1850,
        "nome": "Kessiè",
        "squadraSlug": "atalanta",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4809,7 +4813,7 @@
        "id": 4364,
        "nome": "Gaetano",
        "squadraSlug": "atalanta",
-       "pct": 45,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4364.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5073,15 +5077,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 1930,
-       "nome": "Pinsoglio",
-       "squadraSlug": "juventus",
-       "pct": 1,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1930.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6766,
        "nome": "Kelly L.",
        "squadraSlug": "juventus",
@@ -5150,6 +5145,15 @@
        "squadraSlug": "juventus",
        "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6822.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6434,
+       "nome": "Yildiz",
+       "squadraSlug": "juventus",
+       "pct": 20,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -5563,15 +5567,6 @@
      "squadraSlug": "juventus",
      "nota": "sindrome femoro-rotulea, ipotesi rientro da metà gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5562.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
-     "id": 6434,
-     "nome": "Yildiz",
-     "squadraSlug": "juventus",
-     "nota": "frattura metatarso piede sinistro, rientro dalla seconda metà di dicembre",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
     },

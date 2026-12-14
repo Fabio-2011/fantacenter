@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T00:02:22.116Z",
+ "aggiornato": "2026-12-14T13:52:45.809Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -21,10 +21,10 @@
    "squadra": "ROM",
    "qt_i": 34,
    "qt_a": 40,
-   "fvm": 500,
+   "fvm": 515,
    "qt_i_m": 34,
    "qt_a_m": 40,
-   "fvm_m": 500
+   "fvm_m": 515
   },
   {
    "id": 4871,
@@ -34,10 +34,10 @@
    "squadra": "INT",
    "qt_i": 29,
    "qt_a": 38,
-   "fvm": 390,
+   "fvm": 380,
    "qt_i_m": 29,
    "qt_a_m": 38,
-   "fvm_m": 390
+   "fvm_m": 380
   },
   {
    "id": 2764,
@@ -47,10 +47,10 @@
    "squadra": "INT",
    "qt_i": 35,
    "qt_a": 33,
-   "fvm": 375,
+   "fvm": 390,
    "qt_i_m": 35,
    "qt_a_m": 33,
-   "fvm_m": 375
+   "fvm_m": 390
   },
   {
    "id": 2379,
@@ -60,10 +60,10 @@
    "squadra": "MIL",
    "qt_i": 22,
    "qt_a": 31,
-   "fvm": 250,
+   "fvm": 240,
    "qt_i_m": 22,
    "qt_a_m": 31,
-   "fvm_m": 250
+   "fvm_m": 240
   },
   {
    "id": 6435,
@@ -86,10 +86,10 @@
    "squadra": "COM",
    "qt_i": 30,
    "qt_a": 29,
-   "fvm": 220,
+   "fvm": 225,
    "qt_i_m": 28,
    "qt_a_m": 28,
-   "fvm_m": 220
+   "fvm_m": 225
   },
   {
    "id": 7017,
@@ -99,10 +99,10 @@
    "squadra": "COM",
    "qt_i": 20,
    "qt_a": 29,
-   "fvm": 167,
+   "fvm": 170,
    "qt_i_m": 20,
    "qt_a_m": 29,
-   "fvm_m": 167
+   "fvm_m": 170
   },
   {
    "id": 2423,
@@ -112,10 +112,10 @@
    "squadra": "MIL",
    "qt_i": 25,
    "qt_a": 29,
-   "fvm": 190,
+   "fvm": 215,
    "qt_i_m": 23,
    "qt_a_m": 29,
-   "fvm_m": 190
+   "fvm_m": 215
   },
   {
    "id": 7071,
@@ -125,10 +125,10 @@
    "squadra": "INT",
    "qt_i": 16,
    "qt_a": 28,
-   "fvm": 142,
+   "fvm": 140,
    "qt_i_m": 16,
    "qt_a_m": 28,
-   "fvm_m": 142
+   "fvm_m": 140
   },
   {
    "id": 7556,
@@ -138,10 +138,10 @@
    "squadra": "ROM",
    "qt_i": 19,
    "qt_a": 27,
-   "fvm": 122,
+   "fvm": 110,
    "qt_i_m": 18,
    "qt_a_m": 26,
-   "fvm_m": 122
+   "fvm_m": 110
   },
   {
    "id": 2194,
@@ -151,10 +151,10 @@
    "squadra": "INT",
    "qt_i": 27,
    "qt_a": 25,
-   "fvm": 145,
+   "fvm": 140,
    "qt_i_m": 28,
    "qt_a_m": 25,
-   "fvm_m": 165
+   "fvm_m": 160
   },
   {
    "id": 7523,
@@ -190,10 +190,10 @@
    "squadra": "LAZ",
    "qt_i": 16,
    "qt_a": 24,
-   "fvm": 130,
+   "fvm": 155,
    "qt_i_m": 15,
    "qt_a_m": 24,
-   "fvm_m": 130
+   "fvm_m": 155
   },
   {
    "id": 7472,
@@ -203,10 +203,10 @@
    "squadra": "FRO",
    "qt_i": 7,
    "qt_a": 22,
-   "fvm": 100,
+   "fvm": 103,
    "qt_i_m": 8,
    "qt_a_m": 23,
-   "fvm_m": 120
+   "fvm_m": 123
   },
   {
    "id": 6398,
@@ -216,10 +216,10 @@
    "squadra": "LAZ",
    "qt_i": 9,
    "qt_a": 22,
-   "fvm": 113,
+   "fvm": 145,
    "qt_i_m": 8,
    "qt_a_m": 21,
-   "fvm_m": 113
+   "fvm_m": 145
   },
   {
    "id": 6556,
@@ -229,10 +229,10 @@
    "squadra": "LAZ",
    "qt_i": 6,
    "qt_a": 22,
-   "fvm": 145,
+   "fvm": 165,
    "qt_i_m": 6,
    "qt_a_m": 22,
-   "fvm_m": 145
+   "fvm_m": 165
   },
   {
    "id": 2517,
@@ -242,10 +242,10 @@
    "squadra": "NAP",
    "qt_i": 15,
    "qt_a": 22,
-   "fvm": 75,
+   "fvm": 85,
    "qt_i_m": 14,
    "qt_a_m": 22,
-   "fvm_m": 75
+   "fvm_m": 85
   },
   {
    "id": 7181,
@@ -255,10 +255,10 @@
    "squadra": "ROM",
    "qt_i": 17,
    "qt_a": 22,
-   "fvm": 100,
+   "fvm": 95,
    "qt_i_m": 16,
    "qt_a_m": 21,
-   "fvm_m": 100
+   "fvm_m": 95
   },
   {
    "id": 6372,
@@ -268,10 +268,10 @@
    "squadra": "MIL",
    "qt_i": 12,
    "qt_a": 22,
-   "fvm": 112,
+   "fvm": 110,
    "qt_i_m": 12,
    "qt_a_m": 22,
-   "fvm_m": 112
+   "fvm_m": 110
   },
   {
    "id": 6752,
@@ -294,10 +294,10 @@
    "squadra": "BOL",
    "qt_i": 26,
    "qt_a": 20,
-   "fvm": 105,
+   "fvm": 100,
    "qt_i_m": 25,
    "qt_a_m": 19,
-   "fvm_m": 105
+   "fvm_m": 100
   },
   {
    "id": 6869,
@@ -307,10 +307,10 @@
    "squadra": "COM",
    "qt_i": 10,
    "qt_a": 20,
-   "fvm": 70,
+   "fvm": 100,
    "qt_i_m": 10,
    "qt_a_m": 20,
-   "fvm_m": 70
+   "fvm_m": 100
   },
   {
    "id": 7126,
@@ -320,10 +320,10 @@
    "squadra": "COM",
    "qt_i": 19,
    "qt_a": 20,
-   "fvm": 96,
+   "fvm": 82,
    "qt_i_m": 18,
    "qt_a_m": 20,
-   "fvm_m": 96
+   "fvm_m": 82
   },
   {
    "id": 6530,
@@ -333,10 +333,10 @@
    "squadra": "FRO",
    "qt_i": 9,
    "qt_a": 20,
-   "fvm": 64,
+   "fvm": 85,
    "qt_i_m": 10,
    "qt_a_m": 20,
-   "fvm_m": 66
+   "fvm_m": 90
   },
   {
    "id": 254,
@@ -346,10 +346,10 @@
    "squadra": "INT",
    "qt_i": 32,
    "qt_a": 20,
-   "fvm": 135,
+   "fvm": 115,
    "qt_i_m": 30,
    "qt_a_m": 20,
-   "fvm_m": 135
+   "fvm_m": 115
   },
   {
    "id": 2848,
@@ -359,10 +359,10 @@
    "squadra": "LAZ",
    "qt_i": 7,
    "qt_a": 20,
-   "fvm": 151,
+   "fvm": 153,
    "qt_i_m": 7,
    "qt_a_m": 20,
-   "fvm_m": 151
+   "fvm_m": 153
   },
   {
    "id": 6052,
@@ -372,10 +372,10 @@
    "squadra": "NAP",
    "qt_i": 28,
    "qt_a": 20,
-   "fvm": 132,
+   "fvm": 120,
    "qt_i_m": 28,
    "qt_a_m": 20,
-   "fvm_m": 132
+   "fvm_m": 120
   },
   {
    "id": 6646,
@@ -385,10 +385,10 @@
    "squadra": "TOR",
    "qt_i": 9,
    "qt_a": 20,
-   "fvm": 57,
+   "fvm": 77,
    "qt_i_m": 10,
    "qt_a_m": 21,
-   "fvm_m": 57
+   "fvm_m": 74
   },
   {
    "id": 7551,
@@ -398,10 +398,10 @@
    "squadra": "FRO",
    "qt_i": 8,
    "qt_a": 20,
-   "fvm": 60,
+   "fvm": 70,
    "qt_i_m": 8,
    "qt_a_m": 20,
-   "fvm_m": 60
+   "fvm_m": 70
   },
   {
    "id": 7600,
@@ -424,10 +424,10 @@
    "squadra": "CAG",
    "qt_i": 5,
    "qt_a": 19,
-   "fvm": 55,
+   "fvm": 45,
    "qt_i_m": 6,
    "qt_a_m": 19,
-   "fvm_m": 55
+   "fvm_m": 42
   },
   {
    "id": 184,
@@ -437,10 +437,10 @@
    "squadra": "BOL",
    "qt_i": 9,
    "qt_a": 19,
-   "fvm": 43,
+   "fvm": 38,
    "qt_i_m": 9,
    "qt_a_m": 19,
-   "fvm_m": 43
+   "fvm_m": 38
   },
   {
    "id": 4463,
@@ -476,10 +476,10 @@
    "squadra": "NAP",
    "qt_i": 28,
    "qt_a": 19,
-   "fvm": 150,
+   "fvm": 170,
    "qt_i_m": 28,
    "qt_a_m": 19,
-   "fvm_m": 150
+   "fvm_m": 170
   },
   {
    "id": 7078,
@@ -489,10 +489,10 @@
    "squadra": "FIO",
    "qt_i": 12,
    "qt_a": 19,
-   "fvm": 74,
+   "fvm": 60,
    "qt_i_m": 12,
    "qt_a_m": 19,
-   "fvm_m": 74
+   "fvm_m": 60
   },
   {
    "id": 5298,
@@ -502,10 +502,10 @@
    "squadra": "BOL",
    "qt_i": 6,
    "qt_a": 18,
-   "fvm": 18,
+   "fvm": 23,
    "qt_i_m": 7,
    "qt_a_m": 18,
-   "fvm_m": 23
+   "fvm_m": 28
   },
   {
    "id": 6204,
@@ -515,10 +515,10 @@
    "squadra": "FRO",
    "qt_i": 4,
    "qt_a": 18,
-   "fvm": 45,
+   "fvm": 42,
    "qt_i_m": 5,
    "qt_a_m": 18,
-   "fvm_m": 47
+   "fvm_m": 44
   },
   {
    "id": 4970,
@@ -541,10 +541,10 @@
    "squadra": "INT",
    "qt_i": 17,
    "qt_a": 18,
-   "fvm": 62,
+   "fvm": 68,
    "qt_i_m": 17,
    "qt_a_m": 18,
-   "fvm_m": 62
+   "fvm_m": 68
   },
   {
    "id": 152,
@@ -554,10 +554,10 @@
    "squadra": "INT",
    "qt_i": 10,
    "qt_a": 18,
-   "fvm": 37,
+   "fvm": 35,
    "qt_i_m": 10,
    "qt_a_m": 18,
-   "fvm_m": 37
+   "fvm_m": 35
   },
   {
    "id": 6482,
@@ -567,10 +567,10 @@
    "squadra": "LAZ",
    "qt_i": 9,
    "qt_a": 18,
-   "fvm": 67,
+   "fvm": 70,
    "qt_i_m": 9,
    "qt_a_m": 18,
-   "fvm_m": 67
+   "fvm_m": 70
   },
   {
    "id": 7314,
@@ -580,10 +580,10 @@
    "squadra": "LAZ",
    "qt_i": 13,
    "qt_a": 18,
-   "fvm": 70,
+   "fvm": 67,
    "qt_i_m": 13,
    "qt_a_m": 18,
-   "fvm_m": 70
+   "fvm_m": 67
   },
   {
    "id": 4510,
@@ -606,10 +606,10 @@
    "squadra": "MIL",
    "qt_i": 27,
    "qt_a": 18,
-   "fvm": 140,
+   "fvm": 120,
    "qt_i_m": 27,
    "qt_a_m": 18,
-   "fvm_m": 140
+   "fvm_m": 120
   },
   {
    "id": 7023,
@@ -619,10 +619,10 @@
    "squadra": "FIO",
    "qt_i": 15,
    "qt_a": 18,
-   "fvm": 73,
+   "fvm": 70,
    "qt_i_m": 15,
    "qt_a_m": 18,
-   "fvm_m": 70
+   "fvm_m": 67
   },
   {
    "id": 309,
@@ -632,10 +632,10 @@
    "squadra": "ROM",
    "qt_i": 14,
    "qt_a": 18,
-   "fvm": 45,
+   "fvm": 40,
    "qt_i_m": 15,
    "qt_a_m": 18,
-   "fvm_m": 45
+   "fvm_m": 40
   },
   {
    "id": 2061,
@@ -645,10 +645,10 @@
    "squadra": "TOR",
    "qt_i": 15,
    "qt_a": 18,
-   "fvm": 56,
+   "fvm": 61,
    "qt_i_m": 15,
    "qt_a_m": 18,
-   "fvm_m": 53
+   "fvm_m": 58
   },
   {
    "id": 6684,
@@ -658,10 +658,10 @@
    "squadra": "UDI",
    "qt_i": 10,
    "qt_a": 18,
-   "fvm": 35,
+   "fvm": 36,
    "qt_i_m": 10,
    "qt_a_m": 18,
-   "fvm_m": 35
+   "fvm_m": 36
   },
   {
    "id": 5422,
@@ -697,10 +697,10 @@
    "squadra": "BOL",
    "qt_i": 8,
    "qt_a": 17,
-   "fvm": 38,
+   "fvm": 45,
    "qt_i_m": 8,
    "qt_a_m": 17,
-   "fvm_m": 38
+   "fvm_m": 45
   },
   {
    "id": 5559,
@@ -710,10 +710,10 @@
    "squadra": "COM",
    "qt_i": 18,
    "qt_a": 17,
-   "fvm": 64,
+   "fvm": 63,
    "qt_i_m": 18,
    "qt_a_m": 17,
-   "fvm_m": 64
+   "fvm_m": 63
   },
   {
    "id": 5436,
@@ -723,10 +723,10 @@
    "squadra": "FRO",
    "qt_i": 7,
    "qt_a": 17,
-   "fvm": 60,
+   "fvm": 50,
    "qt_i_m": 6,
    "qt_a_m": 17,
-   "fvm_m": 57
+   "fvm_m": 47
   },
   {
    "id": 5877,
@@ -736,10 +736,10 @@
    "squadra": "INT",
    "qt_i": 7,
    "qt_a": 17,
-   "fvm": 41,
+   "fvm": 35,
    "qt_i_m": 8,
    "qt_a_m": 18,
-   "fvm_m": 43
+   "fvm_m": 35
   },
   {
    "id": 6274,
@@ -749,10 +749,10 @@
    "squadra": "INT",
    "qt_i": 8,
    "qt_a": 17,
-   "fvm": 57,
+   "fvm": 53,
    "qt_i_m": 9,
    "qt_a_m": 18,
-   "fvm_m": 60
+   "fvm_m": 55
   },
   {
    "id": 536,
@@ -762,10 +762,10 @@
    "squadra": "NAP",
    "qt_i": 10,
    "qt_a": 17,
-   "fvm": 41,
+   "fvm": 37,
    "qt_i_m": 9,
    "qt_a_m": 17,
-   "fvm_m": 41
+   "fvm_m": 37
   },
   {
    "id": 5841,
@@ -775,10 +775,10 @@
    "squadra": "ROM",
    "qt_i": 18,
    "qt_a": 17,
-   "fvm": 68,
+   "fvm": 65,
    "qt_i_m": 18,
    "qt_a_m": 17,
-   "fvm_m": 68
+   "fvm_m": 65
   },
   {
    "id": 4807,
@@ -788,10 +788,10 @@
    "squadra": "ROM",
    "qt_i": 10,
    "qt_a": 17,
-   "fvm": 47,
+   "fvm": 45,
    "qt_i_m": 10,
    "qt_a_m": 17,
-   "fvm_m": 47
+   "fvm_m": 45
   },
   {
    "id": 6821,
@@ -801,10 +801,10 @@
    "squadra": "VEN",
    "qt_i": 3,
    "qt_a": 17,
-   "fvm": 38,
+   "fvm": 41,
    "qt_i_m": 3,
    "qt_a_m": 17,
-   "fvm_m": 38
+   "fvm_m": 41
   },
   {
    "id": 7546,
@@ -827,10 +827,10 @@
    "squadra": "BOL",
    "qt_i": 10,
    "qt_a": 16,
-   "fvm": 30,
+   "fvm": 29,
    "qt_i_m": 10,
    "qt_a_m": 16,
-   "fvm_m": 30
+   "fvm_m": 29
   },
   {
    "id": 7414,
@@ -840,10 +840,10 @@
    "squadra": "COM",
    "qt_i": 7,
    "qt_a": 16,
-   "fvm": 21,
+   "fvm": 18,
    "qt_i_m": 7,
    "qt_a_m": 16,
-   "fvm_m": 21
+   "fvm_m": 18
   },
   {
    "id": 7070,
@@ -853,10 +853,10 @@
    "squadra": "INT",
    "qt_i": 8,
    "qt_a": 16,
-   "fvm": 34,
+   "fvm": 32,
    "qt_i_m": 8,
    "qt_a_m": 16,
-   "fvm_m": 34
+   "fvm_m": 32
   },
   {
    "id": 5685,
@@ -879,10 +879,10 @@
    "squadra": "ROM",
    "qt_i": 8,
    "qt_a": 16,
-   "fvm": 40,
+   "fvm": 51,
    "qt_i_m": 9,
    "qt_a_m": 16,
-   "fvm_m": 45
+   "fvm_m": 61
   },
   {
    "id": 6572,
@@ -892,10 +892,10 @@
    "squadra": "ROM",
    "qt_i": 14,
    "qt_a": 16,
-   "fvm": 33,
+   "fvm": 30,
    "qt_i_m": 13,
    "qt_a_m": 16,
-   "fvm_m": 30
+   "fvm_m": 27
   },
   {
    "id": 2038,
@@ -905,10 +905,10 @@
    "squadra": "LAZ",
    "qt_i": 13,
    "qt_a": 16,
-   "fvm": 25,
+   "fvm": 20,
    "qt_i_m": 12,
    "qt_a_m": 16,
-   "fvm_m": 22
+   "fvm_m": 17
   },
   {
    "id": 6966,
@@ -931,10 +931,10 @@
    "squadra": "FIO",
    "qt_i": 8,
    "qt_a": 15,
-   "fvm": 36,
+   "fvm": 31,
    "qt_i_m": 9,
    "qt_a_m": 16,
-   "fvm_m": 38
+   "fvm_m": 31
   },
   {
    "id": 7436,
@@ -957,10 +957,10 @@
    "squadra": "JUV",
    "qt_i": 26,
    "qt_a": 15,
-   "fvm": 65,
+   "fvm": 60,
    "qt_i_m": 26,
    "qt_a_m": 15,
-   "fvm_m": 62
+   "fvm_m": 57
   },
   {
    "id": 5620,
@@ -970,10 +970,10 @@
    "squadra": "LAZ",
    "qt_i": 6,
    "qt_a": 15,
-   "fvm": 70,
+   "fvm": 75,
    "qt_i_m": 6,
    "qt_a_m": 15,
-   "fvm_m": 70
+   "fvm_m": 75
   },
   {
    "id": 5504,
@@ -983,10 +983,10 @@
    "squadra": "LEC",
    "qt_i": 6,
    "qt_a": 15,
-   "fvm": 17,
+   "fvm": 15,
    "qt_i_m": 7,
    "qt_a_m": 15,
-   "fvm_m": 22
+   "fvm_m": 20
   },
   {
    "id": 5833,
@@ -996,10 +996,10 @@
    "squadra": "MIL",
    "qt_i": 12,
    "qt_a": 15,
-   "fvm": 38,
+   "fvm": 42,
    "qt_i_m": 12,
    "qt_a_m": 15,
-   "fvm_m": 38
+   "fvm_m": 42
   },
   {
    "id": 7485,
@@ -1022,10 +1022,10 @@
    "squadra": "NAP",
    "qt_i": 3,
    "qt_a": 15,
-   "fvm": 30,
+   "fvm": 27,
    "qt_i_m": 3,
    "qt_a_m": 15,
-   "fvm_m": 30
+   "fvm_m": 27
   },
   {
    "id": 5589,
@@ -1035,10 +1035,10 @@
    "squadra": "ROM",
    "qt_i": 10,
    "qt_a": 15,
-   "fvm": 53,
+   "fvm": 45,
    "qt_i_m": 11,
    "qt_a_m": 16,
-   "fvm_m": 63
+   "fvm_m": 50
   },
   {
    "id": 6060,
@@ -1048,10 +1048,10 @@
    "squadra": "SAS",
    "qt_i": 15,
    "qt_a": 15,
-   "fvm": 42,
+   "fvm": 38,
    "qt_i_m": 16,
    "qt_a_m": 15,
-   "fvm_m": 42
+   "fvm_m": 38
   },
   {
    "id": 6827,
@@ -1061,10 +1061,10 @@
    "squadra": "FIO",
    "qt_i": 4,
    "qt_a": 15,
-   "fvm": 68,
+   "fvm": 55,
    "qt_i_m": 3,
    "qt_a_m": 15,
-   "fvm_m": 68
+   "fvm_m": 55
   },
   {
    "id": 6618,
@@ -1074,10 +1074,10 @@
    "squadra": "MIL",
    "qt_i": 3,
    "qt_a": 15,
-   "fvm": 95,
+   "fvm": 90,
    "qt_i_m": 3,
    "qt_a_m": 15,
-   "fvm_m": 95
+   "fvm_m": 90
   },
   {
    "id": 4705,
@@ -1087,10 +1087,10 @@
    "squadra": "ROM",
    "qt_i": 6,
    "qt_a": 15,
-   "fvm": 27,
+   "fvm": 25,
    "qt_i_m": 6,
    "qt_a_m": 15,
-   "fvm_m": 27
+   "fvm_m": 25
   },
   {
    "id": 4436,
@@ -1100,10 +1100,10 @@
    "squadra": "BOL",
    "qt_i": 8,
    "qt_a": 14,
-   "fvm": 34,
+   "fvm": 35,
    "qt_i_m": 7,
    "qt_a_m": 14,
-   "fvm_m": 34
+   "fvm_m": 35
   },
   {
    "id": 4870,
@@ -1113,10 +1113,10 @@
    "squadra": "CAG",
    "qt_i": 6,
    "qt_a": 14,
-   "fvm": 20,
+   "fvm": 18,
    "qt_i_m": 7,
    "qt_a_m": 14,
-   "fvm_m": 25
+   "fvm_m": 23
   },
   {
    "id": 6917,
@@ -1178,10 +1178,10 @@
    "squadra": "SAS",
    "qt_i": 18,
    "qt_a": 14,
-   "fvm": 64,
+   "fvm": 58,
    "qt_i_m": 19,
    "qt_a_m": 14,
-   "fvm_m": 64
+   "fvm_m": 58
   },
   {
    "id": 5555,
@@ -1204,10 +1204,10 @@
    "squadra": "UDI",
    "qt_i": 18,
    "qt_a": 14,
-   "fvm": 69,
+   "fvm": 75,
    "qt_i_m": 17,
    "qt_a_m": 14,
-   "fvm_m": 69
+   "fvm_m": 75
   },
   {
    "id": 4998,
@@ -1230,10 +1230,10 @@
    "squadra": "PAR",
    "qt_i": 10,
    "qt_a": 14,
-   "fvm": 14,
+   "fvm": 10,
    "qt_i_m": 10,
    "qt_a_m": 14,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 7561,
@@ -1256,10 +1256,10 @@
    "squadra": "TOR",
    "qt_i": 7,
    "qt_a": 14,
-   "fvm": 26,
+   "fvm": 20,
    "qt_i_m": 7,
    "qt_a_m": 14,
-   "fvm_m": 26
+   "fvm_m": 20
   },
   {
    "id": 7374,
@@ -1269,10 +1269,10 @@
    "squadra": "CAG",
    "qt_i": 4,
    "qt_a": 13,
-   "fvm": 15,
+   "fvm": 10,
    "qt_i_m": 3,
    "qt_a_m": 13,
-   "fvm_m": 12
+   "fvm_m": 10
   },
   {
    "id": 2097,
@@ -1308,10 +1308,10 @@
    "squadra": "INT",
    "qt_i": 11,
    "qt_a": 13,
-   "fvm": 22,
+   "fvm": 20,
    "qt_i_m": 11,
    "qt_a_m": 13,
-   "fvm_m": 22
+   "fvm_m": 20
   },
   {
    "id": 6669,
@@ -1321,10 +1321,10 @@
    "squadra": "INT",
    "qt_i": 7,
    "qt_a": 13,
-   "fvm": 14,
+   "fvm": 12,
    "qt_i_m": 6,
    "qt_a_m": 13,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 6884,
@@ -1347,10 +1347,10 @@
    "squadra": "MIL",
    "qt_i": 12,
    "qt_a": 13,
-   "fvm": 55,
+   "fvm": 57,
    "qt_i_m": 13,
    "qt_a_m": 14,
-   "fvm_m": 65
+   "fvm_m": 67
   },
   {
    "id": 4728,
@@ -1373,10 +1373,10 @@
    "squadra": "ROM",
    "qt_i": 5,
    "qt_a": 13,
-   "fvm": 20,
+   "fvm": 17,
    "qt_i_m": 5,
    "qt_a_m": 13,
-   "fvm_m": 20
+   "fvm_m": 17
   },
   {
    "id": 4964,
@@ -1425,10 +1425,10 @@
    "squadra": "BOL",
    "qt_i": 3,
    "qt_a": 12,
-   "fvm": 10,
+   "fvm": 12,
    "qt_i_m": 3,
    "qt_a_m": 12,
-   "fvm_m": 10
+   "fvm_m": 12
   },
   {
    "id": 4360,
@@ -1438,10 +1438,10 @@
    "squadra": "CAG",
    "qt_i": 9,
    "qt_a": 12,
-   "fvm": 24,
+   "fvm": 26,
    "qt_i_m": 9,
    "qt_a_m": 12,
-   "fvm_m": 24
+   "fvm_m": 26
   },
   {
    "id": 7311,
@@ -1464,10 +1464,10 @@
    "squadra": "COM",
    "qt_i": 11,
    "qt_a": 12,
-   "fvm": 27,
+   "fvm": 28,
    "qt_i_m": 12,
    "qt_a_m": 13,
-   "fvm_m": 29
+   "fvm_m": 30
   },
   {
    "id": 1933,
@@ -1477,10 +1477,10 @@
    "squadra": "TOR",
    "qt_i": 9,
    "qt_a": 12,
-   "fvm": 24,
+   "fvm": 32,
    "qt_i_m": 9,
    "qt_a_m": 12,
-   "fvm_m": 24
+   "fvm_m": 32
   },
   {
    "id": 7469,
@@ -1542,10 +1542,10 @@
    "squadra": "LAZ",
    "qt_i": 3,
    "qt_a": 12,
-   "fvm": 32,
+   "fvm": 33,
    "qt_i_m": 3,
    "qt_a_m": 12,
-   "fvm_m": 32
+   "fvm_m": 33
   },
   {
    "id": 7131,
@@ -1555,10 +1555,10 @@
    "squadra": "LAZ",
    "qt_i": 3,
    "qt_a": 12,
-   "fvm": 28,
+   "fvm": 29,
    "qt_i_m": 3,
    "qt_a_m": 12,
-   "fvm_m": 28
+   "fvm_m": 29
   },
   {
    "id": 6191,
@@ -1568,10 +1568,10 @@
    "squadra": "LAZ",
    "qt_i": 1,
    "qt_a": 12,
-   "fvm": 14,
+   "fvm": 18,
    "qt_i_m": 1,
    "qt_a_m": 12,
-   "fvm_m": 17
+   "fvm_m": 23
   },
   {
    "id": 6629,
@@ -1581,10 +1581,10 @@
    "squadra": "LAZ",
    "qt_i": 5,
    "qt_a": 12,
-   "fvm": 11,
+   "fvm": 10,
    "qt_i_m": 5,
    "qt_a_m": 12,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 7203,
@@ -1633,10 +1633,10 @@
    "squadra": "ROM",
    "qt_i": 13,
    "qt_a": 12,
-   "fvm": 33,
+   "fvm": 30,
    "qt_i_m": 13,
    "qt_a_m": 12,
-   "fvm_m": 33
+   "fvm_m": 30
   },
   {
    "id": 2528,
@@ -1646,10 +1646,10 @@
    "squadra": "SAS",
    "qt_i": 5,
    "qt_a": 12,
-   "fvm": 15,
+   "fvm": 16,
    "qt_i_m": 6,
    "qt_a_m": 12,
-   "fvm_m": 20
+   "fvm_m": 21
   },
   {
    "id": 6727,
@@ -1672,10 +1672,10 @@
    "squadra": "ROM",
    "qt_i": 1,
    "qt_a": 12,
-   "fvm": 25,
+   "fvm": 26,
    "qt_i_m": 1,
    "qt_a_m": 12,
-   "fvm_m": 25
+   "fvm_m": 26
   },
   {
    "id": 7612,
@@ -1685,10 +1685,10 @@
    "squadra": "FRO",
    "qt_i": 9,
    "qt_a": 12,
-   "fvm": 60,
+   "fvm": 52,
    "qt_i_m": 9,
    "qt_a_m": 12,
-   "fvm_m": 57
+   "fvm_m": 49
   },
   {
    "id": 7618,
@@ -1698,10 +1698,10 @@
    "squadra": "MIL",
    "qt_i": 8,
    "qt_a": 12,
-   "fvm": 15,
+   "fvm": 14,
    "qt_i_m": 7,
    "qt_a_m": 11,
-   "fvm_m": 15
+   "fvm_m": 14
   },
   {
    "id": 6833,
@@ -1750,10 +1750,10 @@
    "squadra": "COM",
    "qt_i": 6,
    "qt_a": 11,
-   "fvm": 14,
+   "fvm": 12,
    "qt_i_m": 6,
    "qt_a_m": 11,
-   "fvm_m": 14
+   "fvm_m": 12
   },
   {
    "id": 6678,
@@ -1763,10 +1763,10 @@
    "squadra": "COM",
    "qt_i": 6,
    "qt_a": 11,
-   "fvm": 15,
+   "fvm": 13,
    "qt_i_m": 5,
    "qt_a_m": 11,
-   "fvm_m": 15
+   "fvm_m": 13
   },
   {
    "id": 6434,
@@ -1802,10 +1802,10 @@
    "squadra": "LEC",
    "qt_i": 3,
    "qt_a": 11,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 4,
    "qt_a_m": 10,
-   "fvm_m": 12
+   "fvm_m": 11
   },
   {
    "id": 4409,
@@ -1815,10 +1815,10 @@
    "squadra": "NAP",
    "qt_i": 14,
    "qt_a": 11,
-   "fvm": 37,
+   "fvm": 38,
    "qt_i_m": 14,
    "qt_a_m": 11,
-   "fvm_m": 37
+   "fvm_m": 38
   },
   {
    "id": 4287,
@@ -1854,10 +1854,10 @@
    "squadra": "SAS",
    "qt_i": 5,
    "qt_a": 11,
-   "fvm": 12,
+   "fvm": 10,
    "qt_i_m": 5,
    "qt_a_m": 11,
-   "fvm_m": 12
+   "fvm_m": 10
   },
   {
    "id": 5637,
@@ -1867,10 +1867,10 @@
    "squadra": "UDI",
    "qt_i": 19,
    "qt_a": 11,
-   "fvm": 30,
+   "fvm": 25,
    "qt_i_m": 19,
    "qt_a_m": 11,
-   "fvm_m": 27
+   "fvm_m": 22
   },
   {
    "id": 7484,
@@ -1880,10 +1880,10 @@
    "squadra": "VEN",
    "qt_i": 12,
    "qt_a": 11,
-   "fvm": 23,
+   "fvm": 21,
    "qt_i_m": 11,
    "qt_a_m": 11,
-   "fvm_m": 20
+   "fvm_m": 18
   },
   {
    "id": 6537,
@@ -1932,10 +1932,10 @@
    "squadra": "FIO",
    "qt_i": 12,
    "qt_a": 11,
-   "fvm": 33,
+   "fvm": 30,
    "qt_i_m": 12,
    "qt_a_m": 11,
-   "fvm_m": 33
+   "fvm_m": 30
   },
   {
    "id": 5119,
@@ -1958,10 +1958,10 @@
    "squadra": "ATA",
    "qt_i": 13,
    "qt_a": 10,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 14,
    "qt_a_m": 11,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 5858,
@@ -1971,10 +1971,10 @@
    "squadra": "BOL",
    "qt_i": 7,
    "qt_a": 10,
-   "fvm": 20,
+   "fvm": 25,
    "qt_i_m": 8,
    "qt_a_m": 11,
-   "fvm_m": 25
+   "fvm_m": 30
   },
   {
    "id": 6206,
@@ -1984,10 +1984,10 @@
    "squadra": "PAR",
    "qt_i": 4,
    "qt_a": 10,
-   "fvm": 15,
+   "fvm": 13,
    "qt_i_m": 4,
    "qt_a_m": 10,
-   "fvm_m": 15
+   "fvm_m": 13
   },
   {
    "id": 6415,
@@ -1997,10 +1997,10 @@
    "squadra": "FRO",
    "qt_i": 4,
    "qt_a": 10,
-   "fvm": 26,
+   "fvm": 24,
    "qt_i_m": 4,
    "qt_a_m": 10,
-   "fvm_m": 26
+   "fvm_m": 24
   },
   {
    "id": 4159,
@@ -2010,10 +2010,10 @@
    "squadra": "INT",
    "qt_i": 16,
    "qt_a": 10,
-   "fvm": 20,
+   "fvm": 15,
    "qt_i_m": 16,
    "qt_a_m": 10,
-   "fvm_m": 20
+   "fvm_m": 15
   },
   {
    "id": 2120,
@@ -2023,10 +2023,10 @@
    "squadra": "INT",
    "qt_i": 14,
    "qt_a": 10,
-   "fvm": 31,
+   "fvm": 28,
    "qt_i_m": 14,
    "qt_a_m": 10,
-   "fvm_m": 31
+   "fvm_m": 28
   },
   {
    "id": 5831,
@@ -2101,10 +2101,10 @@
    "squadra": "MIL",
    "qt_i": 7,
    "qt_a": 10,
-   "fvm": 10,
+   "fvm": 12,
    "qt_i_m": 7,
    "qt_a_m": 10,
-   "fvm_m": 10
+   "fvm_m": 12
   },
   {
    "id": 2816,
@@ -2114,10 +2114,10 @@
    "squadra": "NAP",
    "qt_i": 12,
    "qt_a": 10,
-   "fvm": 21,
+   "fvm": 14,
    "qt_i_m": 12,
    "qt_a_m": 10,
-   "fvm_m": 21
+   "fvm_m": 14
   },
   {
    "id": 7223,
@@ -2153,10 +2153,10 @@
    "squadra": "ROM",
    "qt_i": 15,
    "qt_a": 10,
-   "fvm": 42,
+   "fvm": 30,
    "qt_i_m": 15,
    "qt_a_m": 10,
-   "fvm_m": 42
+   "fvm_m": 30
   },
   {
    "id": 5851,
@@ -2179,7 +2179,7 @@
    "squadra": "SAS",
    "qt_i": 10,
    "qt_a": 10,
-   "fvm": 13,
+   "fvm": 12,
    "qt_i_m": 9,
    "qt_a_m": 10,
    "fvm_m": 10
@@ -2192,10 +2192,10 @@
    "squadra": "TOR",
    "qt_i": 6,
    "qt_a": 10,
-   "fvm": 13,
+   "fvm": 12,
    "qt_i_m": 6,
    "qt_a_m": 10,
-   "fvm_m": 13
+   "fvm_m": 12
   },
   {
    "id": 7349,
@@ -2205,10 +2205,10 @@
    "squadra": "TOR",
    "qt_i": 4,
    "qt_a": 10,
-   "fvm": 13,
+   "fvm": 8,
    "qt_i_m": 3,
    "qt_a_m": 10,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 6021,
@@ -2218,10 +2218,10 @@
    "squadra": "UDI",
    "qt_i": 1,
    "qt_a": 10,
-   "fvm": 13,
+   "fvm": 15,
    "qt_i_m": 1,
    "qt_a_m": 10,
-   "fvm_m": 13
+   "fvm_m": 15
   },
   {
    "id": 6248,
@@ -2231,10 +2231,10 @@
    "squadra": "VEN",
    "qt_i": 6,
    "qt_a": 10,
-   "fvm": 12,
+   "fvm": 14,
    "qt_i_m": 6,
    "qt_a_m": 10,
-   "fvm_m": 12
+   "fvm_m": 14
   },
   {
    "id": 5336,
@@ -2244,10 +2244,10 @@
    "squadra": "CAG",
    "qt_i": 4,
    "qt_a": 10,
-   "fvm": 16,
+   "fvm": 15,
    "qt_i_m": 4,
    "qt_a_m": 10,
-   "fvm_m": 13
+   "fvm_m": 12
   },
   {
    "id": 795,
@@ -2296,10 +2296,10 @@
    "squadra": "BOL",
    "qt_i": 6,
    "qt_a": 9,
-   "fvm": 15,
+   "fvm": 14,
    "qt_i_m": 6,
    "qt_a_m": 9,
-   "fvm_m": 15
+   "fvm_m": 14
   },
   {
    "id": 5800,
@@ -2309,10 +2309,10 @@
    "squadra": "LAZ",
    "qt_i": 13,
    "qt_a": 9,
-   "fvm": 11,
+   "fvm": 10,
    "qt_i_m": 12,
    "qt_a_m": 9,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 4359,
@@ -2322,10 +2322,10 @@
    "squadra": "BOL",
    "qt_i": 8,
    "qt_a": 9,
-   "fvm": 15,
+   "fvm": 11,
    "qt_i_m": 7,
    "qt_a_m": 9,
-   "fvm_m": 12
+   "fvm_m": 10
   },
   {
    "id": 5998,
@@ -2335,10 +2335,10 @@
    "squadra": "FRO",
    "qt_i": 5,
    "qt_a": 9,
-   "fvm": 15,
+   "fvm": 20,
    "qt_i_m": 4,
    "qt_a_m": 9,
-   "fvm_m": 15
+   "fvm_m": 20
   },
   {
    "id": 7332,
@@ -2413,10 +2413,10 @@
    "squadra": "MIL",
    "qt_i": 6,
    "qt_a": 9,
-   "fvm": 16,
+   "fvm": 15,
    "qt_i_m": 5,
    "qt_a_m": 9,
-   "fvm_m": 17
+   "fvm_m": 15
   },
   {
    "id": 5838,
@@ -2439,10 +2439,10 @@
    "squadra": "ROM",
    "qt_i": 4,
    "qt_a": 9,
-   "fvm": 13,
+   "fvm": 12,
    "qt_i_m": 4,
    "qt_a_m": 9,
-   "fvm_m": 13
+   "fvm_m": 12
   },
   {
    "id": 7060,
@@ -2465,10 +2465,10 @@
    "squadra": "TOR",
    "qt_i": 4,
    "qt_a": 9,
-   "fvm": 18,
+   "fvm": 10,
    "qt_i_m": 5,
    "qt_a_m": 10,
-   "fvm_m": 23
+   "fvm_m": 13
   },
   {
    "id": 5687,
@@ -2478,10 +2478,10 @@
    "squadra": "TOR",
    "qt_i": 14,
    "qt_a": 9,
-   "fvm": 37,
+   "fvm": 32,
    "qt_i_m": 13,
    "qt_a_m": 9,
-   "fvm_m": 37
+   "fvm_m": 32
   },
   {
    "id": 7610,
@@ -2491,10 +2491,10 @@
    "squadra": "FRO",
    "qt_i": 5,
    "qt_a": 9,
-   "fvm": 14,
+   "fvm": 10,
    "qt_i_m": 5,
    "qt_a_m": 9,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 6534,
@@ -2504,10 +2504,10 @@
    "squadra": "TOR",
    "qt_i": 9,
    "qt_a": 9,
-   "fvm": 9,
+   "fvm": 7,
    "qt_i_m": 9,
    "qt_a_m": 9,
-   "fvm_m": 9
+   "fvm_m": 7
   },
   {
    "id": 5694,
@@ -2517,10 +2517,10 @@
    "squadra": "FIO",
    "qt_i": 14,
    "qt_a": 9,
-   "fvm": 14,
+   "fvm": 12,
    "qt_i_m": 14,
    "qt_a_m": 9,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 7624,
@@ -2569,10 +2569,10 @@
    "squadra": "COM",
    "qt_i": 5,
    "qt_a": 8,
-   "fvm": 18,
+   "fvm": 14,
    "qt_i_m": 5,
    "qt_a_m": 8,
-   "fvm_m": 23
+   "fvm_m": 17
   },
   {
    "id": 6151,
@@ -2582,10 +2582,10 @@
    "squadra": "COM",
    "qt_i": 10,
    "qt_a": 8,
-   "fvm": 18,
+   "fvm": 20,
    "qt_i_m": 11,
    "qt_a_m": 8,
-   "fvm_m": 23
+   "fvm_m": 25
   },
   {
    "id": 6908,
@@ -2595,10 +2595,10 @@
    "squadra": "FIO",
    "qt_i": 17,
    "qt_a": 8,
-   "fvm": 24,
+   "fvm": 23,
    "qt_i_m": 17,
    "qt_a_m": 8,
-   "fvm_m": 24
+   "fvm_m": 23
   },
   {
    "id": 7473,
@@ -2647,10 +2647,10 @@
    "squadra": "INT",
    "qt_i": 17,
    "qt_a": 8,
-   "fvm": 35,
+   "fvm": 30,
    "qt_i_m": 17,
    "qt_a_m": 8,
-   "fvm_m": 35
+   "fvm_m": 30
   },
   {
    "id": 4911,
@@ -2712,10 +2712,10 @@
    "squadra": "LEC",
    "qt_i": 8,
    "qt_a": 8,
-   "fvm": 14,
+   "fvm": 12,
    "qt_i_m": 8,
    "qt_a_m": 8,
-   "fvm_m": 14
+   "fvm_m": 12
   },
   {
    "id": 5739,
@@ -2725,10 +2725,10 @@
    "squadra": "MIL",
    "qt_i": 3,
    "qt_a": 8,
-   "fvm": 16,
+   "fvm": 14,
    "qt_i_m": 4,
    "qt_a_m": 8,
-   "fvm_m": 18
+   "fvm_m": 16
   },
   {
    "id": 5295,
@@ -2738,10 +2738,10 @@
    "squadra": "MIL",
    "qt_i": 2,
    "qt_a": 8,
-   "fvm": 17,
+   "fvm": 18,
    "qt_i_m": 2,
    "qt_a_m": 8,
-   "fvm_m": 17
+   "fvm_m": 18
   },
   {
    "id": 7238,
@@ -2764,10 +2764,10 @@
    "squadra": "MON",
    "qt_i": 7,
    "qt_a": 8,
-   "fvm": 16,
+   "fvm": 15,
    "qt_i_m": 8,
    "qt_a_m": 8,
-   "fvm_m": 21
+   "fvm_m": 20
   },
   {
    "id": 6593,
@@ -2803,10 +2803,10 @@
    "squadra": "NAP",
    "qt_i": 11,
    "qt_a": 8,
-   "fvm": 25,
+   "fvm": 23,
    "qt_i_m": 11,
    "qt_a_m": 8,
-   "fvm_m": 25
+   "fvm_m": 23
   },
   {
    "id": 5427,
@@ -2829,10 +2829,10 @@
    "squadra": "NAP",
    "qt_i": 11,
    "qt_a": 8,
-   "fvm": 19,
+   "fvm": 16,
    "qt_i_m": 11,
    "qt_a_m": 8,
-   "fvm_m": 19
+   "fvm_m": 16
   },
   {
    "id": 7411,
@@ -2842,10 +2842,10 @@
    "squadra": "PAR",
    "qt_i": 7,
    "qt_a": 8,
-   "fvm": 8,
+   "fvm": 11,
    "qt_i_m": 7,
    "qt_a_m": 8,
-   "fvm_m": 8
+   "fvm_m": 11
   },
   {
    "id": 6642,
@@ -2855,10 +2855,10 @@
    "squadra": "TOR",
    "qt_i": 7,
    "qt_a": 8,
-   "fvm": 14,
+   "fvm": 13,
    "qt_i_m": 7,
    "qt_a_m": 8,
-   "fvm_m": 14
+   "fvm_m": 13
   },
   {
    "id": 5010,
@@ -2894,10 +2894,10 @@
    "squadra": "UDI",
    "qt_i": 5,
    "qt_a": 8,
-   "fvm": 11,
+   "fvm": 9,
    "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 14
+   "fvm_m": 9
   },
   {
    "id": 5674,
@@ -2907,10 +2907,10 @@
    "squadra": "VEN",
    "qt_i": 6,
    "qt_a": 8,
-   "fvm": 15,
+   "fvm": 13,
    "qt_i_m": 7,
    "qt_a_m": 9,
-   "fvm_m": 20
+   "fvm_m": 18
   },
   {
    "id": 6994,
@@ -2933,10 +2933,10 @@
    "squadra": "VEN",
    "qt_i": 8,
    "qt_a": 8,
-   "fvm": 16,
+   "fvm": 12,
    "qt_i_m": 8,
    "qt_a_m": 8,
-   "fvm_m": 16
+   "fvm_m": 12
   },
   {
    "id": 4375,
@@ -2959,10 +2959,10 @@
    "squadra": "INT",
    "qt_i": 12,
    "qt_a": 8,
-   "fvm": 15,
+   "fvm": 14,
    "qt_i_m": 12,
    "qt_a_m": 8,
-   "fvm_m": 15
+   "fvm_m": 14
   },
   {
    "id": 7602,
@@ -2972,10 +2972,10 @@
    "squadra": "LEC",
    "qt_i": 4,
    "qt_a": 8,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 5,
    "qt_a_m": 8,
-   "fvm_m": 9
+   "fvm_m": 6
   },
   {
    "id": 7620,
@@ -3011,10 +3011,10 @@
    "squadra": "PAR",
    "qt_i": 1,
    "qt_a": 8,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 1,
    "qt_a_m": 8,
-   "fvm_m": 12
+   "fvm_m": 10
   },
   {
    "id": 2404,
@@ -3076,10 +3076,10 @@
    "squadra": "FIO",
    "qt_i": 3,
    "qt_a": 7,
-   "fvm": 12,
+   "fvm": 10,
    "qt_i_m": 3,
    "qt_a_m": 7,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 4465,
@@ -3115,10 +3115,10 @@
    "squadra": "GEN",
    "qt_i": 11,
    "qt_a": 7,
-   "fvm": 23,
+   "fvm": 22,
    "qt_i_m": 11,
    "qt_a_m": 7,
-   "fvm_m": 23
+   "fvm_m": 22
   },
   {
    "id": 5791,
@@ -3206,10 +3206,10 @@
    "squadra": "PAR",
    "qt_i": 8,
    "qt_a": 7,
-   "fvm": 16,
+   "fvm": 18,
    "qt_i_m": 8,
    "qt_a_m": 7,
-   "fvm_m": 16
+   "fvm_m": 18
   },
   {
    "id": 6898,
@@ -3219,10 +3219,10 @@
    "squadra": "PAR",
    "qt_i": 5,
    "qt_a": 7,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 15
+   "fvm_m": 14
   },
   {
    "id": 6207,
@@ -3245,10 +3245,10 @@
    "squadra": "ROM",
    "qt_i": 1,
    "qt_a": 7,
-   "fvm": 5,
+   "fvm": 3,
    "qt_i_m": 1,
    "qt_a_m": 7,
-   "fvm_m": 5
+   "fvm_m": 3
   },
   {
    "id": 5735,
@@ -3258,10 +3258,10 @@
    "squadra": "SAS",
    "qt_i": 7,
    "qt_a": 7,
-   "fvm": 7,
+   "fvm": 5,
    "qt_i_m": 7,
    "qt_a_m": 7,
-   "fvm_m": 7
+   "fvm_m": 5
   },
   {
    "id": 6956,
@@ -3271,10 +3271,10 @@
    "squadra": "UDI",
    "qt_i": 13,
    "qt_a": 7,
-   "fvm": 14,
+   "fvm": 11,
    "qt_i_m": 13,
    "qt_a_m": 7,
-   "fvm_m": 14
+   "fvm_m": 11
   },
   {
    "id": 5641,
@@ -3284,10 +3284,10 @@
    "squadra": "COM",
    "qt_i": 9,
    "qt_a": 7,
-   "fvm": 14,
+   "fvm": 15,
    "qt_i_m": 10,
    "qt_a_m": 7,
-   "fvm_m": 15
+   "fvm_m": 16
   },
   {
    "id": 7563,
@@ -3310,10 +3310,10 @@
    "squadra": "SAS",
    "qt_i": 5,
    "qt_a": 7,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 5850,
@@ -3336,10 +3336,10 @@
    "squadra": "BOL",
    "qt_i": 3,
    "qt_a": 7,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 4,
    "qt_a_m": 7,
-   "fvm_m": 14
+   "fvm_m": 13
   },
   {
    "id": 5526,
@@ -3401,10 +3401,10 @@
    "squadra": "BOL",
    "qt_i": 8,
    "qt_a": 6,
-   "fvm": 22,
+   "fvm": 20,
    "qt_i_m": 7,
    "qt_a_m": 6,
-   "fvm_m": 22
+   "fvm_m": 20
   },
   {
    "id": 7274,
@@ -3453,10 +3453,10 @@
    "squadra": "COM",
    "qt_i": 6,
    "qt_a": 6,
-   "fvm": 19,
+   "fvm": 23,
    "qt_i_m": 6,
    "qt_a_m": 6,
-   "fvm_m": 19
+   "fvm_m": 23
   },
   {
    "id": 6815,
@@ -3466,10 +3466,10 @@
    "squadra": "CAG",
    "qt_i": 2,
    "qt_a": 6,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 2,
    "qt_a_m": 6,
-   "fvm_m": 9
+   "fvm_m": 8
   },
   {
    "id": 7464,
@@ -3479,10 +3479,10 @@
    "squadra": "FIO",
    "qt_i": 6,
    "qt_a": 6,
-   "fvm": 8,
+   "fvm": 7,
    "qt_i_m": 7,
    "qt_a_m": 6,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 4947,
@@ -3505,10 +3505,10 @@
    "squadra": "FRO",
    "qt_i": 4,
    "qt_a": 6,
-   "fvm": 13,
+   "fvm": 12,
    "qt_i_m": 4,
    "qt_a_m": 6,
-   "fvm_m": 13
+   "fvm_m": 12
   },
   {
    "id": 5514,
@@ -3531,10 +3531,10 @@
    "squadra": "INT",
    "qt_i": 2,
    "qt_a": 6,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 2,
    "qt_a_m": 6,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 2514,
@@ -3557,10 +3557,10 @@
    "squadra": "INT",
    "qt_i": 4,
    "qt_a": 6,
-   "fvm": 9,
+   "fvm": 8,
    "qt_i_m": 5,
    "qt_a_m": 6,
-   "fvm_m": 9
+   "fvm_m": 8
   },
   {
    "id": 218,
@@ -3648,10 +3648,10 @@
    "squadra": "LEC",
    "qt_i": 4,
    "qt_a": 6,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 4,
    "qt_a_m": 6,
-   "fvm_m": 12
+   "fvm_m": 11
   },
   {
    "id": 6990,
@@ -3661,10 +3661,10 @@
    "squadra": "LEC",
    "qt_i": 5,
    "qt_a": 6,
-   "fvm": 12,
+   "fvm": 10,
    "qt_i_m": 5,
    "qt_a_m": 6,
-   "fvm_m": 12
+   "fvm_m": 10
   },
   {
    "id": 6015,
@@ -3700,10 +3700,10 @@
    "squadra": "NAP",
    "qt_i": 14,
    "qt_a": 6,
-   "fvm": 13,
+   "fvm": 14,
    "qt_i_m": 15,
    "qt_a_m": 7,
-   "fvm_m": 13
+   "fvm_m": 14
   },
   {
    "id": 6663,
@@ -3726,10 +3726,10 @@
    "squadra": "PAR",
    "qt_i": 3,
    "qt_a": 6,
-   "fvm": 11,
+   "fvm": 23,
    "qt_i_m": 3,
    "qt_a_m": 6,
-   "fvm_m": 11
+   "fvm_m": 20
   },
   {
    "id": 5844,
@@ -3739,10 +3739,10 @@
    "squadra": "SAS",
    "qt_i": 10,
    "qt_a": 6,
-   "fvm": 14,
+   "fvm": 20,
    "qt_i_m": 10,
    "qt_a_m": 6,
-   "fvm_m": 14
+   "fvm_m": 20
   },
   {
    "id": 6170,
@@ -3791,10 +3791,10 @@
    "squadra": "VEN",
    "qt_i": 5,
    "qt_a": 6,
-   "fvm": 20,
+   "fvm": 19,
    "qt_i_m": 4,
    "qt_a_m": 6,
-   "fvm_m": 17
+   "fvm_m": 16
   },
   {
    "id": 6229,
@@ -3804,7 +3804,7 @@
    "squadra": "PAR",
    "qt_i": 11,
    "qt_a": 6,
-   "fvm": 13,
+   "fvm": 11,
    "qt_i_m": 11,
    "qt_a_m": 6,
    "fvm_m": 10
@@ -3817,10 +3817,10 @@
    "squadra": "INT",
    "qt_i": 12,
    "qt_a": 6,
-   "fvm": 15,
+   "fvm": 13,
    "qt_i_m": 11,
    "qt_a_m": 6,
-   "fvm_m": 15
+   "fvm_m": 13
   },
   {
    "id": 7069,
@@ -3843,10 +3843,10 @@
    "squadra": "LAZ",
    "qt_i": 7,
    "qt_a": 6,
-   "fvm": 12,
+   "fvm": 7,
    "qt_i_m": 7,
    "qt_a_m": 6,
-   "fvm_m": 12
+   "fvm_m": 7
   },
   {
    "id": 7619,
@@ -3869,10 +3869,10 @@
    "squadra": "COM",
    "qt_i": 8,
    "qt_a": 6,
-   "fvm": 3,
+   "fvm": 1,
    "qt_i_m": 8,
    "qt_a_m": 6,
-   "fvm_m": 3
+   "fvm_m": 1
   },
   {
    "id": 6319,
@@ -3947,10 +3947,10 @@
    "squadra": "CAG",
    "qt_i": 3,
    "qt_a": 5,
-   "fvm": 11,
+   "fvm": 13,
    "qt_i_m": 4,
    "qt_a_m": 5,
-   "fvm_m": 13
+   "fvm_m": 15
   },
   {
    "id": 6010,
@@ -3986,10 +3986,10 @@
    "squadra": "COM",
    "qt_i": 12,
    "qt_a": 5,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 11,
    "qt_a_m": 5,
-   "fvm_m": 12
+   "fvm_m": 11
   },
   {
    "id": 2521,
@@ -3999,10 +3999,10 @@
    "squadra": "FIO",
    "qt_i": 13,
    "qt_a": 5,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 13,
    "qt_a_m": 5,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 5603,
@@ -4038,10 +4038,10 @@
    "squadra": "FIO",
    "qt_i": 8,
    "qt_a": 5,
-   "fvm": 16,
+   "fvm": 12,
    "qt_i_m": 8,
    "qt_a_m": 5,
-   "fvm_m": 16
+   "fvm_m": 12
   },
   {
    "id": 6506,
@@ -4090,10 +4090,10 @@
    "squadra": "LAZ",
    "qt_i": 6,
    "qt_a": 5,
-   "fvm": 12,
+   "fvm": 13,
    "qt_i_m": 7,
    "qt_a_m": 5,
-   "fvm_m": 15
+   "fvm_m": 16
   },
   {
    "id": 5029,
@@ -4103,7 +4103,7 @@
    "squadra": "LEC",
    "qt_i": 9,
    "qt_a": 5,
-   "fvm": 13,
+   "fvm": 12,
    "qt_i_m": 8,
    "qt_a_m": 6,
    "fvm_m": 10
@@ -4142,10 +4142,10 @@
    "squadra": "NAP",
    "qt_i": 2,
    "qt_a": 5,
-   "fvm": 13,
+   "fvm": 11,
    "qt_i_m": 2,
    "qt_a_m": 5,
-   "fvm_m": 13
+   "fvm_m": 11
   },
   {
    "id": 5840,
@@ -4246,10 +4246,10 @@
    "squadra": "SAS",
    "qt_i": 7,
    "qt_a": 5,
-   "fvm": 10,
+   "fvm": 13,
    "qt_i_m": 7,
    "qt_a_m": 5,
-   "fvm_m": 10
+   "fvm_m": 13
   },
   {
    "id": 6426,
@@ -4272,10 +4272,10 @@
    "squadra": "UDI",
    "qt_i": 9,
    "qt_a": 5,
-   "fvm": 7,
+   "fvm": 5,
    "qt_i_m": 9,
    "qt_a_m": 5,
-   "fvm_m": 7
+   "fvm_m": 5
   },
   {
    "id": 6925,
@@ -4298,10 +4298,10 @@
    "squadra": "UDI",
    "qt_i": 4,
    "qt_a": 5,
-   "fvm": 3,
+   "fvm": 1,
    "qt_i_m": 3,
    "qt_a_m": 4,
-   "fvm_m": 3
+   "fvm_m": 1
   },
   {
    "id": 6681,
@@ -4311,10 +4311,10 @@
    "squadra": "VEN",
    "qt_i": 2,
    "qt_a": 5,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 2,
    "qt_a_m": 5,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 5695,
@@ -4350,10 +4350,10 @@
    "squadra": "CAG",
    "qt_i": 13,
    "qt_a": 5,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 12,
    "qt_a_m": 4,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 7154,
@@ -4467,10 +4467,10 @@
    "squadra": "BOL",
    "qt_i": 5,
    "qt_a": 4,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 5,
    "qt_a_m": 4,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 4210,
@@ -4506,10 +4506,10 @@
    "squadra": "CAG",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 12,
+   "fvm": 13,
    "qt_i_m": 7,
    "qt_a_m": 4,
-   "fvm_m": 13
+   "fvm_m": 14
   },
   {
    "id": 1871,
@@ -4519,10 +4519,10 @@
    "squadra": "CAG",
    "qt_i": 3,
    "qt_a": 4,
-   "fvm": 10,
+   "fvm": 7,
    "qt_i_m": 3,
    "qt_a_m": 4,
-   "fvm_m": 13
+   "fvm_m": 8
   },
   {
    "id": 6424,
@@ -4688,10 +4688,10 @@
    "squadra": "GEN",
    "qt_i": 4,
    "qt_a": 4,
-   "fvm": 6,
+   "fvm": 3,
    "qt_i_m": 5,
    "qt_a_m": 4,
-   "fvm_m": 6
+   "fvm_m": 3
   },
   {
    "id": 6766,
@@ -4740,10 +4740,10 @@
    "squadra": "LEC",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 8,
+   "fvm": 5,
    "qt_i_m": 6,
    "qt_a_m": 4,
-   "fvm_m": 8
+   "fvm_m": 5
   },
   {
    "id": 7525,
@@ -4818,10 +4818,10 @@
    "squadra": "MON",
    "qt_i": 4,
    "qt_a": 4,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 4,
    "qt_a_m": 4,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 7477,
@@ -4857,10 +4857,10 @@
    "squadra": "PAR",
    "qt_i": 5,
    "qt_a": 4,
-   "fvm": 1,
+   "fvm": 3,
    "qt_i_m": 5,
    "qt_a_m": 4,
-   "fvm_m": 1
+   "fvm_m": 3
   },
   {
    "id": 7260,
@@ -4896,10 +4896,10 @@
    "squadra": "SAS",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 5,
+   "fvm": 7,
    "qt_i_m": 7,
    "qt_a_m": 4,
-   "fvm_m": 5
+   "fvm_m": 7
   },
   {
    "id": 7526,
@@ -4935,10 +4935,10 @@
    "squadra": "TOR",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 5,
+   "fvm": 7,
    "qt_i_m": 6,
    "qt_a_m": 3,
-   "fvm_m": 5
+   "fvm_m": 7
   },
   {
    "id": 4994,
@@ -4974,10 +4974,10 @@
    "squadra": "UDI",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 12,
+   "fvm": 9,
    "qt_i_m": 6,
    "qt_a_m": 4,
-   "fvm_m": 12
+   "fvm_m": 9
   },
   {
    "id": 7538,
@@ -5065,10 +5065,10 @@
    "squadra": "PAR",
    "qt_i": 8,
    "qt_a": 4,
-   "fvm": 10,
+   "fvm": 9,
    "qt_i_m": 8,
    "qt_a_m": 4,
-   "fvm_m": 10
+   "fvm_m": 9
   },
   {
    "id": 5680,
@@ -5104,10 +5104,10 @@
    "squadra": "FIO",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 8,
    "qt_a_m": 4,
-   "fvm_m": 7
+   "fvm_m": 6
   },
   {
    "id": 5751,
@@ -5117,10 +5117,10 @@
    "squadra": "TOR",
    "qt_i": 5,
    "qt_a": 4,
-   "fvm": 4,
+   "fvm": 5,
    "qt_i_m": 5,
    "qt_a_m": 4,
-   "fvm_m": 4
+   "fvm_m": 5
   },
   {
    "id": 6024,
@@ -5156,10 +5156,10 @@
    "squadra": "BOL",
    "qt_i": 4,
    "qt_a": 3,
-   "fvm": 12,
+   "fvm": 11,
    "qt_i_m": 4,
    "qt_a_m": 3,
-   "fvm_m": 15
+   "fvm_m": 14
   },
   {
    "id": 7532,
@@ -5312,10 +5312,10 @@
    "squadra": "LAZ",
    "qt_i": 2,
    "qt_a": 3,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 2,
    "qt_a_m": 3,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 6632,
@@ -5338,10 +5338,10 @@
    "squadra": "LEC",
    "qt_i": 6,
    "qt_a": 3,
-   "fvm": 7,
+   "fvm": 5,
    "qt_i_m": 5,
    "qt_a_m": 4,
-   "fvm_m": 7
+   "fvm_m": 5
   },
   {
    "id": 4401,
@@ -5390,10 +5390,10 @@
    "squadra": "MIL",
    "qt_i": 4,
    "qt_a": 3,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 4,
    "qt_a_m": 3,
-   "fvm_m": 7
+   "fvm_m": 6
   },
   {
    "id": 4485,
@@ -5416,10 +5416,10 @@
    "squadra": "MON",
    "qt_i": 1,
    "qt_a": 3,
-   "fvm": 2,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 3,
-   "fvm_m": 2
+   "fvm_m": 1
   },
   {
    "id": 2155,
@@ -5442,10 +5442,10 @@
    "squadra": "NAP",
    "qt_i": 6,
    "qt_a": 3,
-   "fvm": 9,
+   "fvm": 7,
    "qt_i_m": 7,
    "qt_a_m": 3,
-   "fvm_m": 9
+   "fvm_m": 7
   },
   {
    "id": 6215,
@@ -5494,10 +5494,10 @@
    "squadra": "PAR",
    "qt_i": 7,
    "qt_a": 3,
-   "fvm": 13,
+   "fvm": 14,
    "qt_i_m": 7,
    "qt_a_m": 3,
-   "fvm_m": 13
+   "fvm_m": 14
   },
   {
    "id": 7209,
@@ -5546,10 +5546,10 @@
    "squadra": "TOR",
    "qt_i": 4,
    "qt_a": 3,
-   "fvm": 7,
+   "fvm": 4,
    "qt_i_m": 5,
    "qt_a_m": 3,
-   "fvm_m": 8
+   "fvm_m": 4
   },
   {
    "id": 5007,
@@ -5559,10 +5559,10 @@
    "squadra": "LEC",
    "qt_i": 1,
    "qt_a": 3,
-   "fvm": 12,
+   "fvm": 6,
    "qt_i_m": 1,
    "qt_a_m": 3,
-   "fvm_m": 15
+   "fvm_m": 7
   },
   {
    "id": 4263,
@@ -5611,10 +5611,10 @@
    "squadra": "UDI",
    "qt_i": 3,
    "qt_a": 3,
-   "fvm": 12,
+   "fvm": 7,
    "qt_i_m": 3,
    "qt_a_m": 3,
-   "fvm_m": 15
+   "fvm_m": 7
   },
   {
    "id": 7161,
@@ -5676,10 +5676,10 @@
    "squadra": "VEN",
    "qt_i": 8,
    "qt_a": 3,
-   "fvm": 5,
+   "fvm": 4,
    "qt_i_m": 7,
    "qt_a_m": 2,
-   "fvm_m": 5
+   "fvm_m": 4
   },
   {
    "id": 7146,
@@ -5767,10 +5767,10 @@
    "squadra": "TOR",
    "qt_i": 1,
    "qt_a": 3,
-   "fvm": 1,
+   "fvm": 5,
    "qt_i_m": 1,
    "qt_a_m": 3,
-   "fvm_m": 1
+   "fvm_m": 5
   },
   {
    "id": 4,
@@ -5858,10 +5858,10 @@
    "squadra": "BOL",
    "qt_i": 5,
    "qt_a": 2,
-   "fvm": 7,
+   "fvm": 5,
    "qt_i_m": 6,
    "qt_a_m": 2,
-   "fvm_m": 8
+   "fvm_m": 5
   },
   {
    "id": 6225,
@@ -5936,10 +5936,10 @@
    "squadra": "GEN",
    "qt_i": 2,
    "qt_a": 2,
-   "fvm": 2,
+   "fvm": 1,
    "qt_i_m": 2,
    "qt_a_m": 2,
-   "fvm_m": 2
+   "fvm_m": 1
   },
   {
    "id": 6822,
@@ -5975,10 +5975,10 @@
    "squadra": "LEC",
    "qt_i": 1,
    "qt_a": 2,
-   "fvm": 3,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 2,
-   "fvm_m": 3
+   "fvm_m": 1
   },
   {
    "id": 7319,
@@ -6001,10 +6001,10 @@
    "squadra": "LEC",
    "qt_i": 5,
    "qt_a": 2,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 5,
    "qt_a_m": 2,
-   "fvm_m": 7
+   "fvm_m": 6
   },
   {
    "id": 6519,
@@ -6053,10 +6053,10 @@
    "squadra": "PAR",
    "qt_i": 1,
    "qt_a": 2,
-   "fvm": 4,
+   "fvm": 5,
    "qt_i_m": 1,
    "qt_a_m": 2,
-   "fvm_m": 4
+   "fvm_m": 5
   },
   {
    "id": 6149,
@@ -6144,10 +6144,10 @@
    "squadra": "SAS",
    "qt_i": 2,
    "qt_a": 2,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 2,
    "qt_a_m": 2,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 6717,
@@ -6170,10 +6170,10 @@
    "squadra": "TOR",
    "qt_i": 3,
    "qt_a": 2,
-   "fvm": 2,
+   "fvm": 1,
    "qt_i_m": 2,
    "qt_a_m": 1,
-   "fvm_m": 2
+   "fvm_m": 1
   },
   {
    "id": 5820,
@@ -6183,10 +6183,10 @@
    "squadra": "UDI",
    "qt_i": 4,
    "qt_a": 2,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 6,
    "qt_a_m": 3,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 7312,
@@ -6222,10 +6222,10 @@
    "squadra": "UDI",
    "qt_i": 2,
    "qt_a": 2,
-   "fvm": 8,
+   "fvm": 7,
    "qt_i_m": 2,
    "qt_a_m": 2,
-   "fvm_m": 8
+   "fvm_m": 7
   },
   {
    "id": 7249,
@@ -6313,10 +6313,10 @@
    "squadra": "CAG",
    "qt_i": 4,
    "qt_a": 2,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 4,
    "qt_a_m": 2,
-   "fvm_m": 7
+   "fvm_m": 6
   },
   {
    "id": 7092,
@@ -6339,10 +6339,10 @@
    "squadra": "VEN",
    "qt_i": 3,
    "qt_a": 2,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 2,
    "qt_a_m": 2,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 7627,
@@ -6352,10 +6352,10 @@
    "squadra": "BOL",
    "qt_i": 2,
    "qt_a": 2,
-   "fvm": 7,
+   "fvm": 4,
    "qt_i_m": 2,
    "qt_a_m": 2,
-   "fvm_m": 7
+   "fvm_m": 4
   },
   {
    "id": 7647,
@@ -6365,10 +6365,10 @@
    "squadra": "LEC",
    "qt_i": 1,
    "qt_a": 2,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 1,
    "qt_a_m": 2,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 2297,
@@ -6911,10 +6911,10 @@
    "squadra": "LAZ",
    "qt_i": 4,
    "qt_a": 1,
-   "fvm": 7,
+   "fvm": 6,
    "qt_i_m": 5,
    "qt_a_m": 1,
-   "fvm_m": 8
+   "fvm_m": 7
   },
   {
    "id": 7345,
@@ -6924,10 +6924,10 @@
    "squadra": "LAZ",
    "qt_i": 1,
    "qt_a": 1,
-   "fvm": 2,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 1,
-   "fvm_m": 2
+   "fvm_m": 1
   },
   {
    "id": 2401,
@@ -7106,10 +7106,10 @@
    "squadra": "PAR",
    "qt_i": 4,
    "qt_a": 1,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 4,
    "qt_a_m": 1,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 7048,
@@ -7158,10 +7158,10 @@
    "squadra": "SAS",
    "qt_i": 3,
    "qt_a": 1,
-   "fvm": 3,
+   "fvm": 2,
    "qt_i_m": 3,
    "qt_a_m": 1,
-   "fvm_m": 3
+   "fvm_m": 2
   },
   {
    "id": 6189,
@@ -7379,10 +7379,10 @@
    "squadra": "VEN",
    "qt_i": 3,
    "qt_a": 1,
-   "fvm": 4,
+   "fvm": 2,
    "qt_i_m": 3,
    "qt_a_m": 1,
-   "fvm_m": 4
+   "fvm_m": 2
   },
   {
    "id": 6673,
@@ -7730,10 +7730,10 @@
    "squadra": "COM",
    "qt_i": 3,
    "qt_a": 1,
-   "fvm": 4,
+   "fvm": 2,
    "qt_i_m": 4,
    "qt_a_m": 2,
-   "fvm_m": 4
+   "fvm_m": 2
   },
   {
    "id": 7611,
@@ -7899,10 +7899,10 @@
    "squadra": "CAG",
    "qt_i": 1,
    "qt_a": 1,
-   "fvm": 2,
+   "fvm": 5,
    "qt_i_m": 1,
    "qt_a_m": 1,
-   "fvm_m": 2
+   "fvm_m": 5
   }
  ],
  "fonte": "html"

@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-14T00:02:22.116Z",
+ "aggiornato": "2026-12-14T13:52:45.809Z",
  "giornata": 15,
- "totale": 91,
+ "totale": 90,
  "giocatori": [
   {
    "id": 6680,
@@ -1008,18 +1008,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5562.png?v=971",
    "stato": "infortunato",
    "nota": "sindrome femoro-rotulea, ipotesi rientro da metà gennaio",
-   "matchId": 18099,
-   "giornata": 15
-  },
-  {
-   "id": 6434,
-   "nome": "Yildiz",
-   "squadraSlug": "juventus",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
-   "stato": "infortunato",
-   "nota": "frattura metatarso piede sinistro, rientro dalla seconda metà di dicembre",
    "matchId": 18099,
    "giornata": 15
   },
