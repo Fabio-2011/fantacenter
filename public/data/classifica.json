@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T13:52:45.809Z",
+ "aggiornato": "2026-12-15T11:05:24.984Z",
  "fonte": "espn",
  "squadre": [
   {
@@ -91,13 +91,13 @@
    "squadra": "Juventus",
    "squadraSlug": "juventus",
    "punti": 24,
-   "giocate": 14,
+   "giocate": 15,
    "vinte": 7,
    "pareggiate": 3,
-   "perse": 4,
-   "golFatti": 23,
-   "golSubiti": 15,
-   "differenzaReti": 8,
+   "perse": 5,
+   "golFatti": 24,
+   "golSubiti": 17,
+   "differenzaReti": 7,
    "espnId": "111"
   },
   {
@@ -116,6 +116,20 @@
   },
   {
    "posizione": 9,
+   "squadra": "Atalanta",
+   "squadraSlug": "atalanta",
+   "punti": 22,
+   "giocate": 15,
+   "vinte": 6,
+   "pareggiate": 4,
+   "perse": 5,
+   "golFatti": 28,
+   "golSubiti": 27,
+   "differenzaReti": 1,
+   "espnId": "105"
+  },
+  {
+   "posizione": 10,
    "squadra": "Napoli",
    "squadraSlug": "napoli",
    "punti": 20,
@@ -129,31 +143,17 @@
    "espnId": "114"
   },
   {
-   "posizione": 10,
-   "squadra": "Atalanta",
-   "squadraSlug": "atalanta",
-   "punti": 19,
-   "giocate": 14,
-   "vinte": 5,
-   "pareggiate": 4,
-   "perse": 5,
-   "golFatti": 25,
-   "golSubiti": 27,
-   "differenzaReti": -2,
-   "espnId": "105"
-  },
-  {
    "posizione": 11,
    "squadra": "Genoa",
    "squadraSlug": "genoa",
    "punti": 17,
-   "giocate": 14,
+   "giocate": 15,
    "vinte": 5,
    "pareggiate": 2,
-   "perse": 7,
+   "perse": 8,
    "golFatti": 15,
-   "golSubiti": 22,
-   "differenzaReti": -7,
+   "golSubiti": 25,
+   "differenzaReti": -10,
    "espnId": "3263"
   },
   {
@@ -188,14 +188,14 @@
    "posizione": 14,
    "squadra": "Monza",
    "squadraSlug": "monza",
-   "punti": 13,
-   "giocate": 14,
-   "vinte": 4,
+   "punti": 16,
+   "giocate": 15,
+   "vinte": 5,
    "pareggiate": 1,
    "perse": 9,
-   "golFatti": 22,
-   "golSubiti": 29,
-   "differenzaReti": -7,
+   "golFatti": 24,
+   "golSubiti": 30,
+   "differenzaReti": -6,
    "espnId": "4007"
   },
   {

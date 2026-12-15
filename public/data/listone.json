@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T13:52:45.809Z",
+ "aggiornato": "2026-12-15T11:05:24.984Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -20,10 +20,10 @@
    "asterisco": false,
    "squadra": "ROM",
    "qt_i": 34,
-   "qt_a": 40,
+   "qt_a": 41,
    "fvm": 515,
    "qt_i_m": 34,
-   "qt_a_m": 40,
+   "qt_a_m": 41,
    "fvm_m": 515
   },
   {
@@ -46,10 +46,10 @@
    "asterisco": false,
    "squadra": "INT",
    "qt_i": 35,
-   "qt_a": 33,
+   "qt_a": 35,
    "fvm": 390,
    "qt_i_m": 35,
-   "qt_a_m": 33,
+   "qt_a_m": 35,
    "fvm_m": 390
   },
   {
@@ -66,17 +66,30 @@
    "fvm_m": 240
   },
   {
+   "id": 2423,
+   "nome": "Pulisic",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 25,
+   "qt_a": 31,
+   "fvm": 215,
+   "qt_i_m": 23,
+   "qt_a_m": 31,
+   "fvm_m": 215
+  },
+  {
    "id": 6435,
    "nome": "Krstovic",
    "squadra_slug": "atalanta",
    "asterisco": false,
    "squadra": "ATA",
    "qt_i": 18,
-   "qt_a": 29,
-   "fvm": 200,
+   "qt_a": 30,
+   "fvm": 225,
    "qt_i_m": 17,
-   "qt_a_m": 28,
-   "fvm_m": 200
+   "qt_a_m": 30,
+   "fvm_m": 225
   },
   {
    "id": 6875,
@@ -105,19 +118,6 @@
    "fvm_m": 170
   },
   {
-   "id": 2423,
-   "nome": "Pulisic",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 25,
-   "qt_a": 29,
-   "fvm": 215,
-   "qt_i_m": 23,
-   "qt_a_m": 29,
-   "fvm_m": 215
-  },
-  {
    "id": 7071,
    "nome": "Esposito F.P.",
    "squadra_slug": "inter",
@@ -131,30 +131,43 @@
    "fvm_m": 140
   },
   {
+   "id": 632,
+   "nome": "Zaccagni",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 16,
+   "qt_a": 26,
+   "fvm": 155,
+   "qt_i_m": 15,
+   "qt_a_m": 25,
+   "fvm_m": 155
+  },
+  {
+   "id": 5734,
+   "nome": "Soulè",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 12,
+   "qt_a": 26,
+   "fvm": 100,
+   "qt_i_m": 13,
+   "qt_a_m": 26,
+   "fvm_m": 100
+  },
+  {
    "id": 7556,
    "nome": "Mora",
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
    "qt_i": 19,
-   "qt_a": 27,
+   "qt_a": 26,
    "fvm": 110,
    "qt_i_m": 18,
    "qt_a_m": 26,
    "fvm_m": 110
-  },
-  {
-   "id": 2194,
-   "nome": "Calhanoglu",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 27,
-   "qt_a": 25,
-   "fvm": 140,
-   "qt_i_m": 28,
-   "qt_a_m": 25,
-   "fvm_m": 160
   },
   {
    "id": 7523,
@@ -170,30 +183,43 @@
    "fvm_m": 230
   },
   {
-   "id": 5734,
-   "nome": "Soulè",
-   "squadra_slug": "roma",
+   "id": 2194,
+   "nome": "Calhanoglu",
+   "squadra_slug": "inter",
    "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 12,
-   "qt_a": 25,
-   "fvm": 100,
-   "qt_i_m": 13,
-   "qt_a_m": 26,
-   "fvm_m": 100
+   "squadra": "INT",
+   "qt_i": 27,
+   "qt_a": 24,
+   "fvm": 140,
+   "qt_i_m": 28,
+   "qt_a_m": 24,
+   "fvm_m": 160
   },
   {
-   "id": 632,
-   "nome": "Zaccagni",
-   "squadra_slug": "lazio",
+   "id": 2517,
+   "nome": "De Bruyne",
+   "squadra_slug": "napoli",
    "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 16,
+   "squadra": "NAP",
+   "qt_i": 15,
    "qt_a": 24,
-   "fvm": 155,
-   "qt_i_m": 15,
+   "fvm": 85,
+   "qt_i_m": 14,
+   "qt_a_m": 23,
+   "fvm_m": 85
+  },
+  {
+   "id": 6752,
+   "nome": "Woltemade",
+   "squadra_slug": "juventus",
+   "asterisco": false,
+   "squadra": "JUV",
+   "qt_i": 23,
+   "qt_a": 24,
+   "fvm": 80,
+   "qt_i_m": 23,
    "qt_a_m": 24,
-   "fvm_m": 155
+   "fvm_m": 80
   },
   {
    "id": 7472,
@@ -202,10 +228,10 @@
    "asterisco": false,
    "squadra": "FRO",
    "qt_i": 7,
-   "qt_a": 22,
+   "qt_a": 23,
    "fvm": 103,
    "qt_i_m": 8,
-   "qt_a_m": 23,
+   "qt_a_m": 24,
    "fvm_m": 123
   },
   {
@@ -215,10 +241,10 @@
    "asterisco": false,
    "squadra": "LAZ",
    "qt_i": 9,
-   "qt_a": 22,
+   "qt_a": 23,
    "fvm": 145,
    "qt_i_m": 8,
-   "qt_a_m": 21,
+   "qt_a_m": 23,
    "fvm_m": 145
   },
   {
@@ -228,37 +254,11 @@
    "asterisco": false,
    "squadra": "LAZ",
    "qt_i": 6,
-   "qt_a": 22,
+   "qt_a": 23,
    "fvm": 165,
    "qt_i_m": 6,
-   "qt_a_m": 22,
+   "qt_a_m": 23,
    "fvm_m": 165
-  },
-  {
-   "id": 2517,
-   "nome": "De Bruyne",
-   "squadra_slug": "napoli",
-   "asterisco": false,
-   "squadra": "NAP",
-   "qt_i": 15,
-   "qt_a": 22,
-   "fvm": 85,
-   "qt_i_m": 14,
-   "qt_a_m": 22,
-   "fvm_m": 85
-  },
-  {
-   "id": 7181,
-   "nome": "Wesley",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 17,
-   "qt_a": 22,
-   "fvm": 95,
-   "qt_i_m": 16,
-   "qt_a_m": 21,
-   "fvm_m": 95
   },
   {
    "id": 6372,
@@ -267,37 +267,11 @@
    "asterisco": false,
    "squadra": "MIL",
    "qt_i": 12,
-   "qt_a": 22,
+   "qt_a": 23,
    "fvm": 110,
    "qt_i_m": 12,
-   "qt_a_m": 22,
+   "qt_a_m": 23,
    "fvm_m": 110
-  },
-  {
-   "id": 6752,
-   "nome": "Woltemade",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 23,
-   "qt_a": 22,
-   "fvm": 70,
-   "qt_i_m": 23,
-   "qt_a_m": 22,
-   "fvm_m": 70
-  },
-  {
-   "id": 2167,
-   "nome": "Orsolini",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 26,
-   "qt_a": 20,
-   "fvm": 100,
-   "qt_i_m": 25,
-   "qt_a_m": 19,
-   "fvm_m": 100
   },
   {
    "id": 6869,
@@ -306,24 +280,11 @@
    "asterisco": false,
    "squadra": "COM",
    "qt_i": 10,
-   "qt_a": 20,
+   "qt_a": 22,
    "fvm": 100,
    "qt_i_m": 10,
-   "qt_a_m": 20,
+   "qt_a_m": 22,
    "fvm_m": 100
-  },
-  {
-   "id": 7126,
-   "nome": "Baturina",
-   "squadra_slug": "como",
-   "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 19,
-   "qt_a": 20,
-   "fvm": 82,
-   "qt_i_m": 18,
-   "qt_a_m": 20,
-   "fvm_m": 82
   },
   {
    "id": 6530,
@@ -332,50 +293,11 @@
    "asterisco": false,
    "squadra": "FRO",
    "qt_i": 9,
-   "qt_a": 20,
+   "qt_a": 22,
    "fvm": 85,
    "qt_i_m": 10,
-   "qt_a_m": 20,
+   "qt_a_m": 22,
    "fvm_m": 90
-  },
-  {
-   "id": 254,
-   "nome": "Dimarco",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 32,
-   "qt_a": 20,
-   "fvm": 115,
-   "qt_i_m": 30,
-   "qt_a_m": 20,
-   "fvm_m": 115
-  },
-  {
-   "id": 2848,
-   "nome": "Frattesi",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 7,
-   "qt_a": 20,
-   "fvm": 153,
-   "qt_i_m": 7,
-   "qt_a_m": 20,
-   "fvm_m": 153
-  },
-  {
-   "id": 6052,
-   "nome": "Hojlund",
-   "squadra_slug": "napoli",
-   "asterisco": false,
-   "squadra": "NAP",
-   "qt_i": 28,
-   "qt_a": 20,
-   "fvm": 120,
-   "qt_i_m": 28,
-   "qt_a_m": 20,
-   "fvm_m": 120
   },
   {
    "id": 6646,
@@ -384,10 +306,10 @@
    "asterisco": false,
    "squadra": "TOR",
    "qt_i": 9,
-   "qt_a": 20,
+   "qt_a": 22,
    "fvm": 77,
    "qt_i_m": 10,
-   "qt_a_m": 21,
+   "qt_a_m": 22,
    "fvm_m": 74
   },
   {
@@ -397,11 +319,50 @@
    "asterisco": false,
    "squadra": "FRO",
    "qt_i": 8,
-   "qt_a": 20,
+   "qt_a": 22,
    "fvm": 70,
    "qt_i_m": 8,
-   "qt_a_m": 20,
+   "qt_a_m": 22,
    "fvm_m": 70
+  },
+  {
+   "id": 2848,
+   "nome": "Frattesi",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 7,
+   "qt_a": 21,
+   "fvm": 153,
+   "qt_i_m": 7,
+   "qt_a_m": 21,
+   "fvm_m": 153
+  },
+  {
+   "id": 7181,
+   "nome": "Wesley",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 17,
+   "qt_a": 21,
+   "fvm": 95,
+   "qt_i_m": 16,
+   "qt_a_m": 21,
+   "fvm_m": 95
+  },
+  {
+   "id": 4777,
+   "nome": "McTominay",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "squadra": "NAP",
+   "qt_i": 28,
+   "qt_a": 20,
+   "fvm": 170,
+   "qt_i_m": 28,
+   "qt_a_m": 20,
+   "fvm_m": 170
   },
   {
    "id": 7600,
@@ -430,17 +391,30 @@
    "fvm_m": 42
   },
   {
-   "id": 184,
-   "nome": "Bernardeschi",
+   "id": 5298,
+   "nome": "Pobega",
    "squadra_slug": "bologna",
    "asterisco": false,
    "squadra": "BOL",
-   "qt_i": 9,
+   "qt_i": 6,
    "qt_a": 19,
-   "fvm": 38,
-   "qt_i_m": 9,
-   "qt_a_m": 19,
-   "fvm_m": 38
+   "fvm": 23,
+   "qt_i_m": 7,
+   "qt_a_m": 18,
+   "fvm_m": 28
+  },
+  {
+   "id": 2167,
+   "nome": "Orsolini",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 26,
+   "qt_a": 19,
+   "fvm": 100,
+   "qt_i_m": 25,
+   "qt_a_m": 18,
+   "fvm_m": 100
   },
   {
    "id": 4463,
@@ -452,8 +426,47 @@
    "qt_a": 19,
    "fvm": 23,
    "qt_i_m": 14,
-   "qt_a_m": 19,
+   "qt_a_m": 20,
    "fvm_m": 23
+  },
+  {
+   "id": 7126,
+   "nome": "Baturina",
+   "squadra_slug": "como",
+   "asterisco": false,
+   "squadra": "COM",
+   "qt_i": 19,
+   "qt_a": 19,
+   "fvm": 82,
+   "qt_i_m": 18,
+   "qt_a_m": 19,
+   "fvm_m": 82
+  },
+  {
+   "id": 254,
+   "nome": "Dimarco",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 32,
+   "qt_a": 19,
+   "fvm": 115,
+   "qt_i_m": 30,
+   "qt_a_m": 18,
+   "fvm_m": 115
+  },
+  {
+   "id": 1870,
+   "nome": "Barella",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 17,
+   "qt_a": 19,
+   "fvm": 68,
+   "qt_i_m": 17,
+   "qt_a_m": 19,
+   "fvm_m": 68
   },
   {
    "id": 2788,
@@ -463,62 +476,114 @@
    "squadra": "JUV",
    "qt_i": 15,
    "qt_a": 19,
-   "fvm": 75,
+   "fvm": 70,
    "qt_i_m": 15,
    "qt_a_m": 19,
-   "fvm_m": 75
+   "fvm_m": 70
   },
   {
-   "id": 4777,
-   "nome": "McTominay",
+   "id": 6482,
+   "nome": "Mandas",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 9,
+   "qt_a": 19,
+   "fvm": 70,
+   "qt_i_m": 9,
+   "qt_a_m": 19,
+   "fvm_m": 70
+  },
+  {
+   "id": 7314,
+   "nome": "Taylor K.",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 13,
+   "qt_a": 19,
+   "fvm": 67,
+   "qt_i_m": 13,
+   "qt_a_m": 19,
+   "fvm_m": 67
+  },
+  {
+   "id": 6052,
+   "nome": "Hojlund",
    "squadra_slug": "napoli",
    "asterisco": false,
    "squadra": "NAP",
    "qt_i": 28,
    "qt_a": 19,
-   "fvm": 170,
+   "fvm": 120,
    "qt_i_m": 28,
    "qt_a_m": 19,
-   "fvm_m": 170
+   "fvm_m": 120
   },
   {
-   "id": 7078,
-   "nome": "Mastantuono",
-   "squadra_slug": "fiorentina",
+   "id": 2061,
+   "nome": "Simeone",
+   "squadra_slug": "torino",
    "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 12,
+   "squadra": "TOR",
+   "qt_i": 15,
    "qt_a": 19,
-   "fvm": 60,
-   "qt_i_m": 12,
+   "fvm": 61,
+   "qt_i_m": 15,
    "qt_a_m": 19,
-   "fvm_m": 60
+   "fvm_m": 58
   },
   {
-   "id": 5298,
-   "nome": "Pobega",
+   "id": 5422,
+   "nome": "Zalewski",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 6,
+   "qt_a": 18,
+   "fvm": 45,
+   "qt_i_m": 5,
+   "qt_a_m": 18,
+   "fvm_m": 45
+  },
+  {
+   "id": 4734,
+   "nome": "Miranda J.",
    "squadra_slug": "bologna",
    "asterisco": false,
    "squadra": "BOL",
-   "qt_i": 6,
+   "qt_i": 8,
    "qt_a": 18,
-   "fvm": 23,
-   "qt_i_m": 7,
+   "fvm": 45,
+   "qt_i_m": 8,
    "qt_a_m": 18,
-   "fvm_m": 28
+   "fvm_m": 45
   },
   {
-   "id": 6204,
-   "nome": "Kvernadze",
+   "id": 184,
+   "nome": "Bernardeschi",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 9,
+   "qt_a": 18,
+   "fvm": 38,
+   "qt_i_m": 9,
+   "qt_a_m": 18,
+   "fvm_m": 38
+  },
+  {
+   "id": 5436,
+   "nome": "Raimondo",
    "squadra_slug": "frosinone",
    "asterisco": false,
    "squadra": "FRO",
-   "qt_i": 4,
+   "qt_i": 7,
    "qt_a": 18,
-   "fvm": 42,
-   "qt_i_m": 5,
+   "fvm": 50,
+   "qt_i_m": 6,
    "qt_a_m": 18,
-   "fvm_m": 44
+   "fvm_m": 47
   },
   {
    "id": 4970,
@@ -534,19 +599,6 @@
    "fvm_m": 30
   },
   {
-   "id": 1870,
-   "nome": "Barella",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 17,
-   "qt_a": 18,
-   "fvm": 68,
-   "qt_i_m": 17,
-   "qt_a_m": 18,
-   "fvm_m": 68
-  },
-  {
    "id": 152,
    "nome": "Zielinski",
    "squadra_slug": "inter",
@@ -558,32 +610,6 @@
    "qt_i_m": 10,
    "qt_a_m": 18,
    "fvm_m": 35
-  },
-  {
-   "id": 6482,
-   "nome": "Mandas",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 9,
-   "qt_a": 18,
-   "fvm": 70,
-   "qt_i_m": 9,
-   "qt_a_m": 18,
-   "fvm_m": 70
-  },
-  {
-   "id": 7314,
-   "nome": "Taylor K.",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 13,
-   "qt_a": 18,
-   "fvm": 67,
-   "qt_i_m": 13,
-   "qt_a_m": 18,
-   "fvm_m": 67
   },
   {
    "id": 4510,
@@ -599,19 +625,6 @@
    "fvm_m": 75
   },
   {
-   "id": 6397,
-   "nome": "Ramos G.",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 27,
-   "qt_a": 18,
-   "fvm": 120,
-   "qt_i_m": 27,
-   "qt_a_m": 18,
-   "fvm_m": 120
-  },
-  {
    "id": 7023,
    "nome": "Pellegrino M.",
    "squadra_slug": "fiorentina",
@@ -623,32 +636,6 @@
    "qt_i_m": 15,
    "qt_a_m": 18,
    "fvm_m": 67
-  },
-  {
-   "id": 309,
-   "nome": "Dybala",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 14,
-   "qt_a": 18,
-   "fvm": 40,
-   "qt_i_m": 15,
-   "qt_a_m": 18,
-   "fvm_m": 40
-  },
-  {
-   "id": 2061,
-   "nome": "Simeone",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 15,
-   "qt_a": 18,
-   "fvm": 61,
-   "qt_i_m": 15,
-   "qt_a_m": 18,
-   "fvm_m": 58
   },
   {
    "id": 6684,
@@ -664,17 +651,17 @@
    "fvm_m": 36
   },
   {
-   "id": 5422,
-   "nome": "Zalewski",
-   "squadra_slug": "atalanta",
+   "id": 7546,
+   "nome": "Robinson J.",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 6,
-   "qt_a": 17,
-   "fvm": 38,
-   "qt_i_m": 5,
-   "qt_a_m": 17,
-   "fvm_m": 38
+   "squadra": "MON",
+   "qt_i": 4,
+   "qt_a": 18,
+   "fvm": 43,
+   "qt_i_m": 4,
+   "qt_a_m": 18,
+   "fvm_m": 43
   },
   {
    "id": 5995,
@@ -684,23 +671,10 @@
    "squadra": "ATA",
    "qt_i": 17,
    "qt_a": 17,
-   "fvm": 66,
+   "fvm": 64,
    "qt_i_m": 18,
    "qt_a_m": 17,
-   "fvm_m": 63
-  },
-  {
-   "id": 4734,
-   "nome": "Miranda J.",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 8,
-   "qt_a": 17,
-   "fvm": 45,
-   "qt_i_m": 8,
-   "qt_a_m": 17,
-   "fvm_m": 45
+   "fvm_m": 64
   },
   {
    "id": 5559,
@@ -716,17 +690,17 @@
    "fvm_m": 63
   },
   {
-   "id": 5436,
-   "nome": "Raimondo",
+   "id": 6204,
+   "nome": "Kvernadze",
    "squadra_slug": "frosinone",
    "asterisco": false,
    "squadra": "FRO",
-   "qt_i": 7,
+   "qt_i": 4,
    "qt_a": 17,
-   "fvm": 50,
-   "qt_i_m": 6,
-   "qt_a_m": 17,
-   "fvm_m": 47
+   "fvm": 42,
+   "qt_i_m": 5,
+   "qt_a_m": 18,
+   "fvm_m": 44
   },
   {
    "id": 5877,
@@ -738,7 +712,7 @@
    "qt_a": 17,
    "fvm": 35,
    "qt_i_m": 8,
-   "qt_a_m": 18,
+   "qt_a_m": 17,
    "fvm_m": 35
   },
   {
@@ -751,7 +725,7 @@
    "qt_a": 17,
    "fvm": 53,
    "qt_i_m": 9,
-   "qt_a_m": 18,
+   "qt_a_m": 17,
    "fvm_m": 55
   },
   {
@@ -768,30 +742,30 @@
    "fvm_m": 37
   },
   {
-   "id": 5841,
-   "nome": "Svilar",
+   "id": 779,
+   "nome": "Cristante",
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
-   "qt_i": 18,
+   "qt_i": 8,
    "qt_a": 17,
-   "fvm": 65,
-   "qt_i_m": 18,
+   "fvm": 51,
+   "qt_i_m": 9,
    "qt_a_m": 17,
-   "fvm_m": 65
+   "fvm_m": 61
   },
   {
-   "id": 4807,
-   "nome": "Hermoso",
+   "id": 309,
+   "nome": "Dybala",
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
-   "qt_i": 10,
+   "qt_i": 14,
    "qt_a": 17,
-   "fvm": 45,
-   "qt_i_m": 10,
+   "fvm": 40,
+   "qt_i_m": 15,
    "qt_a_m": 17,
-   "fvm_m": 45
+   "fvm_m": 40
   },
   {
    "id": 6821,
@@ -807,17 +781,17 @@
    "fvm_m": 41
   },
   {
-   "id": 7546,
-   "nome": "Robinson J.",
-   "squadra_slug": "monza",
+   "id": 7078,
+   "nome": "Mastantuono",
+   "squadra_slug": "fiorentina",
    "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 4,
+   "squadra": "FIO",
+   "qt_i": 12,
    "qt_a": 17,
-   "fvm": 40,
-   "qt_i_m": 4,
+   "fvm": 60,
+   "qt_i_m": 12,
    "qt_a_m": 17,
-   "fvm_m": 40
+   "fvm_m": 60
   },
   {
    "id": 133,
@@ -872,43 +846,121 @@
    "fvm_m": 12
   },
   {
-   "id": 779,
-   "nome": "Cristante",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 8,
-   "qt_a": 16,
-   "fvm": 51,
-   "qt_i_m": 9,
-   "qt_a_m": 16,
-   "fvm_m": 61
-  },
-  {
-   "id": 6572,
-   "nome": "Castro S.",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 14,
-   "qt_a": 16,
-   "fvm": 30,
-   "qt_i_m": 13,
-   "qt_a_m": 16,
-   "fvm_m": 27
-  },
-  {
-   "id": 2038,
-   "nome": "Pinamonti",
+   "id": 5620,
+   "nome": "Tavares N.",
    "squadra_slug": "lazio",
    "asterisco": false,
    "squadra": "LAZ",
-   "qt_i": 13,
+   "qt_i": 6,
    "qt_a": 16,
-   "fvm": 20,
+   "fvm": 75,
+   "qt_i_m": 6,
+   "qt_a_m": 16,
+   "fvm_m": 75
+  },
+  {
+   "id": 5504,
+   "nome": "Coulibaly L.",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 6,
+   "qt_a": 16,
+   "fvm": 15,
+   "qt_i_m": 7,
+   "qt_a_m": 16,
+   "fvm_m": 20
+  },
+  {
+   "id": 5833,
+   "nome": "Gila",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 12,
+   "qt_a": 16,
+   "fvm": 42,
    "qt_i_m": 12,
    "qt_a_m": 16,
-   "fvm_m": 17
+   "fvm_m": 42
+  },
+  {
+   "id": 6397,
+   "nome": "Ramos G.",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 27,
+   "qt_a": 16,
+   "fvm": 120,
+   "qt_i_m": 27,
+   "qt_a_m": 16,
+   "fvm_m": 120
+  },
+  {
+   "id": 7485,
+   "nome": "Mangas",
+   "squadra_slug": "monza",
+   "asterisco": false,
+   "squadra": "MON",
+   "qt_i": 6,
+   "qt_a": 16,
+   "fvm": 26,
+   "qt_i_m": 6,
+   "qt_a_m": 16,
+   "fvm_m": 26
+  },
+  {
+   "id": 4807,
+   "nome": "Hermoso",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 10,
+   "qt_a": 16,
+   "fvm": 45,
+   "qt_i_m": 10,
+   "qt_a_m": 16,
+   "fvm_m": 45
+  },
+  {
+   "id": 5589,
+   "nome": "Konè M.",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 10,
+   "qt_a": 16,
+   "fvm": 45,
+   "qt_i_m": 11,
+   "qt_a_m": 16,
+   "fvm_m": 50
+  },
+  {
+   "id": 2766,
+   "nome": "Zaniolo",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
+   "qt_i": 18,
+   "qt_a": 16,
+   "fvm": 75,
+   "qt_i_m": 17,
+   "qt_a_m": 15,
+   "fvm_m": 75
+  },
+  {
+   "id": 4705,
+   "nome": "Balerdi",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 6,
+   "qt_a": 16,
+   "fvm": 25,
+   "qt_i_m": 6,
+   "qt_a_m": 16,
+   "fvm_m": 25
   },
   {
    "id": 6966,
@@ -924,97 +976,6 @@
    "fvm_m": 60
   },
   {
-   "id": 6531,
-   "nome": "Jimenez A.",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 8,
-   "qt_a": 15,
-   "fvm": 31,
-   "qt_i_m": 9,
-   "qt_a_m": 16,
-   "fvm_m": 31
-  },
-  {
-   "id": 7436,
-   "nome": "Alajbegovic",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 12,
-   "qt_a": 15,
-   "fvm": 30,
-   "qt_i_m": 12,
-   "qt_a_m": 15,
-   "fvm_m": 30
-  },
-  {
-   "id": 5951,
-   "nome": "Kolo Muani",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 26,
-   "qt_a": 15,
-   "fvm": 60,
-   "qt_i_m": 26,
-   "qt_a_m": 15,
-   "fvm_m": 57
-  },
-  {
-   "id": 5620,
-   "nome": "Tavares N.",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 6,
-   "qt_a": 15,
-   "fvm": 75,
-   "qt_i_m": 6,
-   "qt_a_m": 15,
-   "fvm_m": 75
-  },
-  {
-   "id": 5504,
-   "nome": "Coulibaly L.",
-   "squadra_slug": "lecce",
-   "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 6,
-   "qt_a": 15,
-   "fvm": 15,
-   "qt_i_m": 7,
-   "qt_a_m": 15,
-   "fvm_m": 20
-  },
-  {
-   "id": 5833,
-   "nome": "Gila",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 12,
-   "qt_a": 15,
-   "fvm": 42,
-   "qt_i_m": 12,
-   "qt_a_m": 15,
-   "fvm_m": 42
-  },
-  {
-   "id": 7485,
-   "nome": "Mangas",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 6,
-   "qt_a": 15,
-   "fvm": 27,
-   "qt_i_m": 6,
-   "qt_a_m": 15,
-   "fvm_m": 27
-  },
-  {
    "id": 7120,
    "nome": "Lang",
    "squadra_slug": "napoli",
@@ -1028,30 +989,43 @@
    "fvm_m": 27
   },
   {
-   "id": 5589,
-   "nome": "Konè M.",
+   "id": 5841,
+   "nome": "Svilar",
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
-   "qt_i": 10,
+   "qt_i": 18,
    "qt_a": 15,
-   "fvm": 45,
-   "qt_i_m": 11,
-   "qt_a_m": 16,
-   "fvm_m": 50
+   "fvm": 65,
+   "qt_i_m": 18,
+   "qt_a_m": 15,
+   "fvm_m": 65
   },
   {
-   "id": 6060,
-   "nome": "Laurientè",
-   "squadra_slug": "sassuolo",
+   "id": 6572,
+   "nome": "Castro S.",
+   "squadra_slug": "roma",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 15,
+   "squadra": "ROM",
+   "qt_i": 14,
    "qt_a": 15,
-   "fvm": 38,
-   "qt_i_m": 16,
+   "fvm": 30,
+   "qt_i_m": 13,
+   "qt_a_m": 16,
+   "fvm_m": 27
+  },
+  {
+   "id": 2038,
+   "nome": "Pinamonti",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 13,
+   "qt_a": 15,
+   "fvm": 20,
+   "qt_i_m": 12,
    "qt_a_m": 15,
-   "fvm_m": 38
+   "fvm_m": 17
   },
   {
    "id": 6827,
@@ -1080,19 +1054,6 @@
    "fvm_m": 90
   },
   {
-   "id": 4705,
-   "nome": "Balerdi",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 6,
-   "qt_a": 15,
-   "fvm": 25,
-   "qt_i_m": 6,
-   "qt_a_m": 15,
-   "fvm_m": 25
-  },
-  {
    "id": 4436,
    "nome": "Cambiaghi",
    "squadra_slug": "bologna",
@@ -1115,8 +1076,47 @@
    "qt_a": 14,
    "fvm": 18,
    "qt_i_m": 7,
-   "qt_a_m": 14,
+   "qt_a_m": 13,
    "fvm_m": 23
+  },
+  {
+   "id": 6531,
+   "nome": "Jimenez A.",
+   "squadra_slug": "fiorentina",
+   "asterisco": false,
+   "squadra": "FIO",
+   "qt_i": 8,
+   "qt_a": 14,
+   "fvm": 31,
+   "qt_i_m": 9,
+   "qt_a_m": 15,
+   "fvm_m": 31
+  },
+  {
+   "id": 1933,
+   "nome": "Mandragora",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 9,
+   "qt_a": 14,
+   "fvm": 32,
+   "qt_i_m": 9,
+   "qt_a_m": 14,
+   "fvm_m": 32
+  },
+  {
+   "id": 6238,
+   "nome": "Oyono A.",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "squadra": "FRO",
+   "qt_i": 5,
+   "qt_a": 14,
+   "fvm": 15,
+   "qt_i_m": 5,
+   "qt_a_m": 14,
+   "fvm_m": 15
   },
   {
    "id": 6917,
@@ -1132,6 +1132,19 @@
    "fvm_m": 28
   },
   {
+   "id": 6669,
+   "nome": "Bonny",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 7,
+   "qt_a": 14,
+   "fvm": 12,
+   "qt_i_m": 6,
+   "qt_a_m": 14,
+   "fvm_m": 10
+  },
+  {
    "id": 5761,
    "nome": "Zhegrova",
    "squadra_slug": "juventus",
@@ -1139,10 +1152,36 @@
    "squadra": "JUV",
    "qt_i": 6,
    "qt_a": 14,
-   "fvm": 20,
+   "fvm": 18,
    "qt_i_m": 5,
    "qt_a_m": 14,
-   "fvm_m": 20
+   "fvm_m": 18
+  },
+  {
+   "id": 7436,
+   "nome": "Alajbegovic",
+   "squadra_slug": "juventus",
+   "asterisco": false,
+   "squadra": "JUV",
+   "qt_i": 12,
+   "qt_a": 14,
+   "fvm": 25,
+   "qt_i_m": 12,
+   "qt_a_m": 14,
+   "fvm_m": 25
+  },
+  {
+   "id": 5951,
+   "nome": "Kolo Muani",
+   "squadra_slug": "juventus",
+   "asterisco": false,
+   "squadra": "JUV",
+   "qt_i": 26,
+   "qt_a": 14,
+   "fvm": 60,
+   "qt_i_m": 26,
+   "qt_a_m": 14,
+   "fvm_m": 57
   },
   {
    "id": 4312,
@@ -1165,23 +1204,23 @@
    "squadra": "MON",
    "qt_i": 5,
    "qt_a": 14,
-   "fvm": 17,
+   "fvm": 16,
    "qt_i_m": 5,
    "qt_a_m": 14,
-   "fvm_m": 17
+   "fvm_m": 16
   },
   {
-   "id": 531,
-   "nome": "Berardi",
+   "id": 6060,
+   "nome": "Laurientè",
    "squadra_slug": "sassuolo",
    "asterisco": false,
    "squadra": "SAS",
-   "qt_i": 18,
+   "qt_i": 15,
    "qt_a": 14,
-   "fvm": 58,
-   "qt_i_m": 19,
-   "qt_a_m": 14,
-   "fvm_m": 58
+   "fvm": 38,
+   "qt_i_m": 16,
+   "qt_a_m": 15,
+   "fvm_m": 38
   },
   {
    "id": 5555,
@@ -1195,19 +1234,6 @@
    "qt_i_m": 6,
    "qt_a_m": 14,
    "fvm_m": 13
-  },
-  {
-   "id": 2766,
-   "nome": "Zaniolo",
-   "squadra_slug": "udinese",
-   "asterisco": false,
-   "squadra": "UDI",
-   "qt_i": 18,
-   "qt_a": 14,
-   "fvm": 75,
-   "qt_i_m": 17,
-   "qt_a_m": 14,
-   "fvm_m": 75
   },
   {
    "id": 4998,
@@ -1249,17 +1275,30 @@
    "fvm_m": 18
   },
   {
-   "id": 7220,
-   "nome": "Belghali",
-   "squadra_slug": "torino",
+   "id": 4479,
+   "nome": "Elmas",
+   "squadra_slug": "atalanta",
    "asterisco": false,
-   "squadra": "TOR",
+   "squadra": "ATA",
    "qt_i": 7,
    "qt_a": 14,
-   "fvm": 20,
+   "fvm": 60,
    "qt_i_m": 7,
    "qt_a_m": 14,
-   "fvm_m": 20
+   "fvm_m": 60
+  },
+  {
+   "id": 2137,
+   "nome": "Scamacca",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 19,
+   "qt_a": 13,
+   "fvm": 25,
+   "qt_i_m": 18,
+   "qt_a_m": 13,
+   "fvm_m": 22
   },
   {
    "id": 7374,
@@ -1275,56 +1314,30 @@
    "fvm_m": 10
   },
   {
-   "id": 2097,
-   "nome": "Kean",
+   "id": 6967,
+   "nome": "Diao",
    "squadra_slug": "como",
    "asterisco": false,
    "squadra": "COM",
-   "qt_i": 25,
-   "qt_a": 13,
-   "fvm": 15,
-   "qt_i_m": 25,
-   "qt_a_m": 13,
-   "fvm_m": 12
-  },
-  {
-   "id": 6238,
-   "nome": "Oyono A.",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 5,
-   "qt_a": 13,
-   "fvm": 15,
-   "qt_i_m": 5,
-   "qt_a_m": 13,
-   "fvm_m": 15
-  },
-  {
-   "id": 6217,
-   "nome": "Bisseck",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
    "qt_i": 11,
    "qt_a": 13,
-   "fvm": 20,
-   "qt_i_m": 11,
-   "qt_a_m": 13,
-   "fvm_m": 20
+   "fvm": 28,
+   "qt_i_m": 12,
+   "qt_a_m": 14,
+   "fvm_m": 30
   },
   {
-   "id": 6669,
-   "nome": "Bonny",
-   "squadra_slug": "inter",
+   "id": 4973,
+   "nome": "McKennie",
+   "squadra_slug": "juventus",
    "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 7,
+   "squadra": "JUV",
+   "qt_i": 17,
    "qt_a": 13,
-   "fvm": 12,
-   "qt_i_m": 6,
+   "fvm": 52,
+   "qt_i_m": 17,
    "qt_a_m": 13,
-   "fvm_m": 10
+   "fvm_m": 52
   },
   {
    "id": 6884,
@@ -1334,10 +1347,36 @@
    "squadra": "JUV",
    "qt_i": 12,
    "qt_a": 13,
-   "fvm": 40,
+   "fvm": 35,
    "qt_i_m": 11,
+   "qt_a_m": 12,
+   "fvm_m": 35
+  },
+  {
+   "id": 7012,
+   "nome": "Provstgaard",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 3,
+   "qt_a": 13,
+   "fvm": 33,
+   "qt_i_m": 3,
    "qt_a_m": 13,
-   "fvm_m": 40
+   "fvm_m": 33
+  },
+  {
+   "id": 7131,
+   "nome": "Floriani Mussolini",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 3,
+   "qt_a": 13,
+   "fvm": 29,
+   "qt_i_m": 3,
+   "qt_a_m": 13,
+   "fvm_m": 29
   },
   {
    "id": 2606,
@@ -1366,6 +1405,19 @@
    "fvm_m": 20
   },
   {
+   "id": 2170,
+   "nome": "Milinkovic-Savic V.",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "squadra": "NAP",
+   "qt_i": 5,
+   "qt_a": 13,
+   "fvm": 23,
+   "qt_i_m": 5,
+   "qt_a_m": 13,
+   "fvm_m": 23
+  },
+  {
    "id": 6190,
    "nome": "Pisilli",
    "squadra_slug": "roma",
@@ -1379,30 +1431,43 @@
    "fvm_m": 17
   },
   {
-   "id": 4964,
-   "nome": "Vicario",
-   "squadra_slug": "juventus",
+   "id": 2528,
+   "nome": "Matic",
+   "squadra_slug": "sassuolo",
    "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 16,
+   "squadra": "SAS",
+   "qt_i": 5,
    "qt_a": 13,
-   "fvm": 54,
-   "qt_i_m": 16,
-   "qt_a_m": 13,
-   "fvm_m": 54
+   "fvm": 16,
+   "qt_i_m": 6,
+   "qt_a_m": 12,
+   "fvm_m": 21
   },
   {
-   "id": 4479,
-   "nome": "Elmas",
-   "squadra_slug": "atalanta",
+   "id": 531,
+   "nome": "Berardi",
+   "squadra_slug": "sassuolo",
    "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 7,
+   "squadra": "SAS",
+   "qt_i": 18,
    "qt_a": 13,
-   "fvm": 45,
-   "qt_i_m": 7,
+   "fvm": 58,
+   "qt_i_m": 19,
    "qt_a_m": 13,
-   "fvm_m": 45
+   "fvm_m": 58
+  },
+  {
+   "id": 7599,
+   "nome": "Lulli",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 1,
+   "qt_a": 13,
+   "fvm": 26,
+   "qt_i_m": 1,
+   "qt_a_m": 13,
+   "fvm_m": 26
   },
   {
    "id": 1850,
@@ -1412,10 +1477,23 @@
    "squadra": "ATA",
    "qt_i": 12,
    "qt_a": 13,
-   "fvm": 20,
+   "fvm": 22,
    "qt_i_m": 12,
    "qt_a_m": 13,
-   "fvm_m": 25
+   "fvm_m": 22
+  },
+  {
+   "id": 7220,
+   "nome": "Belghali",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 7,
+   "qt_a": 13,
+   "fvm": 20,
+   "qt_i_m": 7,
+   "qt_a_m": 13,
+   "fvm_m": 20
   },
   {
    "id": 5498,
@@ -1429,6 +1507,19 @@
    "qt_i_m": 3,
    "qt_a_m": 12,
    "fvm_m": 12
+  },
+  {
+   "id": 5858,
+   "nome": "Ferguson",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 7,
+   "qt_a": 12,
+   "fvm": 25,
+   "qt_i_m": 8,
+   "qt_a_m": 12,
+   "fvm_m": 30
   },
   {
    "id": 4360,
@@ -1457,56 +1548,17 @@
    "fvm_m": 25
   },
   {
-   "id": 6967,
-   "nome": "Diao",
+   "id": 2097,
+   "nome": "Kean",
    "squadra_slug": "como",
    "asterisco": false,
    "squadra": "COM",
-   "qt_i": 11,
-   "qt_a": 12,
-   "fvm": 28,
-   "qt_i_m": 12,
-   "qt_a_m": 13,
-   "fvm_m": 30
-  },
-  {
-   "id": 1933,
-   "nome": "Mandragora",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 9,
-   "qt_a": 12,
-   "fvm": 32,
-   "qt_i_m": 9,
-   "qt_a_m": 12,
-   "fvm_m": 32
-  },
-  {
-   "id": 7469,
-   "nome": "Bracaglia",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 5,
+   "qt_i": 25,
    "qt_a": 12,
    "fvm": 15,
-   "qt_i_m": 5,
+   "qt_i_m": 25,
    "qt_a_m": 12,
-   "fvm_m": 16
-  },
-  {
-   "id": 6020,
-   "nome": "Ellertsson",
-   "squadra_slug": "genoa",
-   "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 6,
-   "qt_a": 12,
-   "fvm": 23,
-   "qt_i_m": 7,
-   "qt_a_m": 11,
-   "fvm_m": 25
+   "fvm_m": 12
   },
   {
    "id": 5823,
@@ -1522,43 +1574,17 @@
    "fvm_m": 16
   },
   {
-   "id": 4973,
-   "nome": "McKennie",
-   "squadra_slug": "juventus",
+   "id": 6217,
+   "nome": "Bisseck",
+   "squadra_slug": "inter",
    "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 17,
+   "squadra": "INT",
+   "qt_i": 11,
    "qt_a": 12,
-   "fvm": 50,
-   "qt_i_m": 17,
+   "fvm": 20,
+   "qt_i_m": 11,
    "qt_a_m": 12,
-   "fvm_m": 50
-  },
-  {
-   "id": 7012,
-   "nome": "Provstgaard",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 3,
-   "qt_a": 12,
-   "fvm": 33,
-   "qt_i_m": 3,
-   "qt_a_m": 12,
-   "fvm_m": 33
-  },
-  {
-   "id": 7131,
-   "nome": "Floriani Mussolini",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 3,
-   "qt_a": 12,
-   "fvm": 29,
-   "qt_i_m": 3,
-   "qt_a_m": 12,
-   "fvm_m": 29
+   "fvm_m": 20
   },
   {
    "id": 6191,
@@ -1570,45 +1596,6 @@
    "qt_a": 12,
    "fvm": 18,
    "qt_i_m": 1,
-   "qt_a_m": 12,
-   "fvm_m": 23
-  },
-  {
-   "id": 6629,
-   "nome": "Dele-Bashiru",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 5,
-   "qt_a": 12,
-   "fvm": 10,
-   "qt_i_m": 5,
-   "qt_a_m": 12,
-   "fvm_m": 10
-  },
-  {
-   "id": 7203,
-   "nome": "Jashari",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 4,
-   "qt_a": 12,
-   "fvm": 25,
-   "qt_i_m": 4,
-   "qt_a_m": 12,
-   "fvm_m": 30
-  },
-  {
-   "id": 2170,
-   "nome": "Milinkovic-Savic V.",
-   "squadra_slug": "napoli",
-   "asterisco": false,
-   "squadra": "NAP",
-   "qt_i": 5,
-   "qt_a": 12,
-   "fvm": 23,
-   "qt_i_m": 5,
    "qt_a_m": 12,
    "fvm_m": 23
   },
@@ -1626,6 +1613,19 @@
    "fvm_m": 14
   },
   {
+   "id": 4287,
+   "nome": "Lobotka",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "squadra": "NAP",
+   "qt_i": 7,
+   "qt_a": 12,
+   "fvm": 12,
+   "qt_i_m": 8,
+   "qt_a_m": 12,
+   "fvm_m": 17
+  },
+  {
    "id": 4317,
    "nome": "Ndicka",
    "squadra_slug": "roma",
@@ -1639,17 +1639,17 @@
    "fvm_m": 30
   },
   {
-   "id": 2528,
-   "nome": "Matic",
-   "squadra_slug": "sassuolo",
+   "id": 6248,
+   "nome": "Stankovic F.",
+   "squadra_slug": "venezia",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 5,
+   "squadra": "VEN",
+   "qt_i": 6,
    "qt_a": 12,
-   "fvm": 16,
+   "fvm": 14,
    "qt_i_m": 6,
    "qt_a_m": 12,
-   "fvm_m": 21
+   "fvm_m": 14
   },
   {
    "id": 6727,
@@ -1665,17 +1665,17 @@
    "fvm_m": 31
   },
   {
-   "id": 7599,
-   "nome": "Lulli",
-   "squadra_slug": "roma",
+   "id": 4964,
+   "nome": "Vicario",
+   "squadra_slug": "juventus",
    "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 1,
+   "squadra": "JUV",
+   "qt_i": 16,
    "qt_a": 12,
-   "fvm": 26,
-   "qt_i_m": 1,
+   "fvm": 45,
+   "qt_i_m": 16,
    "qt_a_m": 12,
-   "fvm_m": 26
+   "fvm_m": 45
   },
   {
    "id": 7612,
@@ -1730,19 +1730,6 @@
    "fvm_m": 20
   },
   {
-   "id": 2137,
-   "nome": "Scamacca",
-   "squadra_slug": "atalanta",
-   "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 19,
-   "qt_a": 11,
-   "fvm": 20,
-   "qt_i_m": 18,
-   "qt_a_m": 11,
-   "fvm_m": 17
-  },
-  {
    "id": 5036,
    "nome": "Caqueret",
    "squadra_slug": "como",
@@ -1765,21 +1752,73 @@
    "qt_a": 11,
    "fvm": 13,
    "qt_i_m": 5,
-   "qt_a_m": 11,
+   "qt_a_m": 10,
    "fvm_m": 13
   },
   {
-   "id": 6434,
-   "nome": "Yildiz",
+   "id": 7469,
+   "nome": "Bracaglia",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "squadra": "FRO",
+   "qt_i": 5,
+   "qt_a": 11,
+   "fvm": 15,
+   "qt_i_m": 5,
+   "qt_a_m": 11,
+   "fvm_m": 16
+  },
+  {
+   "id": 6020,
+   "nome": "Ellertsson",
+   "squadra_slug": "genoa",
+   "asterisco": false,
+   "squadra": "GEN",
+   "qt_i": 6,
+   "qt_a": 11,
+   "fvm": 23,
+   "qt_i_m": 7,
+   "qt_a_m": 11,
+   "fvm_m": 25
+  },
+  {
+   "id": 2832,
+   "nome": "Boga",
    "squadra_slug": "juventus",
    "asterisco": false,
    "squadra": "JUV",
-   "qt_i": 23,
+   "qt_i": 6,
    "qt_a": 11,
-   "fvm": 45,
-   "qt_i_m": 24,
-   "qt_a_m": 12,
-   "fvm_m": 45
+   "fvm": 14,
+   "qt_i_m": 7,
+   "qt_a_m": 11,
+   "fvm_m": 14
+  },
+  {
+   "id": 6629,
+   "nome": "Dele-Bashiru",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 5,
+   "qt_a": 11,
+   "fvm": 10,
+   "qt_i_m": 5,
+   "qt_a_m": 11,
+   "fvm_m": 10
+  },
+  {
+   "id": 5500,
+   "nome": "Cancellieri",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 9,
+   "qt_a": 11,
+   "fvm": 12,
+   "qt_i_m": 8,
+   "qt_a_m": 11,
+   "fvm_m": 12
   },
   {
    "id": 6989,
@@ -1795,17 +1834,30 @@
    "fvm_m": 17
   },
   {
-   "id": 7001,
-   "nome": "N'Dri",
-   "squadra_slug": "lecce",
+   "id": 4751,
+   "nome": "Tomori",
+   "squadra_slug": "milan",
    "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 3,
+   "squadra": "MIL",
+   "qt_i": 7,
    "qt_a": 11,
-   "fvm": 11,
+   "fvm": 12,
+   "qt_i_m": 7,
+   "qt_a_m": 11,
+   "fvm_m": 12
+  },
+  {
+   "id": 7203,
+   "nome": "Jashari",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 4,
+   "qt_a": 11,
+   "fvm": 25,
    "qt_i_m": 4,
-   "qt_a_m": 10,
-   "fvm_m": 11
+   "qt_a_m": 11,
+   "fvm_m": 30
   },
   {
    "id": 4409,
@@ -1821,17 +1873,30 @@
    "fvm_m": 38
   },
   {
-   "id": 4287,
-   "nome": "Lobotka",
-   "squadra_slug": "napoli",
+   "id": 7411,
+   "nome": "Daffara",
+   "squadra_slug": "parma",
    "asterisco": false,
-   "squadra": "NAP",
+   "squadra": "PAR",
    "qt_i": 7,
    "qt_a": 11,
+   "fvm": 11,
+   "qt_i_m": 7,
+   "qt_a_m": 11,
+   "fvm_m": 11
+  },
+  {
+   "id": 6631,
+   "nome": "Ghilardi",
+   "squadra_slug": "roma",
+   "asterisco": false,
+   "squadra": "ROM",
+   "qt_i": 4,
+   "qt_a": 11,
    "fvm": 12,
-   "qt_i_m": 8,
-   "qt_a_m": 12,
-   "fvm_m": 17
+   "qt_i_m": 4,
+   "qt_a_m": 11,
+   "fvm_m": 12
   },
   {
    "id": 6677,
@@ -1860,17 +1925,17 @@
    "fvm_m": 10
   },
   {
-   "id": 5637,
-   "nome": "Davis K.",
+   "id": 6021,
+   "nome": "Abankwah",
    "squadra_slug": "udinese",
    "asterisco": false,
    "squadra": "UDI",
-   "qt_i": 19,
+   "qt_i": 1,
    "qt_a": 11,
-   "fvm": 25,
-   "qt_i_m": 19,
+   "fvm": 15,
+   "qt_i_m": 1,
    "qt_a_m": 11,
-   "fvm_m": 22
+   "fvm_m": 15
   },
   {
    "id": 7484,
@@ -1886,56 +1951,17 @@
    "fvm_m": 18
   },
   {
-   "id": 6537,
-   "nome": "Goglichidze",
-   "squadra_slug": "monza",
+   "id": 5336,
+   "nome": "Nzola",
+   "squadra_slug": "cagliari",
    "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 2,
+   "squadra": "CAG",
+   "qt_i": 4,
    "qt_a": 11,
-   "fvm": 5,
-   "qt_i_m": 3,
-   "qt_a_m": 11,
-   "fvm_m": 7
-  },
-  {
-   "id": 4179,
-   "nome": "Gonzalez N.",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 11,
-   "qt_a": 11,
-   "fvm": 21,
-   "qt_i_m": 10,
-   "qt_a_m": 10,
-   "fvm_m": 21
-  },
-  {
-   "id": 5675,
-   "nome": "Theate",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 8,
-   "qt_a": 11,
-   "fvm": 11,
-   "qt_i_m": 9,
+   "fvm": 15,
+   "qt_i_m": 4,
    "qt_a_m": 11,
    "fvm_m": 12
-  },
-  {
-   "id": 7625,
-   "nome": "Goncalves P.",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 12,
-   "qt_a": 11,
-   "fvm": 30,
-   "qt_i_m": 12,
-   "qt_a_m": 11,
-   "fvm_m": 30
   },
   {
    "id": 5119,
@@ -1945,10 +1971,10 @@
    "squadra": "ATA",
    "qt_i": 12,
    "qt_a": 10,
-   "fvm": 7,
+   "fvm": 8,
    "qt_i_m": 12,
    "qt_a_m": 10,
-   "fvm_m": 7
+   "fvm_m": 8
   },
   {
    "id": 4371,
@@ -1958,23 +1984,10 @@
    "squadra": "ATA",
    "qt_i": 13,
    "qt_a": 10,
-   "fvm": 8,
+   "fvm": 7,
    "qt_i_m": 14,
-   "qt_a_m": 11,
-   "fvm_m": 8
-  },
-  {
-   "id": 5858,
-   "nome": "Ferguson",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 7,
-   "qt_a": 10,
-   "fvm": 25,
-   "qt_i_m": 8,
-   "qt_a_m": 11,
-   "fvm_m": 30
+   "qt_a_m": 10,
+   "fvm_m": 7
   },
   {
    "id": 6206,
@@ -2003,17 +2016,30 @@
    "fvm_m": 24
   },
   {
-   "id": 4159,
-   "nome": "Akanji",
-   "squadra_slug": "inter",
+   "id": 4952,
+   "nome": "Monterisi",
+   "squadra_slug": "frosinone",
    "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 16,
+   "squadra": "FRO",
+   "qt_i": 6,
    "qt_a": 10,
-   "fvm": 15,
-   "qt_i_m": 16,
+   "fvm": 9,
+   "qt_i_m": 6,
    "qt_a_m": 10,
-   "fvm_m": 15
+   "fvm_m": 9
+  },
+  {
+   "id": 5998,
+   "nome": "Zerbin",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "squadra": "FRO",
+   "qt_i": 5,
+   "qt_a": 10,
+   "fvm": 20,
+   "qt_i_m": 4,
+   "qt_a_m": 11,
+   "fvm_m": 20
   },
   {
    "id": 2120,
@@ -2029,43 +2055,17 @@
    "fvm_m": 28
   },
   {
-   "id": 5831,
-   "nome": "Gatti",
+   "id": 6434,
+   "nome": "Yildiz",
    "squadra_slug": "juventus",
    "asterisco": false,
    "squadra": "JUV",
-   "qt_i": 4,
+   "qt_i": 23,
    "qt_a": 10,
-   "fvm": 11,
-   "qt_i_m": 4,
-   "qt_a_m": 10,
-   "fvm_m": 11
-  },
-  {
-   "id": 2832,
-   "nome": "Boga",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 6,
-   "qt_a": 10,
-   "fvm": 18,
-   "qt_i_m": 7,
-   "qt_a_m": 10,
-   "fvm_m": 20
-  },
-  {
-   "id": 5500,
-   "nome": "Cancellieri",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 9,
-   "qt_a": 10,
-   "fvm": 12,
-   "qt_i_m": 8,
-   "qt_a_m": 10,
-   "fvm_m": 12
+   "fvm": 55,
+   "qt_i_m": 24,
+   "qt_a_m": 12,
+   "fvm_m": 55
   },
   {
    "id": 5672,
@@ -2081,6 +2081,19 @@
    "fvm_m": 20
   },
   {
+   "id": 7001,
+   "nome": "N'Dri",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 3,
+   "qt_a": 10,
+   "fvm": 11,
+   "qt_i_m": 4,
+   "qt_a_m": 10,
+   "fvm_m": 11
+  },
+  {
    "id": 5022,
    "nome": "Pavlovic",
    "squadra_slug": "milan",
@@ -2092,32 +2105,6 @@
    "qt_i_m": 14,
    "qt_a_m": 10,
    "fvm_m": 40
-  },
-  {
-   "id": 4751,
-   "nome": "Tomori",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 7,
-   "qt_a": 10,
-   "fvm": 12,
-   "qt_i_m": 7,
-   "qt_a_m": 10,
-   "fvm_m": 12
-  },
-  {
-   "id": 2816,
-   "nome": "Di Lorenzo",
-   "squadra_slug": "napoli",
-   "asterisco": false,
-   "squadra": "NAP",
-   "qt_i": 12,
-   "qt_a": 10,
-   "fvm": 14,
-   "qt_i_m": 12,
-   "qt_a_m": 10,
-   "fvm_m": 14
   },
   {
    "id": 7223,
@@ -2146,19 +2133,6 @@
    "fvm_m": 41
   },
   {
-   "id": 2296,
-   "nome": "Mancini",
-   "squadra_slug": "roma",
-   "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 15,
-   "qt_a": 10,
-   "fvm": 30,
-   "qt_i_m": 15,
-   "qt_a_m": 10,
-   "fvm_m": 30
-  },
-  {
    "id": 5851,
    "nome": "Doig",
    "squadra_slug": "sassuolo",
@@ -2185,19 +2159,6 @@
    "fvm_m": 10
   },
   {
-   "id": 6495,
-   "nome": "Comuzzo",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 6,
-   "qt_a": 10,
-   "fvm": 12,
-   "qt_i_m": 6,
-   "qt_a_m": 10,
-   "fvm_m": 12
-  },
-  {
    "id": 7349,
    "nome": "Kulenovic",
    "squadra_slug": "torino",
@@ -2211,43 +2172,69 @@
    "fvm_m": 8
   },
   {
-   "id": 6021,
-   "nome": "Abankwah",
+   "id": 5637,
+   "nome": "Davis K.",
    "squadra_slug": "udinese",
    "asterisco": false,
    "squadra": "UDI",
-   "qt_i": 1,
+   "qt_i": 19,
+   "qt_a": 10,
+   "fvm": 25,
+   "qt_i_m": 19,
+   "qt_a_m": 10,
+   "fvm_m": 22
+  },
+  {
+   "id": 6537,
+   "nome": "Goglichidze",
+   "squadra_slug": "monza",
+   "asterisco": false,
+   "squadra": "MON",
+   "qt_i": 2,
+   "qt_a": 10,
+   "fvm": 7,
+   "qt_i_m": 3,
+   "qt_a_m": 11,
+   "fvm_m": 7
+  },
+  {
+   "id": 4179,
+   "nome": "Gonzalez N.",
+   "squadra_slug": "juventus",
+   "asterisco": false,
+   "squadra": "JUV",
+   "qt_i": 11,
    "qt_a": 10,
    "fvm": 15,
-   "qt_i_m": 1,
+   "qt_i_m": 10,
    "qt_a_m": 10,
    "fvm_m": 15
   },
   {
-   "id": 6248,
-   "nome": "Stankovic F.",
-   "squadra_slug": "venezia",
+   "id": 5675,
+   "nome": "Theate",
+   "squadra_slug": "bologna",
    "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 6,
+   "squadra": "BOL",
+   "qt_i": 8,
    "qt_a": 10,
-   "fvm": 14,
-   "qt_i_m": 6,
-   "qt_a_m": 10,
-   "fvm_m": 14
-  },
-  {
-   "id": 5336,
-   "nome": "Nzola",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 4,
-   "qt_a": 10,
-   "fvm": 15,
-   "qt_i_m": 4,
+   "fvm": 11,
+   "qt_i_m": 9,
    "qt_a_m": 10,
    "fvm_m": 12
+  },
+  {
+   "id": 7625,
+   "nome": "Goncalves P.",
+   "squadra_slug": "fiorentina",
+   "asterisco": false,
+   "squadra": "FIO",
+   "qt_i": 12,
+   "qt_a": 10,
+   "fvm": 30,
+   "qt_i_m": 12,
+   "qt_a_m": 10,
+   "fvm_m": 30
   },
   {
    "id": 795,
@@ -2259,7 +2246,7 @@
    "qt_a": 10,
    "fvm": 17,
    "qt_i_m": 6,
-   "qt_a_m": 9,
+   "qt_a_m": 10,
    "fvm_m": 17
   },
   {
@@ -2270,10 +2257,10 @@
    "squadra": "ATA",
    "qt_i": 12,
    "qt_a": 9,
-   "fvm": 25,
+   "fvm": 23,
    "qt_i_m": 13,
    "qt_a_m": 9,
-   "fvm_m": 30
+   "fvm_m": 28
   },
   {
    "id": 4364,
@@ -2283,10 +2270,10 @@
    "squadra": "ATA",
    "qt_i": 7,
    "qt_a": 9,
-   "fvm": 12,
+   "fvm": 10,
    "qt_i_m": 8,
-   "qt_a_m": 9,
-   "fvm_m": 15
+   "qt_a_m": 8,
+   "fvm_m": 12
   },
   {
    "id": 4433,
@@ -2302,6 +2289,19 @@
    "fvm_m": 14
   },
   {
+   "id": 6151,
+   "nome": "Perrone",
+   "squadra_slug": "como",
+   "asterisco": false,
+   "squadra": "COM",
+   "qt_i": 10,
+   "qt_a": 9,
+   "fvm": 20,
+   "qt_i_m": 11,
+   "qt_a_m": 9,
+   "fvm_m": 25
+  },
+  {
    "id": 5800,
    "nome": "Gudmundsson A.",
    "squadra_slug": "lazio",
@@ -2315,43 +2315,30 @@
    "fvm_m": 10
   },
   {
-   "id": 4359,
-   "nome": "Piccoli",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 8,
-   "qt_a": 9,
-   "fvm": 11,
-   "qt_i_m": 7,
-   "qt_a_m": 9,
-   "fvm_m": 10
-  },
-  {
-   "id": 5998,
-   "nome": "Zerbin",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 5,
-   "qt_a": 9,
-   "fvm": 20,
-   "qt_i_m": 4,
-   "qt_a_m": 9,
-   "fvm_m": 20
-  },
-  {
-   "id": 7332,
-   "nome": "Bijlow",
+   "id": 2857,
+   "nome": "Traorè Hj.",
    "squadra_slug": "genoa",
    "asterisco": false,
    "squadra": "GEN",
-   "qt_i": 8,
+   "qt_i": 5,
    "qt_a": 9,
-   "fvm": 10,
-   "qt_i_m": 8,
+   "fvm": 23,
+   "qt_i_m": 5,
    "qt_a_m": 9,
-   "fvm_m": 10
+   "fvm_m": 23
+  },
+  {
+   "id": 4159,
+   "nome": "Akanji",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 16,
+   "qt_a": 9,
+   "fvm": 15,
+   "qt_i_m": 16,
+   "qt_a_m": 9,
+   "fvm_m": 15
   },
   {
    "id": 5876,
@@ -2365,6 +2352,19 @@
    "qt_i_m": 9,
    "qt_a_m": 9,
    "fvm_m": 10
+  },
+  {
+   "id": 5831,
+   "nome": "Gatti",
+   "squadra_slug": "juventus",
+   "asterisco": false,
+   "squadra": "JUV",
+   "qt_i": 4,
+   "qt_a": 9,
+   "fvm": 7,
+   "qt_i_m": 4,
+   "qt_a_m": 9,
+   "fvm_m": 7
   },
   {
    "id": 4976,
@@ -2393,19 +2393,6 @@
    "fvm_m": 19
   },
   {
-   "id": 4892,
-   "nome": "Saelemaekers",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 10,
-   "qt_a": 9,
-   "fvm": 20,
-   "qt_i_m": 11,
-   "qt_a_m": 9,
-   "fvm_m": 20
-  },
-  {
    "id": 4856,
    "nome": "Chukwueze",
    "squadra_slug": "milan",
@@ -2415,32 +2402,84 @@
    "qt_a": 9,
    "fvm": 15,
    "qt_i_m": 5,
-   "qt_a_m": 9,
-   "fvm_m": 15
-  },
-  {
-   "id": 5838,
-   "nome": "Birindelli",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 4,
-   "qt_a": 9,
-   "fvm": 12,
-   "qt_i_m": 5,
    "qt_a_m": 8,
    "fvm_m": 15
   },
   {
-   "id": 6631,
-   "nome": "Ghilardi",
+   "id": 7238,
+   "nome": "Kouadio",
+   "squadra_slug": "monza",
+   "asterisco": false,
+   "squadra": "MON",
+   "qt_i": 3,
+   "qt_a": 9,
+   "fvm": 14,
+   "qt_i_m": 3,
+   "qt_a_m": 9,
+   "fvm_m": 16
+  },
+  {
+   "id": 2741,
+   "nome": "Pessina",
+   "squadra_slug": "monza",
+   "asterisco": false,
+   "squadra": "MON",
+   "qt_i": 7,
+   "qt_a": 9,
+   "fvm": 25,
+   "qt_i_m": 8,
+   "qt_a_m": 10,
+   "fvm_m": 30
+  },
+  {
+   "id": 2816,
+   "nome": "Di Lorenzo",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "squadra": "NAP",
+   "qt_i": 12,
+   "qt_a": 9,
+   "fvm": 14,
+   "qt_i_m": 12,
+   "qt_a_m": 9,
+   "fvm_m": 14
+  },
+  {
+   "id": 7342,
+   "nome": "Elphege",
+   "squadra_slug": "parma",
+   "asterisco": false,
+   "squadra": "PAR",
+   "qt_i": 3,
+   "qt_a": 9,
+   "fvm": 23,
+   "qt_i_m": 3,
+   "qt_a_m": 9,
+   "fvm_m": 20
+  },
+  {
+   "id": 2296,
+   "nome": "Mancini",
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
-   "qt_i": 4,
+   "qt_i": 15,
+   "qt_a": 9,
+   "fvm": 30,
+   "qt_i_m": 15,
+   "qt_a_m": 9,
+   "fvm_m": 30
+  },
+  {
+   "id": 6495,
+   "nome": "Comuzzo",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 6,
    "qt_a": 9,
    "fvm": 12,
-   "qt_i_m": 4,
+   "qt_i_m": 6,
    "qt_a_m": 9,
    "fvm_m": 12
   },
@@ -2454,7 +2493,7 @@
    "qt_a": 9,
    "fvm": 17,
    "qt_i_m": 6,
-   "qt_a_m": 9,
+   "qt_a_m": 8,
    "fvm_m": 17
   },
   {
@@ -2467,7 +2506,7 @@
    "qt_a": 9,
    "fvm": 10,
    "qt_i_m": 5,
-   "qt_a_m": 10,
+   "qt_a_m": 9,
    "fvm_m": 13
   },
   {
@@ -2484,6 +2523,19 @@
    "fvm_m": 32
   },
   {
+   "id": 5674,
+   "nome": "Basic",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 6,
+   "qt_a": 9,
+   "fvm": 13,
+   "qt_i_m": 7,
+   "qt_a_m": 9,
+   "fvm_m": 18
+  },
+  {
    "id": 7610,
    "nome": "Birligea",
    "squadra_slug": "frosinone",
@@ -2497,28 +2549,15 @@
    "fvm_m": 10
   },
   {
-   "id": 6534,
-   "nome": "Perri",
-   "squadra_slug": "torino",
+   "id": 7620,
+   "nome": "Zeballos",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 9,
+   "squadra": "MON",
+   "qt_i": 6,
    "qt_a": 9,
-   "fvm": 7,
-   "qt_i_m": 9,
-   "qt_a_m": 9,
-   "fvm_m": 7
-  },
-  {
-   "id": 5694,
-   "nome": "Beto",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 14,
-   "qt_a": 9,
-   "fvm": 12,
-   "qt_i_m": 14,
+   "fvm": 10,
+   "qt_i_m": 6,
    "qt_a_m": 9,
    "fvm_m": 10
   },
@@ -2549,17 +2588,17 @@
    "fvm_m": 10
   },
   {
-   "id": 6893,
-   "nome": "Kempf",
+   "id": 6867,
+   "nome": "Valle",
    "squadra_slug": "como",
    "asterisco": false,
    "squadra": "COM",
-   "qt_i": 5,
+   "qt_i": 6,
    "qt_a": 8,
-   "fvm": 11,
-   "qt_i_m": 5,
+   "fvm": 23,
+   "qt_i_m": 6,
    "qt_a_m": 8,
-   "fvm_m": 11
+   "fvm_m": 23
   },
   {
    "id": 7412,
@@ -2575,19 +2614,6 @@
    "fvm_m": 17
   },
   {
-   "id": 6151,
-   "nome": "Perrone",
-   "squadra_slug": "como",
-   "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 10,
-   "qt_a": 8,
-   "fvm": 20,
-   "qt_i_m": 11,
-   "qt_a_m": 8,
-   "fvm_m": 25
-  },
-  {
    "id": 6908,
    "nome": "Atta",
    "squadra_slug": "fiorentina",
@@ -2599,6 +2625,19 @@
    "qt_i_m": 17,
    "qt_a_m": 8,
    "fvm_m": 23
+  },
+  {
+   "id": 4359,
+   "nome": "Piccoli",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 8,
+   "qt_a": 8,
+   "fvm": 11,
+   "qt_i_m": 7,
+   "qt_a_m": 9,
+   "fvm_m": 10
   },
   {
    "id": 7473,
@@ -2614,6 +2653,19 @@
    "fvm_m": 8
   },
   {
+   "id": 7332,
+   "nome": "Bijlow",
+   "squadra_slug": "genoa",
+   "asterisco": false,
+   "squadra": "GEN",
+   "qt_i": 8,
+   "qt_a": 8,
+   "fvm": 10,
+   "qt_i_m": 8,
+   "qt_a_m": 8,
+   "fvm_m": 10
+  },
+  {
    "id": 6814,
    "nome": "Norton-Cuffy",
    "squadra_slug": "genoa",
@@ -2627,17 +2679,17 @@
    "fvm_m": 15
   },
   {
-   "id": 2857,
-   "nome": "Traorè Hj.",
+   "id": 5791,
+   "nome": "Frendrup",
    "squadra_slug": "genoa",
    "asterisco": false,
    "squadra": "GEN",
-   "qt_i": 5,
+   "qt_i": 7,
    "qt_a": 8,
-   "fvm": 23,
-   "qt_i_m": 5,
+   "fvm": 15,
+   "qt_i_m": 8,
    "qt_a_m": 8,
-   "fvm_m": 23
+   "fvm_m": 20
   },
   {
    "id": 5116,
@@ -2660,10 +2712,10 @@
    "squadra": "JUV",
    "qt_i": 4,
    "qt_a": 8,
-   "fvm": 21,
+   "fvm": 17,
    "qt_i_m": 4,
    "qt_a_m": 8,
-   "fvm_m": 21
+   "fvm_m": 17
   },
   {
    "id": 5544,
@@ -2692,19 +2744,6 @@
    "fvm_m": 11
   },
   {
-   "id": 4817,
-   "nome": "Pedraza",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 5,
-   "qt_a": 8,
-   "fvm": 7,
-   "qt_i_m": 5,
-   "qt_a_m": 8,
-   "fvm_m": 7
-  },
-  {
    "id": 2134,
    "nome": "Falcone",
    "squadra_slug": "lecce",
@@ -2716,6 +2755,32 @@
    "qt_i_m": 8,
    "qt_a_m": 8,
    "fvm_m": 12
+  },
+  {
+   "id": 4502,
+   "nome": "Gallo",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 6,
+   "qt_a": 8,
+   "fvm": 11,
+   "qt_i_m": 6,
+   "qt_a_m": 8,
+   "fvm_m": 11
+  },
+  {
+   "id": 5457,
+   "nome": "Maleh",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 2,
+   "qt_a": 8,
+   "fvm": 7,
+   "qt_i_m": 2,
+   "qt_a_m": 8,
+   "fvm_m": 9
   },
   {
    "id": 5739,
@@ -2731,6 +2796,19 @@
    "fvm_m": 16
   },
   {
+   "id": 4892,
+   "nome": "Saelemaekers",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 10,
+   "qt_a": 8,
+   "fvm": 20,
+   "qt_i_m": 11,
+   "qt_a_m": 9,
+   "fvm_m": 20
+  },
+  {
    "id": 5295,
    "nome": "Musah",
    "squadra_slug": "milan",
@@ -2744,69 +2822,17 @@
    "fvm_m": 18
   },
   {
-   "id": 7238,
-   "nome": "Kouadio",
+   "id": 5838,
+   "nome": "Birindelli",
    "squadra_slug": "monza",
    "asterisco": false,
    "squadra": "MON",
-   "qt_i": 3,
+   "qt_i": 4,
    "qt_a": 8,
-   "fvm": 11,
-   "qt_i_m": 3,
+   "fvm": 13,
+   "qt_i_m": 5,
    "qt_a_m": 8,
-   "fvm_m": 13
-  },
-  {
-   "id": 2741,
-   "nome": "Pessina",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 7,
-   "qt_a": 8,
-   "fvm": 15,
-   "qt_i_m": 8,
-   "qt_a_m": 8,
-   "fvm_m": 20
-  },
-  {
-   "id": 6593,
-   "nome": "Akinsanmiro",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 6,
-   "qt_a": 8,
-   "fvm": 12,
-   "qt_i_m": 6,
-   "qt_a_m": 8,
-   "fvm_m": 12
-  },
-  {
-   "id": 5878,
-   "nome": "Colpani",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 8,
-   "qt_a": 8,
-   "fvm": 6,
-   "qt_i_m": 7,
-   "qt_a_m": 7,
-   "fvm_m": 6
-  },
-  {
-   "id": 572,
-   "nome": "Meret",
-   "squadra_slug": "napoli",
-   "asterisco": false,
-   "squadra": "NAP",
-   "qt_i": 11,
-   "qt_a": 8,
-   "fvm": 23,
-   "qt_i_m": 11,
-   "qt_a_m": 8,
-   "fvm_m": 23
+   "fvm_m": 15
   },
   {
    "id": 5427,
@@ -2835,17 +2861,30 @@
    "fvm_m": 16
   },
   {
-   "id": 7411,
-   "nome": "Daffara",
+   "id": 5862,
+   "nome": "Valeri",
    "squadra_slug": "parma",
    "asterisco": false,
    "squadra": "PAR",
-   "qt_i": 7,
+   "qt_i": 8,
    "qt_a": 8,
-   "fvm": 11,
-   "qt_i_m": 7,
+   "fvm": 18,
+   "qt_i_m": 8,
    "qt_a_m": 8,
-   "fvm_m": 11
+   "fvm_m": 18
+  },
+  {
+   "id": 5844,
+   "nome": "Thorstvedt",
+   "squadra_slug": "sassuolo",
+   "asterisco": false,
+   "squadra": "SAS",
+   "qt_i": 10,
+   "qt_a": 8,
+   "fvm": 20,
+   "qt_i_m": 10,
+   "qt_a_m": 8,
+   "fvm_m": 20
   },
   {
    "id": 6642,
@@ -2861,17 +2900,17 @@
    "fvm_m": 13
   },
   {
-   "id": 5010,
-   "nome": "Ismajli",
+   "id": 6170,
+   "nome": "Gineitis",
    "squadra_slug": "torino",
    "asterisco": false,
    "squadra": "TOR",
-   "qt_i": 7,
+   "qt_i": 5,
    "qt_a": 8,
-   "fvm": 9,
-   "qt_i_m": 7,
-   "qt_a_m": 8,
-   "fvm_m": 9
+   "fvm": 8,
+   "qt_i_m": 6,
+   "qt_a_m": 9,
+   "fvm_m": 10
   },
   {
    "id": 6680,
@@ -2887,32 +2926,6 @@
    "fvm_m": 20
   },
   {
-   "id": 7198,
-   "nome": "Piotrowski",
-   "squadra_slug": "udinese",
-   "asterisco": false,
-   "squadra": "UDI",
-   "qt_i": 5,
-   "qt_a": 8,
-   "fvm": 9,
-   "qt_i_m": 6,
-   "qt_a_m": 7,
-   "fvm_m": 9
-  },
-  {
-   "id": 5674,
-   "nome": "Basic",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 6,
-   "qt_a": 8,
-   "fvm": 13,
-   "qt_i_m": 7,
-   "qt_a_m": 9,
-   "fvm_m": 18
-  },
-  {
    "id": 6994,
    "nome": "Perez K.",
    "squadra_slug": "venezia",
@@ -2924,45 +2937,6 @@
    "qt_i_m": 5,
    "qt_a_m": 8,
    "fvm_m": 17
-  },
-  {
-   "id": 6904,
-   "nome": "Yeboah J.",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 8,
-   "qt_a": 8,
-   "fvm": 12,
-   "qt_i_m": 8,
-   "qt_a_m": 8,
-   "fvm_m": 12
-  },
-  {
-   "id": 4375,
-   "nome": "Terzic",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 4,
-   "qt_a": 8,
-   "fvm": 5,
-   "qt_i_m": 4,
-   "qt_a_m": 8,
-   "fvm_m": 5
-  },
-  {
-   "id": 5172,
-   "nome": "Jones C.",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 12,
-   "qt_a": 8,
-   "fvm": 14,
-   "qt_i_m": 12,
-   "qt_a_m": 8,
-   "fvm_m": 14
   },
   {
    "id": 7602,
@@ -2978,30 +2952,30 @@
    "fvm_m": 6
   },
   {
-   "id": 7620,
-   "nome": "Zeballos",
-   "squadra_slug": "monza",
+   "id": 6534,
+   "nome": "Perri",
+   "squadra_slug": "torino",
    "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 6,
+   "squadra": "TOR",
+   "qt_i": 9,
    "qt_a": 8,
-   "fvm": 8,
-   "qt_i_m": 6,
+   "fvm": 7,
+   "qt_i_m": 9,
    "qt_a_m": 8,
-   "fvm_m": 8
+   "fvm_m": 7
   },
   {
-   "id": 6047,
-   "nome": "Ehizibue",
-   "squadra_slug": "genoa",
+   "id": 5694,
+   "nome": "Beto",
+   "squadra_slug": "fiorentina",
    "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 4,
+   "squadra": "FIO",
+   "qt_i": 14,
    "qt_a": 8,
-   "fvm": 9,
-   "qt_i_m": 4,
+   "fvm": 12,
+   "qt_i_m": 14,
    "qt_a_m": 8,
-   "fvm_m": 9
+   "fvm_m": 10
   },
   {
    "id": 7628,
@@ -3015,6 +2989,19 @@
    "qt_i_m": 1,
    "qt_a_m": 8,
    "fvm_m": 10
+  },
+  {
+   "id": 5850,
+   "nome": "Lovric",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
+   "qt_i": 1,
+   "qt_a": 8,
+   "fvm": 12,
+   "qt_i_m": 1,
+   "qt_a_m": 8,
+   "fvm_m": 12
   },
   {
    "id": 2404,
@@ -3050,10 +3037,23 @@
    "squadra": "ATA",
    "qt_i": 6,
    "qt_a": 7,
-   "fvm": 18,
+   "fvm": 21,
    "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 18
+   "fvm_m": 21
+  },
+  {
+   "id": 6844,
+   "nome": "Rowe",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 11,
+   "qt_a": 7,
+   "fvm": 17,
+   "qt_i_m": 11,
+   "qt_a_m": 7,
+   "fvm_m": 17
   },
   {
    "id": 6675,
@@ -3069,17 +3069,30 @@
    "fvm_m": 5
   },
   {
-   "id": 7175,
-   "nome": "Joao Mario",
-   "squadra_slug": "fiorentina",
+   "id": 4260,
+   "nome": "Winks",
+   "squadra_slug": "cagliari",
    "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 3,
+   "squadra": "CAG",
+   "qt_i": 6,
    "qt_a": 7,
-   "fvm": 10,
-   "qt_i_m": 3,
+   "fvm": 12,
+   "qt_i_m": 7,
    "qt_a_m": 7,
-   "fvm_m": 10
+   "fvm_m": 15
+  },
+  {
+   "id": 6893,
+   "nome": "Kempf",
+   "squadra_slug": "como",
+   "asterisco": false,
+   "squadra": "COM",
+   "qt_i": 5,
+   "qt_a": 7,
+   "fvm": 11,
+   "qt_i_m": 5,
+   "qt_a_m": 7,
+   "fvm_m": 11
   },
   {
    "id": 4465,
@@ -3095,19 +3108,6 @@
    "fvm_m": 20
   },
   {
-   "id": 4952,
-   "nome": "Monterisi",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 6,
-   "qt_a": 7,
-   "fvm": 9,
-   "qt_i_m": 6,
-   "qt_a_m": 7,
-   "fvm_m": 9
-  },
-  {
    "id": 5750,
    "nome": "Ostigard",
    "squadra_slug": "genoa",
@@ -3121,69 +3121,56 @@
    "fvm_m": 22
   },
   {
-   "id": 5791,
-   "nome": "Frendrup",
-   "squadra_slug": "genoa",
+   "id": 4817,
+   "nome": "Pedraza",
+   "squadra_slug": "lazio",
    "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 7,
-   "qt_a": 7,
-   "fvm": 15,
-   "qt_i_m": 8,
-   "qt_a_m": 8,
-   "fvm_m": 20
-  },
-  {
-   "id": 2529,
-   "nome": "Mkhitaryan",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
+   "squadra": "LAZ",
    "qt_i": 5,
    "qt_a": 7,
-   "fvm": 12,
+   "fvm": 7,
    "qt_i_m": 5,
    "qt_a_m": 7,
-   "fvm_m": 12
+   "fvm_m": 7
   },
   {
-   "id": 4502,
-   "nome": "Gallo",
-   "squadra_slug": "lecce",
+   "id": 6593,
+   "nome": "Akinsanmiro",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "LEC",
+   "squadra": "MON",
    "qt_i": 6,
    "qt_a": 7,
-   "fvm": 11,
+   "fvm": 10,
    "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
-   "id": 5457,
-   "nome": "Maleh",
-   "squadra_slug": "lecce",
+   "id": 5878,
+   "nome": "Colpani",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 2,
+   "squadra": "MON",
+   "qt_i": 8,
    "qt_a": 7,
-   "fvm": 7,
-   "qt_i_m": 2,
+   "fvm": 4,
+   "qt_i_m": 7,
    "qt_a_m": 7,
-   "fvm_m": 9
+   "fvm_m": 4
   },
   {
-   "id": 1852,
-   "nome": "Spinazzola",
+   "id": 572,
+   "nome": "Meret",
    "squadra_slug": "napoli",
    "asterisco": false,
    "squadra": "NAP",
-   "qt_i": 8,
+   "qt_i": 11,
    "qt_a": 7,
-   "fvm": 11,
-   "qt_i_m": 8,
+   "fvm": 23,
+   "qt_i_m": 11,
    "qt_a_m": 7,
-   "fvm_m": 11
+   "fvm_m": 23
   },
   {
    "id": 6641,
@@ -3199,19 +3186,6 @@
    "fvm_m": 20
   },
   {
-   "id": 5862,
-   "nome": "Valeri",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 8,
-   "qt_a": 7,
-   "fvm": 18,
-   "qt_i_m": 8,
-   "qt_a_m": 7,
-   "fvm_m": 18
-  },
-  {
    "id": 6898,
    "nome": "Keita M.",
    "squadra_slug": "parma",
@@ -3221,7 +3195,7 @@
    "qt_a": 7,
    "fvm": 11,
    "qt_i_m": 6,
-   "qt_a_m": 7,
+   "qt_a_m": 8,
    "fvm_m": 14
   },
   {
@@ -3234,7 +3208,7 @@
    "qt_a": 7,
    "fvm": 5,
    "qt_i_m": 3,
-   "qt_a_m": 6,
+   "qt_a_m": 7,
    "fvm_m": 5
   },
   {
@@ -3264,17 +3238,69 @@
    "fvm_m": 5
   },
   {
-   "id": 6956,
-   "nome": "Solet",
+   "id": 5010,
+   "nome": "Ismajli",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 7,
+   "qt_a": 7,
+   "fvm": 9,
+   "qt_i_m": 7,
+   "qt_a_m": 7,
+   "fvm_m": 9
+  },
+  {
+   "id": 5888,
+   "nome": "Casadei",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 10,
+   "qt_a": 7,
+   "fvm": 8,
+   "qt_i_m": 10,
+   "qt_a_m": 7,
+   "fvm_m": 8
+  },
+  {
+   "id": 7198,
+   "nome": "Piotrowski",
    "squadra_slug": "udinese",
    "asterisco": false,
    "squadra": "UDI",
-   "qt_i": 13,
+   "qt_i": 5,
    "qt_a": 7,
-   "fvm": 11,
-   "qt_i_m": 13,
+   "fvm": 9,
+   "qt_i_m": 6,
    "qt_a_m": 7,
-   "fvm_m": 11
+   "fvm_m": 9
+  },
+  {
+   "id": 6904,
+   "nome": "Yeboah J.",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 8,
+   "qt_a": 7,
+   "fvm": 12,
+   "qt_i_m": 8,
+   "qt_a_m": 7,
+   "fvm_m": 12
+  },
+  {
+   "id": 4387,
+   "nome": "Adorante",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 5,
+   "qt_a": 7,
+   "fvm": 19,
+   "qt_i_m": 4,
+   "qt_a_m": 7,
+   "fvm_m": 16
   },
   {
    "id": 5641,
@@ -3286,8 +3312,21 @@
    "qt_a": 7,
    "fvm": 15,
    "qt_i_m": 10,
-   "qt_a_m": 7,
+   "qt_a_m": 6,
    "fvm_m": 16
+  },
+  {
+   "id": 4375,
+   "nome": "Terzic",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "squadra": "FRO",
+   "qt_i": 4,
+   "qt_a": 7,
+   "fvm": 5,
+   "qt_i_m": 4,
+   "qt_a_m": 7,
+   "fvm_m": 5
   },
   {
    "id": 7563,
@@ -3299,47 +3338,34 @@
    "qt_a": 7,
    "fvm": 8,
    "qt_i_m": 5,
-   "qt_a_m": 7,
+   "qt_a_m": 6,
    "fvm_m": 10
   },
   {
-   "id": 7564,
-   "nome": "Leysen F.",
-   "squadra_slug": "sassuolo",
+   "id": 5172,
+   "nome": "Jones C.",
+   "squadra_slug": "inter",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 5,
+   "squadra": "INT",
+   "qt_i": 12,
    "qt_a": 7,
-   "fvm": 3,
-   "qt_i_m": 6,
+   "fvm": 14,
+   "qt_i_m": 12,
    "qt_a_m": 7,
-   "fvm_m": 3
+   "fvm_m": 14
   },
   {
-   "id": 5850,
-   "nome": "Lovric",
-   "squadra_slug": "udinese",
+   "id": 6047,
+   "nome": "Ehizibue",
+   "squadra_slug": "genoa",
    "asterisco": false,
-   "squadra": "UDI",
-   "qt_i": 1,
+   "squadra": "GEN",
+   "qt_i": 4,
    "qt_a": 7,
-   "fvm": 12,
-   "qt_i_m": 1,
-   "qt_a_m": 7,
-   "fvm_m": 12
-  },
-  {
-   "id": 2525,
-   "nome": "Darmian",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 3,
-   "qt_a": 7,
-   "fvm": 11,
+   "fvm": 9,
    "qt_i_m": 4,
    "qt_a_m": 7,
-   "fvm_m": 13
+   "fvm_m": 9
   },
   {
    "id": 5526,
@@ -3349,10 +3375,10 @@
    "squadra": "ATA",
    "qt_i": 10,
    "qt_a": 6,
-   "fvm": 16,
+   "fvm": 18,
    "qt_i_m": 10,
    "qt_a_m": 6,
-   "fvm_m": 16
+   "fvm_m": 18
   },
   {
    "id": 6916,
@@ -3381,17 +3407,17 @@
    "fvm_m": 10
   },
   {
-   "id": 6844,
-   "nome": "Rowe",
+   "id": 2077,
+   "nome": "Pasalic",
    "squadra_slug": "atalanta",
    "asterisco": false,
    "squadra": "ATA",
-   "qt_i": 11,
+   "qt_i": 9,
    "qt_a": 6,
-   "fvm": 15,
-   "qt_i_m": 11,
+   "fvm": 12,
+   "qt_i_m": 9,
    "qt_a_m": 6,
-   "fvm_m": 15
+   "fvm_m": 12
   },
   {
    "id": 2765,
@@ -3420,19 +3446,6 @@
    "fvm_m": 13
   },
   {
-   "id": 4260,
-   "nome": "Winks",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 6,
-   "qt_a": 6,
-   "fvm": 12,
-   "qt_i_m": 7,
-   "qt_a_m": 6,
-   "fvm_m": 15
-  },
-  {
    "id": 6598,
    "nome": "Mutandwa",
    "squadra_slug": "cagliari",
@@ -3446,30 +3459,17 @@
    "fvm_m": 7
   },
   {
-   "id": 6867,
-   "nome": "Valle",
-   "squadra_slug": "como",
+   "id": 7175,
+   "nome": "Joao Mario",
+   "squadra_slug": "fiorentina",
    "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 6,
+   "squadra": "FIO",
+   "qt_i": 3,
    "qt_a": 6,
-   "fvm": 23,
-   "qt_i_m": 6,
+   "fvm": 10,
+   "qt_i_m": 3,
    "qt_a_m": 6,
-   "fvm_m": 23
-  },
-  {
-   "id": 6815,
-   "nome": "Fadera",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 2,
-   "qt_a": 6,
-   "fvm": 8,
-   "qt_i_m": 2,
-   "qt_a_m": 6,
-   "fvm_m": 8
+   "fvm_m": 10
   },
   {
    "id": 7464,
@@ -3485,19 +3485,6 @@
    "fvm_m": 8
   },
   {
-   "id": 4947,
-   "nome": "Brescianini",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 3,
-   "qt_a": 6,
-   "fvm": 7,
-   "qt_i_m": 3,
-   "qt_a_m": 6,
-   "fvm_m": 7
-  },
-  {
    "id": 7467,
    "nome": "Calvani",
    "squadra_slug": "frosinone",
@@ -3509,19 +3496,6 @@
    "qt_i_m": 4,
    "qt_a_m": 6,
    "fvm_m": 12
-  },
-  {
-   "id": 5514,
-   "nome": "Vasquez",
-   "squadra_slug": "genoa",
-   "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 9,
-   "qt_a": 6,
-   "fvm": 18,
-   "qt_i_m": 10,
-   "qt_a_m": 7,
-   "fvm_m": 19
   },
   {
    "id": 2814,
@@ -3563,6 +3537,19 @@
    "fvm_m": 8
   },
   {
+   "id": 2529,
+   "nome": "Mkhitaryan",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 5,
+   "qt_a": 6,
+   "fvm": 12,
+   "qt_i_m": 5,
+   "qt_a_m": 6,
+   "fvm_m": 12
+  },
+  {
    "id": 218,
    "nome": "Perin",
    "squadra_slug": "juventus",
@@ -3583,10 +3570,10 @@
    "squadra": "JUV",
    "qt_i": 8,
    "qt_a": 6,
-   "fvm": 11,
+   "fvm": 10,
    "qt_i_m": 9,
    "qt_a_m": 6,
-   "fvm_m": 12
+   "fvm_m": 11
   },
   {
    "id": 6039,
@@ -3596,10 +3583,10 @@
    "squadra": "JUV",
    "qt_i": 1,
    "qt_a": 6,
-   "fvm": 4,
+   "fvm": 3,
    "qt_i_m": 1,
    "qt_a_m": 6,
-   "fvm_m": 4
+   "fvm_m": 3
   },
   {
    "id": 5520,
@@ -3609,23 +3596,10 @@
    "squadra": "JUV",
    "qt_i": 9,
    "qt_a": 6,
-   "fvm": 8,
+   "fvm": 9,
    "qt_i_m": 10,
    "qt_a_m": 6,
-   "fvm_m": 10
-  },
-  {
-   "id": 827,
-   "nome": "Locatelli",
-   "squadra_slug": "juventus",
-   "asterisco": false,
-   "squadra": "JUV",
-   "qt_i": 8,
-   "qt_a": 6,
-   "fvm": 15,
-   "qt_i_m": 9,
-   "qt_a_m": 6,
-   "fvm_m": 20
+   "fvm_m": 11
   },
   {
    "id": 460,
@@ -3654,32 +3628,6 @@
    "fvm_m": 11
   },
   {
-   "id": 6990,
-   "nome": "Veiga D.",
-   "squadra_slug": "lecce",
-   "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 5,
-   "qt_a": 6,
-   "fvm": 10,
-   "qt_i_m": 5,
-   "qt_a_m": 6,
-   "fvm_m": 10
-  },
-  {
-   "id": 6015,
-   "nome": "Berisha M.",
-   "squadra_slug": "lecce",
-   "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 5,
-   "qt_a": 6,
-   "fvm": 5,
-   "qt_i_m": 5,
-   "qt_a_m": 6,
-   "fvm_m": 5
-  },
-  {
    "id": 7008,
    "nome": "Gimenez",
    "squadra_slug": "milan",
@@ -3691,6 +3639,45 @@
    "qt_i_m": 5,
    "qt_a_m": 5,
    "fvm_m": 10
+  },
+  {
+   "id": 4925,
+   "nome": "Carboni A.",
+   "squadra_slug": "monza",
+   "asterisco": false,
+   "squadra": "MON",
+   "qt_i": 3,
+   "qt_a": 6,
+   "fvm": 12,
+   "qt_i_m": 4,
+   "qt_a_m": 6,
+   "fvm_m": 14
+  },
+  {
+   "id": 1852,
+   "nome": "Spinazzola",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "squadra": "NAP",
+   "qt_i": 8,
+   "qt_a": 6,
+   "fvm": 11,
+   "qt_i_m": 8,
+   "qt_a_m": 6,
+   "fvm_m": 11
+  },
+  {
+   "id": 5481,
+   "nome": "Mazzocchi",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 1,
+   "qt_a": 6,
+   "fvm": 9,
+   "qt_i_m": 1,
+   "qt_a_m": 6,
+   "fvm_m": 11
   },
   {
    "id": 7351,
@@ -3719,56 +3706,43 @@
    "fvm_m": 18
   },
   {
-   "id": 7342,
-   "nome": "Elphege",
+   "id": 6664,
+   "nome": "Delprato",
    "squadra_slug": "parma",
    "asterisco": false,
    "squadra": "PAR",
-   "qt_i": 3,
+   "qt_i": 8,
    "qt_a": 6,
-   "fvm": 23,
-   "qt_i_m": 3,
+   "fvm": 18,
+   "qt_i_m": 8,
    "qt_a_m": 6,
    "fvm_m": 20
   },
   {
-   "id": 5844,
-   "nome": "Thorstvedt",
-   "squadra_slug": "sassuolo",
+   "id": 7260,
+   "nome": "Ziolkowski",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 10,
+   "squadra": "MON",
+   "qt_i": 1,
    "qt_a": 6,
-   "fvm": 20,
-   "qt_i_m": 10,
-   "qt_a_m": 6,
-   "fvm_m": 20
-  },
-  {
-   "id": 6170,
-   "nome": "Gineitis",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 5,
-   "qt_a": 6,
-   "fvm": 8,
-   "qt_i_m": 6,
+   "fvm": 10,
+   "qt_i_m": 1,
    "qt_a_m": 6,
    "fvm_m": 10
   },
   {
-   "id": 5888,
-   "nome": "Casadei",
-   "squadra_slug": "torino",
+   "id": 6956,
+   "nome": "Solet",
+   "squadra_slug": "udinese",
    "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 10,
+   "squadra": "UDI",
+   "qt_i": 13,
    "qt_a": 6,
-   "fvm": 8,
-   "qt_i_m": 10,
+   "fvm": 11,
+   "qt_i_m": 13,
    "qt_a_m": 6,
-   "fvm_m": 8
+   "fvm_m": 11
   },
   {
    "id": 5507,
@@ -3782,19 +3756,6 @@
    "qt_i_m": 6,
    "qt_a_m": 7,
    "fvm_m": 15
-  },
-  {
-   "id": 4387,
-   "nome": "Adorante",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 5,
-   "qt_a": 6,
-   "fvm": 19,
-   "qt_i_m": 4,
-   "qt_a_m": 6,
-   "fvm_m": 16
   },
   {
    "id": 6229,
@@ -3819,34 +3780,34 @@
    "qt_a": 6,
    "fvm": 13,
    "qt_i_m": 11,
-   "qt_a_m": 6,
+   "qt_a_m": 5,
    "fvm_m": 13
   },
   {
-   "id": 7069,
-   "nome": "Fortini",
-   "squadra_slug": "torino",
+   "id": 7146,
+   "nome": "Tourè I.",
+   "squadra_slug": "monza",
    "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 5,
+   "squadra": "MON",
+   "qt_i": 6,
    "qt_a": 6,
-   "fvm": 4,
-   "qt_i_m": 4,
-   "qt_a_m": 5,
-   "fvm_m": 4
+   "fvm": 10,
+   "qt_i_m": 8,
+   "qt_a_m": 7,
+   "fvm_m": 12
   },
   {
-   "id": 7580,
-   "nome": "Sutalo J.",
-   "squadra_slug": "lazio",
+   "id": 7564,
+   "nome": "Leysen F.",
+   "squadra_slug": "sassuolo",
    "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 7,
+   "squadra": "SAS",
+   "qt_i": 5,
    "qt_a": 6,
-   "fvm": 7,
-   "qt_i_m": 7,
-   "qt_a_m": 6,
-   "fvm_m": 7
+   "fvm": 3,
+   "qt_i_m": 6,
+   "qt_a_m": 7,
+   "fvm_m": 3
   },
   {
    "id": 7619,
@@ -3862,19 +3823,6 @@
    "fvm_m": 9
   },
   {
-   "id": 6344,
-   "nome": "Sanchez Ro.",
-   "squadra_slug": "como",
-   "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 8,
-   "qt_a": 6,
-   "fvm": 1,
-   "qt_i_m": 8,
-   "qt_a_m": 6,
-   "fvm_m": 1
-  },
-  {
    "id": 6319,
    "nome": "Leite",
    "squadra_slug": "lazio",
@@ -3886,6 +3834,19 @@
    "qt_i_m": 6,
    "qt_a_m": 6,
    "fvm_m": 8
+  },
+  {
+   "id": 2525,
+   "nome": "Darmian",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 3,
+   "qt_a": 6,
+   "fvm": 11,
+   "qt_i_m": 4,
+   "qt_a_m": 7,
+   "fvm_m": 13
   },
   {
    "id": 2640,
@@ -3901,17 +3862,17 @@
    "fvm_m": 12
   },
   {
-   "id": 2077,
-   "nome": "Pasalic",
+   "id": 554,
+   "nome": "Zappacosta",
    "squadra_slug": "atalanta",
    "asterisco": false,
    "squadra": "ATA",
-   "qt_i": 9,
+   "qt_i": 8,
    "qt_a": 5,
-   "fvm": 11,
-   "qt_i_m": 9,
+   "fvm": 12,
+   "qt_i_m": 8,
    "qt_a_m": 5,
-   "fvm_m": 11
+   "fvm_m": 12
   },
   {
    "id": 6042,
@@ -3921,10 +3882,10 @@
    "squadra": "JUV",
    "qt_i": 8,
    "qt_a": 5,
-   "fvm": 10,
+   "fvm": 9,
    "qt_i_m": 8,
    "qt_a_m": 5,
-   "fvm_m": 10
+   "fvm_m": 9
   },
   {
    "id": 6895,
@@ -3936,7 +3897,7 @@
    "qt_a": 5,
    "fvm": 9,
    "qt_i_m": 2,
-   "qt_a_m": 5,
+   "qt_a_m": 4,
    "fvm_m": 9
   },
   {
@@ -3951,6 +3912,19 @@
    "qt_i_m": 4,
    "qt_a_m": 5,
    "fvm_m": 15
+  },
+  {
+   "id": 5701,
+   "nome": "Obert",
+   "squadra_slug": "cagliari",
+   "asterisco": false,
+   "squadra": "CAG",
+   "qt_i": 7,
+   "qt_a": 5,
+   "fvm": 13,
+   "qt_i_m": 7,
+   "qt_a_m": 5,
+   "fvm_m": 14
   },
   {
    "id": 6010,
@@ -3973,23 +3947,23 @@
    "squadra": "MON",
    "qt_i": 1,
    "qt_a": 5,
-   "fvm": 2,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 5,
-   "fvm_m": 2
+   "fvm_m": 1
   },
   {
-   "id": 7129,
-   "nome": "Rodriguez Je.",
-   "squadra_slug": "como",
+   "id": 6815,
+   "nome": "Fadera",
+   "squadra_slug": "cagliari",
    "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 12,
+   "squadra": "CAG",
+   "qt_i": 2,
    "qt_a": 5,
-   "fvm": 11,
-   "qt_i_m": 11,
+   "fvm": 8,
+   "qt_i_m": 2,
    "qt_a_m": 5,
-   "fvm_m": 11
+   "fvm_m": 8
   },
   {
    "id": 2521,
@@ -4027,7 +4001,7 @@
    "qt_a": 5,
    "fvm": 10,
    "qt_i_m": 7,
-   "qt_a_m": 6,
+   "qt_a_m": 5,
    "fvm_m": 12
   },
   {
@@ -4044,6 +4018,19 @@
    "fvm_m": 12
   },
   {
+   "id": 4947,
+   "nome": "Brescianini",
+   "squadra_slug": "fiorentina",
+   "asterisco": false,
+   "squadra": "FIO",
+   "qt_i": 3,
+   "qt_a": 5,
+   "fvm": 7,
+   "qt_i_m": 3,
+   "qt_a_m": 5,
+   "fvm_m": 7
+  },
+  {
    "id": 6506,
    "nome": "Fini",
    "squadra_slug": "frosinone",
@@ -4053,8 +4040,34 @@
    "qt_a": 5,
    "fvm": 6,
    "qt_i_m": 2,
-   "qt_a_m": 4,
+   "qt_a_m": 5,
    "fvm_m": 6
+  },
+  {
+   "id": 6660,
+   "nome": "Marcandalli",
+   "squadra_slug": "genoa",
+   "asterisco": false,
+   "squadra": "GEN",
+   "qt_i": 6,
+   "qt_a": 5,
+   "fvm": 11,
+   "qt_i_m": 6,
+   "qt_a_m": 5,
+   "fvm_m": 11
+  },
+  {
+   "id": 5514,
+   "nome": "Vasquez",
+   "squadra_slug": "genoa",
+   "asterisco": false,
+   "squadra": "GEN",
+   "qt_i": 9,
+   "qt_a": 5,
+   "fvm": 18,
+   "qt_i_m": 10,
+   "qt_a_m": 6,
+   "fvm_m": 19
   },
   {
    "id": 6164,
@@ -4070,17 +4083,17 @@
    "fvm_m": 9
   },
   {
-   "id": 4923,
-   "nome": "Colombo",
-   "squadra_slug": "genoa",
+   "id": 827,
+   "nome": "Locatelli",
+   "squadra_slug": "juventus",
    "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 11,
+   "squadra": "JUV",
+   "qt_i": 8,
    "qt_a": 5,
-   "fvm": 10,
-   "qt_i_m": 10,
-   "qt_a_m": 4,
-   "fvm_m": 10
+   "fvm": 15,
+   "qt_i_m": 9,
+   "qt_a_m": 6,
+   "fvm_m": 20
   },
   {
    "id": 4459,
@@ -4096,6 +4109,32 @@
    "fvm_m": 16
   },
   {
+   "id": 6990,
+   "nome": "Veiga D.",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 5,
+   "qt_a": 5,
+   "fvm": 10,
+   "qt_i_m": 5,
+   "qt_a_m": 5,
+   "fvm_m": 10
+  },
+  {
+   "id": 6015,
+   "nome": "Berisha M.",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 5,
+   "qt_a": 5,
+   "fvm": 5,
+   "qt_i_m": 5,
+   "qt_a_m": 5,
+   "fvm_m": 5
+  },
+  {
    "id": 5029,
    "nome": "Geubbels",
    "squadra_slug": "lecce",
@@ -4105,21 +4144,8 @@
    "qt_a": 5,
    "fvm": 12,
    "qt_i_m": 8,
-   "qt_a_m": 6,
-   "fvm_m": 10
-  },
-  {
-   "id": 4925,
-   "nome": "Carboni A.",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 3,
-   "qt_a": 5,
-   "fvm": 9,
-   "qt_i_m": 4,
    "qt_a_m": 5,
-   "fvm_m": 11
+   "fvm_m": 10
   },
   {
    "id": 6202,
@@ -4157,21 +4183,8 @@
    "qt_a": 5,
    "fvm": 9,
    "qt_i_m": 6,
-   "qt_a_m": 6,
-   "fvm_m": 9
-  },
-  {
-   "id": 5481,
-   "nome": "Mazzocchi",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 1,
-   "qt_a": 5,
-   "fvm": 9,
-   "qt_i_m": 1,
    "qt_a_m": 5,
-   "fvm_m": 11
+   "fvm_m": 9
   },
   {
    "id": 7162,
@@ -4200,19 +4213,6 @@
    "fvm_m": 11
   },
   {
-   "id": 6664,
-   "nome": "Delprato",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 8,
-   "qt_a": 5,
-   "fvm": 18,
-   "qt_i_m": 8,
-   "qt_a_m": 5,
-   "fvm_m": 20
-  },
-  {
    "id": 6984,
    "nome": "Ondrejka",
    "squadra_slug": "parma",
@@ -4226,15 +4226,15 @@
    "fvm_m": 16
   },
   {
-   "id": 7529,
-   "nome": "Koulierakis",
-   "squadra_slug": "roma",
+   "id": 4236,
+   "nome": "Muric",
+   "squadra_slug": "sassuolo",
    "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 8,
+   "squadra": "SAS",
+   "qt_i": 7,
    "qt_a": 5,
    "fvm": 7,
-   "qt_i_m": 8,
+   "qt_i_m": 7,
    "qt_a_m": 5,
    "fvm_m": 7
   },
@@ -4291,6 +4291,19 @@
    "fvm_m": 6
   },
   {
+   "id": 4994,
+   "nome": "Vojvoda",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
+   "qt_i": 8,
+   "qt_a": 5,
+   "fvm": 11,
+   "qt_i_m": 8,
+   "qt_a_m": 5,
+   "fvm_m": 11
+  },
+  {
    "id": 7272,
    "nome": "Gueye",
    "squadra_slug": "udinese",
@@ -4302,32 +4315,6 @@
    "qt_i_m": 3,
    "qt_a_m": 4,
    "fvm_m": 1
-  },
-  {
-   "id": 6681,
-   "nome": "Sagrado",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 2,
-   "qt_a": 5,
-   "fvm": 2,
-   "qt_i_m": 2,
-   "qt_a_m": 5,
-   "fvm_m": 2
-  },
-  {
-   "id": 5695,
-   "nome": "Haps",
-   "squadra_slug": "venezia",
-   "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 5,
-   "qt_a": 5,
-   "fvm": 8,
-   "qt_i_m": 5,
-   "qt_a_m": 5,
-   "fvm_m": 8
   },
   {
    "id": 5319,
@@ -4343,19 +4330,6 @@
    "fvm_m": 10
   },
   {
-   "id": 7547,
-   "nome": "Kevin Carlos",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 13,
-   "qt_a": 5,
-   "fvm": 3,
-   "qt_i_m": 12,
-   "qt_a_m": 4,
-   "fvm_m": 3
-  },
-  {
    "id": 7154,
    "nome": "Odenthal",
    "squadra_slug": "sassuolo",
@@ -4369,17 +4343,17 @@
    "fvm_m": 5
   },
   {
-   "id": 7573,
-   "nome": "Cinquegrano",
-   "squadra_slug": "sassuolo",
+   "id": 7069,
+   "nome": "Fortini",
+   "squadra_slug": "torino",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 1,
+   "squadra": "TOR",
+   "qt_i": 5,
    "qt_a": 5,
-   "fvm": 5,
-   "qt_i_m": 1,
+   "fvm": 4,
+   "qt_i_m": 4,
    "qt_a_m": 5,
-   "fvm_m": 5
+   "fvm_m": 4
   },
   {
    "id": 7574,
@@ -4395,6 +4369,19 @@
    "fvm_m": 8
   },
   {
+   "id": 7580,
+   "nome": "Sutalo J.",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 7,
+   "qt_a": 5,
+   "fvm": 7,
+   "qt_i_m": 7,
+   "qt_a_m": 5,
+   "fvm_m": 7
+  },
+  {
    "id": 256,
    "nome": "Juan Jesus",
    "squadra_slug": "venezia",
@@ -4408,17 +4395,17 @@
    "fvm_m": 13
   },
   {
-   "id": 554,
-   "nome": "Zappacosta",
-   "squadra_slug": "atalanta",
+   "id": 6344,
+   "nome": "Sanchez Ro.",
+   "squadra_slug": "como",
    "asterisco": false,
-   "squadra": "ATA",
+   "squadra": "COM",
    "qt_i": 8,
-   "qt_a": 4,
-   "fvm": 12,
+   "qt_a": 5,
+   "fvm": 1,
    "qt_i_m": 8,
-   "qt_a_m": 4,
-   "fvm_m": 12
+   "qt_a_m": 5,
+   "fvm_m": 1
   },
   {
    "id": 7219,
@@ -4428,10 +4415,23 @@
    "squadra": "ATA",
    "qt_i": 6,
    "qt_a": 4,
-   "fvm": 11,
+   "fvm": 5,
    "qt_i_m": 6,
    "qt_a_m": 4,
-   "fvm_m": 11
+   "fvm_m": 5
+  },
+  {
+   "id": 6024,
+   "nome": "Sulemana I.",
+   "squadra_slug": "sassuolo",
+   "asterisco": false,
+   "squadra": "SAS",
+   "qt_i": 3,
+   "qt_a": 4,
+   "fvm": 5,
+   "qt_i_m": 3,
+   "qt_a_m": 4,
+   "fvm_m": 5
   },
   {
    "id": 7326,
@@ -4460,19 +4460,6 @@
    "fvm_m": 5
   },
   {
-   "id": 5678,
-   "nome": "Holm",
-   "squadra_slug": "bologna",
-   "asterisco": false,
-   "squadra": "BOL",
-   "qt_i": 5,
-   "qt_a": 4,
-   "fvm": 2,
-   "qt_i_m": 5,
-   "qt_a_m": 4,
-   "fvm_m": 2
-  },
-  {
    "id": 4210,
    "nome": "Mina",
    "squadra_slug": "cagliari",
@@ -4497,19 +4484,6 @@
    "qt_i_m": 4,
    "qt_a_m": 4,
    "fvm_m": 9
-  },
-  {
-   "id": 5701,
-   "nome": "Obert",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 7,
-   "qt_a": 4,
-   "fvm": 13,
-   "qt_i_m": 7,
-   "qt_a_m": 4,
-   "fvm_m": 14
   },
   {
    "id": 1871,
@@ -4577,6 +4551,19 @@
    "fvm_m": 8
   },
   {
+   "id": 7129,
+   "nome": "Rodriguez Je.",
+   "squadra_slug": "como",
+   "asterisco": false,
+   "squadra": "COM",
+   "qt_i": 12,
+   "qt_a": 4,
+   "fvm": 11,
+   "qt_i_m": 11,
+   "qt_a_m": 4,
+   "fvm_m": 11
+  },
+  {
    "id": 313,
    "nome": "Morata",
    "squadra_slug": "como",
@@ -4614,6 +4601,19 @@
    "qt_i_m": 7,
    "qt_a_m": 4,
    "fvm_m": 6
+  },
+  {
+   "id": 5885,
+   "nome": "Dodò",
+   "squadra_slug": "fiorentina",
+   "asterisco": false,
+   "squadra": "FIO",
+   "qt_i": 10,
+   "qt_a": 4,
+   "fvm": 5,
+   "qt_i_m": 10,
+   "qt_a_m": 4,
+   "fvm_m": 5
   },
   {
    "id": 5757,
@@ -4655,19 +4655,6 @@
    "fvm_m": 1
   },
   {
-   "id": 6660,
-   "nome": "Marcandalli",
-   "squadra_slug": "genoa",
-   "asterisco": false,
-   "squadra": "GEN",
-   "qt_i": 6,
-   "qt_a": 4,
-   "fvm": 11,
-   "qt_i_m": 6,
-   "qt_a_m": 4,
-   "fvm_m": 11
-  },
-  {
    "id": 2593,
    "nome": "Martin",
    "squadra_slug": "genoa",
@@ -4694,6 +4681,19 @@
    "fvm_m": 3
   },
   {
+   "id": 4923,
+   "nome": "Colombo",
+   "squadra_slug": "genoa",
+   "asterisco": false,
+   "squadra": "GEN",
+   "qt_i": 11,
+   "qt_a": 4,
+   "fvm": 10,
+   "qt_i_m": 10,
+   "qt_a_m": 4,
+   "fvm_m": 10
+  },
+  {
    "id": 6766,
    "nome": "Kelly L.",
    "squadra_slug": "juventus",
@@ -4701,10 +4701,10 @@
    "squadra": "JUV",
    "qt_i": 5,
    "qt_a": 4,
-   "fvm": 10,
+   "fvm": 8,
    "qt_i_m": 6,
    "qt_a_m": 4,
-   "fvm_m": 10
+   "fvm_m": 8
   },
   {
    "id": 7248,
@@ -4831,10 +4831,10 @@
    "squadra": "MON",
    "qt_i": 3,
    "qt_a": 4,
-   "fvm": 3,
+   "fvm": 7,
    "qt_i_m": 3,
    "qt_a_m": 4,
-   "fvm_m": 3
+   "fvm_m": 10
   },
   {
    "id": 6662,
@@ -4850,6 +4850,19 @@
    "fvm_m": 1
   },
   {
+   "id": 7138,
+   "nome": "Ordonez C.",
+   "squadra_slug": "parma",
+   "asterisco": false,
+   "squadra": "PAR",
+   "qt_i": 2,
+   "qt_a": 4,
+   "fvm": 6,
+   "qt_i_m": 2,
+   "qt_a_m": 4,
+   "fvm_m": 6
+  },
+  {
    "id": 7213,
    "nome": "Frigan",
    "squadra_slug": "parma",
@@ -4863,17 +4876,17 @@
    "fvm_m": 3
   },
   {
-   "id": 7260,
-   "nome": "Ziolkowski",
-   "squadra_slug": "monza",
+   "id": 7529,
+   "nome": "Koulierakis",
+   "squadra_slug": "roma",
    "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 1,
+   "squadra": "ROM",
+   "qt_i": 8,
    "qt_a": 4,
-   "fvm": 5,
-   "qt_i_m": 1,
+   "fvm": 7,
+   "qt_i_m": 8,
    "qt_a_m": 4,
-   "fvm_m": 5
+   "fvm_m": 7
   },
   {
    "id": 6271,
@@ -4889,19 +4902,6 @@
    "fvm_m": 16
   },
   {
-   "id": 4236,
-   "nome": "Muric",
-   "squadra_slug": "sassuolo",
-   "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 7,
-   "qt_a": 4,
-   "fvm": 7,
-   "qt_i_m": 7,
-   "qt_a_m": 4,
-   "fvm_m": 7
-  },
-  {
    "id": 7526,
    "nome": "Comert",
    "squadra_slug": "torino",
@@ -4915,19 +4915,6 @@
    "fvm_m": 4
   },
   {
-   "id": 6218,
-   "nome": "Oristanio",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 7,
-   "qt_a": 4,
-   "fvm": 6,
-   "qt_i_m": 7,
-   "qt_a_m": 4,
-   "fvm_m": 7
-  },
-  {
    "id": 608,
    "nome": "Zapata D.",
    "squadra_slug": "torino",
@@ -4939,19 +4926,6 @@
    "qt_i_m": 6,
    "qt_a_m": 3,
    "fvm_m": 7
-  },
-  {
-   "id": 4994,
-   "nome": "Vojvoda",
-   "squadra_slug": "udinese",
-   "asterisco": false,
-   "squadra": "UDI",
-   "qt_i": 8,
-   "qt_a": 4,
-   "fvm": 11,
-   "qt_i_m": 8,
-   "qt_a_m": 4,
-   "fvm_m": 11
   },
   {
    "id": 5527,
@@ -4993,17 +4967,30 @@
    "fvm_m": 7
   },
   {
-   "id": 4845,
-   "nome": "Correia T.",
+   "id": 6681,
+   "nome": "Sagrado",
    "squadra_slug": "venezia",
    "asterisco": false,
    "squadra": "VEN",
-   "qt_i": 4,
+   "qt_i": 2,
    "qt_a": 4,
-   "fvm": 7,
-   "qt_i_m": 4,
+   "fvm": 2,
+   "qt_i_m": 2,
    "qt_a_m": 4,
-   "fvm_m": 7
+   "fvm_m": 2
+  },
+  {
+   "id": 5695,
+   "nome": "Haps",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 5,
+   "qt_a": 4,
+   "fvm": 8,
+   "qt_i_m": 5,
+   "qt_a_m": 4,
+   "fvm_m": 8
   },
   {
    "id": 5872,
@@ -5032,17 +5019,17 @@
    "fvm_m": 13
   },
   {
-   "id": 530,
-   "nome": "Pellegrini Lo.",
-   "squadra_slug": "roma",
+   "id": 7547,
+   "nome": "Kevin Carlos",
+   "squadra_slug": "cagliari",
    "asterisco": false,
-   "squadra": "ROM",
-   "qt_i": 10,
+   "squadra": "CAG",
+   "qt_i": 13,
    "qt_a": 4,
-   "fvm": 10,
-   "qt_i_m": 10,
+   "fvm": 3,
+   "qt_i_m": 12,
    "qt_a_m": 4,
-   "fvm_m": 10
+   "fvm_m": 3
   },
   {
    "id": 7329,
@@ -5056,6 +5043,32 @@
    "qt_i_m": 6,
    "qt_a_m": 4,
    "fvm_m": 5
+  },
+  {
+   "id": 7573,
+   "nome": "Cinquegrano",
+   "squadra_slug": "sassuolo",
+   "asterisco": false,
+   "squadra": "SAS",
+   "qt_i": 1,
+   "qt_a": 4,
+   "fvm": 5,
+   "qt_i_m": 1,
+   "qt_a_m": 4,
+   "fvm_m": 5
+  },
+  {
+   "id": 4147,
+   "nome": "Caleta-Car",
+   "squadra_slug": "sassuolo",
+   "asterisco": false,
+   "squadra": "SAS",
+   "qt_i": 6,
+   "qt_a": 4,
+   "fvm": 7,
+   "qt_i_m": 6,
+   "qt_a_m": 4,
+   "fvm_m": 7
   },
   {
    "id": 4137,
@@ -5078,10 +5091,10 @@
    "squadra": "JUV",
    "qt_i": 7,
    "qt_a": 4,
-   "fvm": 12,
+   "fvm": 9,
    "qt_i_m": 8,
    "qt_a_m": 4,
-   "fvm_m": 15
+   "fvm_m": 12
   },
   {
    "id": 7621,
@@ -5123,17 +5136,43 @@
    "fvm_m": 5
   },
   {
-   "id": 6024,
-   "nome": "Sulemana I.",
-   "squadra_slug": "sassuolo",
+   "id": 2103,
+   "nome": "Pellegri",
+   "squadra_slug": "torino",
    "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 3,
-   "qt_a": 3,
+   "squadra": "TOR",
+   "qt_i": 1,
+   "qt_a": 4,
    "fvm": 5,
-   "qt_i_m": 3,
-   "qt_a_m": 3,
+   "qt_i_m": 1,
+   "qt_a_m": 4,
    "fvm_m": 5
+  },
+  {
+   "id": 4,
+   "nome": "Sportiello",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 1,
+   "qt_a": 3,
+   "fvm": 14,
+   "qt_i_m": 1,
+   "qt_a_m": 3,
+   "fvm_m": 14
+  },
+  {
+   "id": 5678,
+   "nome": "Holm",
+   "squadra_slug": "bologna",
+   "asterisco": false,
+   "squadra": "BOL",
+   "qt_i": 5,
+   "qt_a": 3,
+   "fvm": 2,
+   "qt_i_m": 5,
+   "qt_a_m": 3,
+   "fvm_m": 2
   },
   {
    "id": 7483,
@@ -5175,19 +5214,6 @@
    "fvm_m": 3
   },
   {
-   "id": 7357,
-   "nome": "Lahdo",
-   "squadra_slug": "como",
-   "asterisco": false,
-   "squadra": "COM",
-   "qt_i": 1,
-   "qt_a": 3,
-   "fvm": 1,
-   "qt_i_m": 1,
-   "qt_a_m": 3,
-   "fvm_m": 1
-  },
-  {
    "id": 7128,
    "nome": "Kuhn",
    "squadra_slug": "como",
@@ -5199,45 +5225,6 @@
    "qt_i_m": 4,
    "qt_a_m": 4,
    "fvm_m": 7
-  },
-  {
-   "id": 6403,
-   "nome": "Christensen O.",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 1,
-   "qt_a": 3,
-   "fvm": 1,
-   "qt_i_m": 1,
-   "qt_a_m": 3,
-   "fvm_m": 1
-  },
-  {
-   "id": 5885,
-   "nome": "Dodò",
-   "squadra_slug": "fiorentina",
-   "asterisco": false,
-   "squadra": "FIO",
-   "qt_i": 10,
-   "qt_a": 3,
-   "fvm": 5,
-   "qt_i_m": 10,
-   "qt_a_m": 3,
-   "fvm_m": 5
-  },
-  {
-   "id": 5424,
-   "nome": "Amey",
-   "squadra_slug": "frosinone",
-   "asterisco": false,
-   "squadra": "FRO",
-   "qt_i": 1,
-   "qt_a": 3,
-   "fvm": 1,
-   "qt_i_m": 1,
-   "qt_a_m": 3,
-   "fvm_m": 1
   },
   {
    "id": 7537,
@@ -5305,19 +5292,6 @@
    "fvm_m": 7
   },
   {
-   "id": 2263,
-   "nome": "Lazzari",
-   "squadra_slug": "lazio",
-   "asterisco": false,
-   "squadra": "LAZ",
-   "qt_i": 2,
-   "qt_a": 3,
-   "fvm": 3,
-   "qt_i_m": 2,
-   "qt_a_m": 3,
-   "fvm_m": 3
-  },
-  {
    "id": 6632,
    "nome": "Gaspar K.",
    "squadra_slug": "lecce",
@@ -5340,21 +5314,8 @@
    "qt_a": 3,
    "fvm": 5,
    "qt_i_m": 5,
-   "qt_a_m": 4,
-   "fvm_m": 5
-  },
-  {
-   "id": 4401,
-   "nome": "Gabbia",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 7,
-   "qt_a": 3,
-   "fvm": 7,
-   "qt_i_m": 7,
    "qt_a_m": 3,
-   "fvm_m": 7
+   "fvm_m": 5
   },
   {
    "id": 7211,
@@ -5403,10 +5364,10 @@
    "squadra": "MON",
    "qt_i": 5,
    "qt_a": 3,
-   "fvm": 6,
+   "fvm": 7,
    "qt_i_m": 5,
    "qt_a_m": 3,
-   "fvm_m": 6
+   "fvm_m": 7
   },
   {
    "id": 7476,
@@ -5429,10 +5390,10 @@
    "squadra": "MON",
    "qt_i": 9,
    "qt_a": 3,
-   "fvm": 7,
+   "fvm": 8,
    "qt_i_m": 8,
-   "qt_a_m": 2,
-   "fvm_m": 7
+   "qt_a_m": 3,
+   "fvm_m": 8
   },
   {
    "id": 6831,
@@ -5461,6 +5422,19 @@
    "fvm_m": 8
   },
   {
+   "id": 7202,
+   "nome": "Ndiaye",
+   "squadra_slug": "parma",
+   "asterisco": false,
+   "squadra": "PAR",
+   "qt_i": 1,
+   "qt_a": 3,
+   "fvm": 5,
+   "qt_i_m": 1,
+   "qt_a_m": 3,
+   "fvm_m": 5
+  },
+  {
    "id": 7255,
    "nome": "Britschgi",
    "squadra_slug": "parma",
@@ -5474,17 +5448,30 @@
    "fvm_m": 11
   },
   {
-   "id": 7138,
-   "nome": "Ordonez C.",
+   "id": 7276,
+   "nome": "Cremaschi",
    "squadra_slug": "parma",
    "asterisco": false,
    "squadra": "PAR",
-   "qt_i": 2,
+   "qt_i": 1,
    "qt_a": 3,
-   "fvm": 6,
-   "qt_i_m": 2,
+   "fvm": 1,
+   "qt_i_m": 1,
    "qt_a_m": 3,
-   "fvm_m": 6
+   "fvm_m": 1
+  },
+  {
+   "id": 4349,
+   "nome": "Nicolussi Caviglia",
+   "squadra_slug": "parma",
+   "asterisco": false,
+   "squadra": "PAR",
+   "qt_i": 6,
+   "qt_a": 3,
+   "fvm": 8,
+   "qt_i_m": 7,
+   "qt_a_m": 3,
+   "fvm_m": 10
   },
   {
    "id": 6666,
@@ -5539,19 +5526,6 @@
    "fvm_m": 12
   },
   {
-   "id": 6005,
-   "nome": "Ilkhan",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 4,
-   "qt_a": 3,
-   "fvm": 4,
-   "qt_i_m": 5,
-   "qt_a_m": 3,
-   "fvm_m": 4
-  },
-  {
    "id": 5007,
    "nome": "Ilic",
    "squadra_slug": "lecce",
@@ -5561,6 +5535,19 @@
    "qt_a": 3,
    "fvm": 6,
    "qt_i_m": 1,
+   "qt_a_m": 3,
+   "fvm_m": 7
+  },
+  {
+   "id": 6218,
+   "nome": "Oristanio",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 7,
+   "qt_a": 3,
+   "fvm": 6,
+   "qt_i_m": 7,
    "qt_a_m": 3,
    "fvm_m": 7
   },
@@ -5585,10 +5572,10 @@
    "squadra": "ATA",
    "qt_i": 7,
    "qt_a": 3,
-   "fvm": 10,
+   "fvm": 12,
    "qt_i_m": 8,
-   "qt_a_m": 3,
-   "fvm_m": 12
+   "qt_a_m": 4,
+   "fvm_m": 14
   },
   {
    "id": 5994,
@@ -5602,19 +5589,6 @@
    "qt_i_m": 2,
    "qt_a_m": 3,
    "fvm_m": 5
-  },
-  {
-   "id": 7208,
-   "nome": "Miller L.",
-   "squadra_slug": "udinese",
-   "asterisco": false,
-   "squadra": "UDI",
-   "qt_i": 3,
-   "qt_a": 3,
-   "fvm": 7,
-   "qt_i_m": 3,
-   "qt_a_m": 3,
-   "fvm_m": 7
   },
   {
    "id": 7161,
@@ -5643,6 +5617,19 @@
    "fvm_m": 6
   },
   {
+   "id": 4845,
+   "nome": "Correia T.",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 4,
+   "qt_a": 3,
+   "fvm": 7,
+   "qt_i_m": 4,
+   "qt_a_m": 3,
+   "fvm_m": 7
+  },
+  {
    "id": 7481,
    "nome": "Dagasso",
    "squadra_slug": "venezia",
@@ -5669,30 +5656,17 @@
    "fvm_m": 1
   },
   {
-   "id": 7449,
-   "nome": "Rrahmani Al.",
-   "squadra_slug": "venezia",
+   "id": 530,
+   "nome": "Pellegrini Lo.",
+   "squadra_slug": "roma",
    "asterisco": false,
-   "squadra": "VEN",
-   "qt_i": 8,
+   "squadra": "ROM",
+   "qt_i": 10,
    "qt_a": 3,
-   "fvm": 4,
-   "qt_i_m": 7,
-   "qt_a_m": 2,
-   "fvm_m": 4
-  },
-  {
-   "id": 7146,
-   "nome": "Tourè I.",
-   "squadra_slug": "monza",
-   "asterisco": false,
-   "squadra": "MON",
-   "qt_i": 6,
-   "qt_a": 3,
-   "fvm": 5,
-   "qt_i_m": 8,
-   "qt_a_m": 4,
-   "fvm_m": 5
+   "fvm": 10,
+   "qt_i_m": 10,
+   "qt_a_m": 3,
+   "fvm_m": 10
   },
   {
    "id": 4664,
@@ -5721,19 +5695,6 @@
    "fvm_m": 1
   },
   {
-   "id": 4147,
-   "nome": "Caleta-Car",
-   "squadra_slug": "sassuolo",
-   "asterisco": false,
-   "squadra": "SAS",
-   "qt_i": 6,
-   "qt_a": 3,
-   "fvm": 7,
-   "qt_i_m": 6,
-   "qt_a_m": 3,
-   "fvm_m": 7
-  },
-  {
    "id": 2169,
    "nome": "Rodriguez R.",
    "squadra_slug": "torino",
@@ -5758,58 +5719,6 @@
    "qt_i_m": 1,
    "qt_a_m": 3,
    "fvm_m": 5
-  },
-  {
-   "id": 2103,
-   "nome": "Pellegri",
-   "squadra_slug": "torino",
-   "asterisco": false,
-   "squadra": "TOR",
-   "qt_i": 1,
-   "qt_a": 3,
-   "fvm": 5,
-   "qt_i_m": 1,
-   "qt_a_m": 3,
-   "fvm_m": 5
-  },
-  {
-   "id": 4,
-   "nome": "Sportiello",
-   "squadra_slug": "atalanta",
-   "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 1,
-   "qt_a": 2,
-   "fvm": 11,
-   "qt_i_m": 1,
-   "qt_a_m": 2,
-   "fvm_m": 11
-  },
-  {
-   "id": 6046,
-   "nome": "Hien",
-   "squadra_slug": "atalanta",
-   "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 8,
-   "qt_a": 2,
-   "fvm": 8,
-   "qt_i_m": 8,
-   "qt_a_m": 2,
-   "fvm_m": 8
-  },
-  {
-   "id": 5918,
-   "nome": "Sulemana K.",
-   "squadra_slug": "atalanta",
-   "asterisco": false,
-   "squadra": "ATA",
-   "qt_i": 6,
-   "qt_a": 2,
-   "fvm": 3,
-   "qt_i_m": 6,
-   "qt_a_m": 2,
-   "fvm_m": 3
   },
   {
    "id": 7172,
@@ -5903,6 +5812,32 @@
    "fvm_m": 5
   },
   {
+   "id": 7357,
+   "nome": "Lahdo",
+   "squadra_slug": "como",
+   "asterisco": false,
+   "squadra": "COM",
+   "qt_i": 1,
+   "qt_a": 2,
+   "fvm": 1,
+   "qt_i_m": 1,
+   "qt_a_m": 2,
+   "fvm_m": 1
+  },
+  {
+   "id": 6403,
+   "nome": "Christensen O.",
+   "squadra_slug": "fiorentina",
+   "asterisco": false,
+   "squadra": "FIO",
+   "qt_i": 1,
+   "qt_a": 2,
+   "fvm": 1,
+   "qt_i_m": 1,
+   "qt_a_m": 2,
+   "fvm_m": 1
+  },
+  {
    "id": 4378,
    "nome": "Ranieri L.",
    "squadra_slug": "fiorentina",
@@ -5914,6 +5849,19 @@
    "qt_i_m": 3,
    "qt_a_m": 2,
    "fvm_m": 10
+  },
+  {
+   "id": 5424,
+   "nome": "Amey",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "squadra": "FRO",
+   "qt_i": 1,
+   "qt_a": 2,
+   "fvm": 1,
+   "qt_i_m": 1,
+   "qt_a_m": 2,
+   "fvm_m": 1
   },
   {
    "id": 791,
@@ -5942,6 +5890,19 @@
    "fvm_m": 1
   },
   {
+   "id": 6503,
+   "nome": "Stankovic A.",
+   "squadra_slug": "inter",
+   "asterisco": false,
+   "squadra": "INT",
+   "qt_i": 3,
+   "qt_a": 2,
+   "fvm": 6,
+   "qt_i_m": 3,
+   "qt_a_m": 2,
+   "fvm_m": 9
+  },
+  {
    "id": 6822,
    "nome": "Ekhator",
    "squadra_slug": "juventus",
@@ -5949,10 +5910,23 @@
    "squadra": "JUV",
    "qt_i": 3,
    "qt_a": 2,
-   "fvm": 4,
+   "fvm": 5,
    "qt_i_m": 3,
    "qt_a_m": 2,
-   "fvm_m": 4
+   "fvm_m": 5
+  },
+  {
+   "id": 2263,
+   "nome": "Lazzari",
+   "squadra_slug": "lazio",
+   "asterisco": false,
+   "squadra": "LAZ",
+   "qt_i": 2,
+   "qt_a": 2,
+   "fvm": 3,
+   "qt_i_m": 2,
+   "qt_a_m": 2,
+   "fvm_m": 3
   },
   {
    "id": 7182,
@@ -5966,19 +5940,6 @@
    "qt_i_m": 1,
    "qt_a_m": 2,
    "fvm_m": 4
-  },
-  {
-   "id": 6410,
-   "nome": "Kaba",
-   "squadra_slug": "lecce",
-   "asterisco": false,
-   "squadra": "LEC",
-   "qt_i": 1,
-   "qt_a": 2,
-   "fvm": 1,
-   "qt_i_m": 1,
-   "qt_a_m": 2,
-   "fvm_m": 1
   },
   {
    "id": 7319,
@@ -6005,6 +5966,19 @@
    "qt_i_m": 5,
    "qt_a_m": 2,
    "fvm_m": 6
+  },
+  {
+   "id": 4401,
+   "nome": "Gabbia",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 7,
+   "qt_a": 2,
+   "fvm": 7,
+   "qt_i_m": 7,
+   "qt_a_m": 2,
+   "fvm_m": 7
   },
   {
    "id": 6519,
@@ -6040,62 +6014,10 @@
    "squadra": "MON",
    "qt_i": 4,
    "qt_a": 2,
-   "fvm": 8,
+   "fvm": 7,
    "qt_i_m": 4,
    "qt_a_m": 2,
-   "fvm_m": 8
-  },
-  {
-   "id": 7202,
-   "nome": "Ndiaye",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 1,
-   "qt_a": 2,
-   "fvm": 5,
-   "qt_i_m": 1,
-   "qt_a_m": 2,
-   "fvm_m": 5
-  },
-  {
-   "id": 6149,
-   "nome": "Carboni F.",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 1,
-   "qt_a": 2,
-   "fvm": 3,
-   "qt_i_m": 1,
-   "qt_a_m": 2,
-   "fvm_m": 3
-  },
-  {
-   "id": 7276,
-   "nome": "Cremaschi",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 1,
-   "qt_a": 2,
-   "fvm": 1,
-   "qt_i_m": 1,
-   "qt_a_m": 2,
-   "fvm_m": 1
-  },
-  {
-   "id": 4349,
-   "nome": "Nicolussi Caviglia",
-   "squadra_slug": "parma",
-   "asterisco": false,
-   "squadra": "PAR",
-   "qt_i": 6,
-   "qt_a": 2,
-   "fvm": 8,
-   "qt_i_m": 7,
-   "qt_a_m": 2,
-   "fvm_m": 10
+   "fvm_m": 7
   },
   {
    "id": 7536,
@@ -6163,6 +6085,19 @@
    "fvm_m": 15
   },
   {
+   "id": 6005,
+   "nome": "Ilkhan",
+   "squadra_slug": "torino",
+   "asterisco": false,
+   "squadra": "TOR",
+   "qt_i": 4,
+   "qt_a": 2,
+   "fvm": 4,
+   "qt_i_m": 5,
+   "qt_a_m": 3,
+   "fvm_m": 4
+  },
+  {
    "id": 7183,
    "nome": "Aboukhlal",
    "squadra_slug": "torino",
@@ -6200,6 +6135,19 @@
    "qt_i_m": 4,
    "qt_a_m": 2,
    "fvm_m": 4
+  },
+  {
+   "id": 7208,
+   "nome": "Miller L.",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
+   "qt_i": 3,
+   "qt_a": 2,
+   "fvm": 7,
+   "qt_i_m": 3,
+   "qt_a_m": 2,
+   "fvm_m": 7
   },
   {
    "id": 6212,
@@ -6254,6 +6202,19 @@
    "fvm_m": 8
   },
   {
+   "id": 7449,
+   "nome": "Rrahmani Al.",
+   "squadra_slug": "venezia",
+   "asterisco": false,
+   "squadra": "VEN",
+   "qt_i": 8,
+   "qt_a": 2,
+   "fvm": 4,
+   "qt_i_m": 7,
+   "qt_a_m": 2,
+   "fvm_m": 4
+  },
+  {
    "id": 7575,
    "nome": "Mout",
    "squadra_slug": "monza",
@@ -6261,23 +6222,10 @@
    "squadra": "MON",
    "qt_i": 1,
    "qt_a": 2,
-   "fvm": 3,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 2,
-   "fvm_m": 3
-  },
-  {
-   "id": 5812,
-   "nome": "Terracciano F.",
-   "squadra_slug": "milan",
-   "asterisco": false,
-   "squadra": "MIL",
-   "qt_i": 2,
-   "qt_a": 2,
-   "fvm": 2,
-   "qt_i_m": 3,
-   "qt_a_m": 1,
-   "fvm_m": 3
+   "fvm_m": 1
   },
   {
    "id": 6145,
@@ -6287,10 +6235,10 @@
    "squadra": "MON",
    "qt_i": 5,
    "qt_a": 2,
-   "fvm": 5,
+   "fvm": 4,
    "qt_i_m": 5,
    "qt_a_m": 2,
-   "fvm_m": 5
+   "fvm_m": 4
   },
   {
    "id": 7615,
@@ -6371,6 +6319,19 @@
    "fvm_m": 3
   },
   {
+   "id": 7662,
+   "nome": "Grandu",
+   "squadra_slug": "cagliari",
+   "asterisco": false,
+   "squadra": "CAG",
+   "qt_i": 1,
+   "qt_a": 2,
+   "fvm": 5,
+   "qt_i_m": 1,
+   "qt_a_m": 2,
+   "fvm_m": 5
+  },
+  {
    "id": 2297,
    "nome": "Rossi F.",
    "squadra_slug": "atalanta",
@@ -6384,6 +6345,19 @@
    "fvm_m": 1
   },
   {
+   "id": 6046,
+   "nome": "Hien",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 8,
+   "qt_a": 1,
+   "fvm": 6,
+   "qt_i_m": 8,
+   "qt_a_m": 1,
+   "fvm_m": 6
+  },
+  {
    "id": 5578,
    "nome": "Kossounou",
    "squadra_slug": "atalanta",
@@ -6391,10 +6365,23 @@
    "squadra": "ATA",
    "qt_i": 3,
    "qt_a": 1,
-   "fvm": 5,
+   "fvm": 4,
    "qt_i_m": 3,
    "qt_a_m": 1,
-   "fvm_m": 5
+   "fvm_m": 4
+  },
+  {
+   "id": 5918,
+   "nome": "Sulemana K.",
+   "squadra_slug": "atalanta",
+   "asterisco": false,
+   "squadra": "ATA",
+   "qt_i": 6,
+   "qt_a": 1,
+   "fvm": 3,
+   "qt_i_m": 6,
+   "qt_a_m": 1,
+   "fvm_m": 3
   },
   {
    "id": 7533,
@@ -6800,19 +6787,6 @@
    "fvm_m": 1
   },
   {
-   "id": 6503,
-   "nome": "Stankovic A.",
-   "squadra_slug": "inter",
-   "asterisco": false,
-   "squadra": "INT",
-   "qt_i": 3,
-   "qt_a": 1,
-   "fvm": 6,
-   "qt_i_m": 3,
-   "qt_a_m": 1,
-   "fvm_m": 9
-  },
-  {
    "id": 1930,
    "nome": "Pinsoglio",
    "squadra_slug": "juventus",
@@ -6982,6 +6956,19 @@
    "fvm_m": 1
   },
   {
+   "id": 6410,
+   "nome": "Kaba",
+   "squadra_slug": "lecce",
+   "asterisco": false,
+   "squadra": "LEC",
+   "qt_i": 1,
+   "qt_a": 1,
+   "fvm": 1,
+   "qt_i_m": 1,
+   "qt_a_m": 1,
+   "fvm_m": 1
+  },
+  {
    "id": 2815,
    "nome": "Terracciano",
    "squadra_slug": "milan",
@@ -7108,6 +7095,19 @@
    "qt_a": 1,
    "fvm": 3,
    "qt_i_m": 4,
+   "qt_a_m": 1,
+   "fvm_m": 3
+  },
+  {
+   "id": 6149,
+   "nome": "Carboni F.",
+   "squadra_slug": "parma",
+   "asterisco": false,
+   "squadra": "PAR",
+   "qt_i": 1,
+   "qt_a": 1,
+   "fvm": 3,
+   "qt_i_m": 1,
    "qt_a_m": 1,
    "fvm_m": 3
   },
@@ -7574,10 +7574,10 @@
    "squadra": "MON",
    "qt_i": 1,
    "qt_a": 1,
-   "fvm": 3,
+   "fvm": 1,
    "qt_i_m": 1,
    "qt_a_m": 1,
-   "fvm_m": 3
+   "fvm_m": 1
   },
   {
    "id": 7568,
@@ -7669,6 +7669,19 @@
    "qt_i_m": 1,
    "qt_a_m": 1,
    "fvm_m": 1
+  },
+  {
+   "id": 5812,
+   "nome": "Terracciano F.",
+   "squadra_slug": "milan",
+   "asterisco": false,
+   "squadra": "MIL",
+   "qt_i": 2,
+   "qt_a": 1,
+   "fvm": 2,
+   "qt_i_m": 3,
+   "qt_a_m": 1,
+   "fvm_m": 3
   },
   {
    "id": 5462,
@@ -7890,19 +7903,6 @@
    "qt_i_m": 1,
    "qt_a_m": 1,
    "fvm_m": 1
-  },
-  {
-   "id": 7662,
-   "nome": "Grandu",
-   "squadra_slug": "cagliari",
-   "asterisco": false,
-   "squadra": "CAG",
-   "qt_i": 1,
-   "qt_a": 1,
-   "fvm": 5,
-   "qt_i_m": 1,
-   "qt_a_m": 1,
-   "fvm_m": 5
   }
  ],
  "fonte": "html"
