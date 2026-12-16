@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:00:21.417Z",
+ "aggiornato": "2026-12-16T15:55:01.792Z",
  "giornata": 16,
  "totale": 92,
  "giocatori": [
@@ -628,6 +628,18 @@
    "giornata": 16
   },
   {
+   "id": 2167,
+   "nome": "Orsolini",
+   "squadraSlug": "bologna",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
+   "stato": "infortunato",
+   "nota": "contusione alla schiena, assente contro la Fiorentina",
+   "matchId": 18106,
+   "giornata": 16
+  },
+  {
    "id": 7627,
    "nome": "Enem",
    "squadraSlug": "bologna",
@@ -672,18 +684,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4734.png?v=971",
    "stato": "in_dubbio",
    "nota": "lieve affaticamento muscolare, in dubbio dal 1' contro la Fiorentina",
-   "matchId": 18106,
-   "giornata": 16
-  },
-  {
-   "id": 2167,
-   "nome": "Orsolini",
-   "squadraSlug": "bologna",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "contusione alla schiena, in dubbio impiego contro la Fiorentina",
    "matchId": 18106,
    "giornata": 16
   },
