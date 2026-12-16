@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T15:55:01.792Z",
+ "aggiornato": "2026-12-16T22:53:33.316Z",
  "stagione": {
   "id": 21,
   "modalita": 1,
@@ -10,7 +10,7 @@
   "statistiche": 607,
   "partite": 380,
   "partiteConFormazioni": 10,
-  "indisponibili": 92
+  "indisponibili": 90
  },
  "fonti": {
   "listone": "html",

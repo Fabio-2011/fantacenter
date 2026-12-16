@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-16T15:55:01.792Z",
+ "aggiornato": "2026-12-16T22:53:33.316Z",
  "giornata": 16,
- "totale": 92,
+ "totale": 90,
  "giocatori": [
   {
    "id": 4952,
@@ -340,18 +340,6 @@
    "giornata": 16
   },
   {
-   "id": 4199,
-   "nome": "Loftus-Cheek",
-   "squadraSlug": "milan",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4199.png?v=971",
-   "stato": "infortunato",
-   "nota": "lesione muscolare al flessore, da valutare convocazione nella 16a giornata",
-   "matchId": 18110,
-   "giornata": 16
-  },
-  {
    "id": 2379,
    "nome": "Rabiot",
    "squadraSlug": "milan",
@@ -652,30 +640,6 @@
    "giornata": 16
   },
   {
-   "id": 6827,
-   "nome": "Njie",
-   "squadraSlug": "fiorentina",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "botta al coccige, in dubbio impiego contro il Bologna",
-   "matchId": 18106,
-   "giornata": 16
-  },
-  {
-   "id": 7625,
-   "nome": "Goncalves P.",
-   "squadraSlug": "fiorentina",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "affaticamento muscolare alla gamba, in dubbio contro il Bologna",
-   "matchId": 18106,
-   "giornata": 16
-  },
-  {
    "id": 4734,
    "nome": "Miranda J.",
    "squadraSlug": "bologna",
@@ -780,18 +744,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6640.png?v=971",
    "stato": "infortunato",
    "nota": "rottura del legamento crociato anteriore, ipotesi rientro da marzo",
-   "matchId": 18113,
-   "giornata": 16
-  },
-  {
-   "id": 7060,
-   "nome": "Cacciamani",
-   "squadraSlug": "torino",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "elongazione al bicipite femorale della coscia sinistra, da valutare convocazione contro il Cagliari",
    "matchId": 18113,
    "giornata": 16
   },
@@ -1092,6 +1044,30 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
    "stato": "infortunato",
    "nota": "problema fisico, da valutare convocazione a Bergamo",
+   "matchId": 18105,
+   "giornata": 16
+  },
+  {
+   "id": 7162,
+   "nome": "Giovane",
+   "squadraSlug": "napoli",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7162.png?v=971",
+   "stato": "infortunato",
+   "nota": "problema muscolare al flessore della coscia destra, assente a Bergamo",
+   "matchId": 18105,
+   "giornata": 16
+  },
+  {
+   "id": 4220,
+   "nome": "Zambo Anguissa",
+   "squadraSlug": "napoli",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "noie fisiche, da valutare convocazione contro l'Atalanta",
    "matchId": 18105,
    "giornata": 16
   },
