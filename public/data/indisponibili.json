@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-17T09:26:05.902Z",
+ "aggiornato": "2026-12-17T15:58:51.995Z",
  "giornata": 16,
- "totale": 90,
+ "totale": 92,
  "giocatori": [
   {
    "id": 4952,
@@ -60,6 +60,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7580.png?v=971",
    "stato": "infortunato",
    "nota": "problema muscolare al flessore, rientro fine dicembre",
+   "matchId": 18107,
+   "giornata": 16
+  },
+  {
+   "id": 632,
+   "nome": "Zaccagni",
+   "squadraSlug": "lazio",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/632.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "contusione al collaterale del ginocchio, in dubbio dal 1' a Frosinone",
    "matchId": 18107,
    "giornata": 16
   },
@@ -143,7 +155,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
    "stato": "infortunato",
-   "nota": "lieve risentimento al soleo della gamba destra, rientro dalla fine di dicembre",
+   "nota": "lieve risentimento al soleo della gamba destra, rientro da inizio gennaio",
    "matchId": 18109,
    "giornata": 16
   },
@@ -155,7 +167,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6274.png?v=971",
    "stato": "infortunato",
-   "nota": "problema muscolare alla gamba, da valutare",
+   "nota": "problema muscolare alla gamba, rientro da fine dicembre",
    "matchId": 18109,
    "giornata": 16
   },
@@ -167,7 +179,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2194.png?v=971",
    "stato": "infortunato",
-   "nota": "risentimento muscolare ai flessori della coscia destra, rientro dalla seconda metà di dicembre",
+   "nota": "risentimento muscolare ai flessori della coscia destra, rientro dalla fine di dicembre",
    "matchId": 18109,
    "giornata": 16
   },
@@ -179,7 +191,19 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/152.png?v=971",
    "stato": "infortunato",
-   "nota": "fascite plantare, da valutare contro il Lecce",
+   "nota": "fascite plantare, rientro da fine dicembre",
+   "matchId": 18109,
+   "giornata": 16
+  },
+  {
+   "id": 6632,
+   "nome": "Gaspar K.",
+   "squadraSlug": "lecce",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6632.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "noie muscolari, in dubbio dal 1' contro Inter",
    "matchId": 18109,
    "giornata": 16
   },
@@ -491,7 +515,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/827.png?v=971",
    "stato": "infortunato",
-   "nota": "rottura del menisco esterno del ginocchio, rientro in campo da febbraio",
+   "nota": "rottura del menisco esterno del ginocchio, rientro in campo da fine febbraio",
    "matchId": 18111,
    "giornata": 16
   },
@@ -652,6 +676,18 @@
    "giornata": 16
   },
   {
+   "id": 184,
+   "nome": "Bernardeschi",
+   "squadraSlug": "bologna",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "fastidio alla caviglia, in dubbio dal 1' contro la Fiorentina",
+   "matchId": 18106,
+   "giornata": 16
+  },
+  {
    "id": 6495,
    "nome": "Comuzzo",
    "squadraSlug": "torino",
@@ -744,18 +780,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6640.png?v=971",
    "stato": "infortunato",
    "nota": "rottura del legamento crociato anteriore, ipotesi rientro da marzo",
-   "matchId": 18113,
-   "giornata": 16
-  },
-  {
-   "id": 6534,
-   "nome": "Perri",
-   "squadraSlug": "torino",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6534.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "contusione al ginocchio, in dubbio dal 1' contro il Cagliari",
    "matchId": 18113,
    "giornata": 16
   },
@@ -1067,7 +1091,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
    "stato": "in_dubbio",
-   "nota": "noie fisiche, da valutare convocazione contro l'Atalanta",
+   "nota": "noie fisiche, da valutare impiego contro l'Atalanta",
    "matchId": 18105,
    "giornata": 16
   },
