@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-17T15:58:51.995Z",
+ "aggiornato": "2026-12-17T20:30:34.006Z",
  "giornata": 16,
- "totale": 92,
+ "totale": 91,
  "giocatori": [
   {
    "id": 4952,
@@ -388,18 +388,6 @@
    "giornata": 16
   },
   {
-   "id": 7412,
-   "nome": "Milla",
-   "squadraSlug": "como",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7412.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema muscolare alla gamba, da valutare per Milano",
-   "matchId": 18110,
-   "giornata": 16
-  },
-  {
    "id": 7127,
    "nome": "Addai",
    "squadraSlug": "como",
@@ -664,6 +652,18 @@
    "giornata": 16
   },
   {
+   "id": 6827,
+   "nome": "Njie",
+   "squadraSlug": "fiorentina",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "noie muscolari, in dubbio contro il Bologna",
+   "matchId": 18106,
+   "giornata": 16
+  },
+  {
    "id": 4734,
    "nome": "Miranda J.",
    "squadraSlug": "bologna",
@@ -744,18 +744,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7532.png?v=971",
    "stato": "infortunato",
    "nota": "problema al ginocchio destro, rientro da fine gennaio",
-   "matchId": 18113,
-   "giornata": 16
-  },
-  {
-   "id": 4210,
-   "nome": "Mina",
-   "squadraSlug": "cagliari",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
-   "stato": "infortunato",
-   "nota": "lesione di basso grado al quadricipite femorale, da valutare per Torino",
    "matchId": 18113,
    "giornata": 16
   },
@@ -1067,7 +1055,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
    "stato": "infortunato",
-   "nota": "problema fisico, da valutare convocazione a Bergamo",
+   "nota": "problema fisico, assente contro Atalanta",
    "matchId": 18105,
    "giornata": 16
   },

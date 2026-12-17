@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T15:58:51.995Z",
+ "aggiornato": "2026-12-17T20:30:34.006Z",
  "giornata": 16,
  "partite": [
   {
@@ -269,11 +269,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 6319,
-       "nome": "Leite",
+       "id": 6320,
+       "nome": "Doekhi",
        "squadraSlug": "lazio",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6319.png?v=971",
+       "pct": 80,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6320.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -317,7 +317,7 @@
        "id": 7314,
        "nome": "Taylor K.",
        "squadraSlug": "lazio",
-       "pct": 65,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -370,11 +370,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 6320,
-       "nome": "Doekhi",
+       "id": 6319,
+       "nome": "Leite",
        "squadraSlug": "lazio",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6320.png?v=971",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6319.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -418,7 +418,7 @@
        "id": 4459,
        "nome": "Rovella",
        "squadraSlug": "lazio",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -445,7 +445,7 @@
        "id": 5500,
        "nome": "Cancellieri",
        "squadraSlug": "lazio",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5500.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -463,7 +463,7 @@
        "id": 5800,
        "nome": "Gudmundsson A.",
        "squadraSlug": "lazio",
-       "pct": 55,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5800.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -557,32 +557,10 @@
     {
      "giocatori": [
       {
-       "id": 6319,
-       "nome": "Leite",
-       "squadraSlug": "lazio",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6319.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6320,
-       "nome": "Doekhi",
-       "squadraSlug": "lazio",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6320.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
        "id": 7314,
        "nome": "Taylor K.",
        "squadraSlug": "lazio",
-       "pct": 65,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -591,7 +569,7 @@
        "id": 4459,
        "nome": "Rovella",
        "squadraSlug": "lazio",
-       "pct": 35,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -685,7 +663,7 @@
    ],
    "presentazione": {
     "Frosinone": "Nella formazione ciociara è recuperato Kvernadze che contende una maglia dal primo minuto a Zerbin sulla sinistra offensiva. Da prima punta dovrebbe agire ancora Bobcek, mentre Raimondo si tiene pronto a subentrare a gara in corso. Squalificato Monterisi, al centro della difesa ci sarà la coppia formata da Calvani e Cittadini. Diga mediana composta da Masini e Calò.",
-    "Lazio": "Nelle fila dei biancocelesti restano monitorate le condizioni di Zaccagni, dolorante al ginocchio per una contusione al collaterale dopo il derby, ma dovrebbe riuscire a stringere i denti per essere impiegato dal primo minuto in attacco. In cabina di regia Belahyane coadiuvato da Taylor e Frattesi, dalla panchina Dele-Bashiru che torna arruolabile scontata dalla squalifica. Al centro della difesa Diogo Leite ancora favorito su Doekhi, sulla sinistra spettro turnover per Tavares."
+    "Lazio": "Nelle fila dei biancocelesti restano monitorate le condizioni di Zaccagni, dolorante al ginocchio per una contusione al collaterale dopo il derby, ma dovrebbe riuscire a stringere i denti per essere impiegato dal primo minuto in attacco. In cabina di regia Belahyane coadiuvato da Taylor (ma attenzione a Rovella da mezz'ala) e Frattesi, dalla panchina Dele-Bashiru che torna arruolabile scontata dalla squalifica. Al centro della difesa Doekhi favorito su Diogo Leite, sulla sinistra spettro turnover per Tavares."
    }
   },
   {
@@ -2402,7 +2380,7 @@
        "id": 6893,
        "nome": "Kempf",
        "squadraSlug": "como",
-       "pct": 55,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6893.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2462,6 +2440,15 @@
        "ruoloMantra": null
       },
       {
+       "id": 7412,
+       "nome": "Milla",
+       "squadraSlug": "como",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7412.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 7669,
        "nome": "Papaccioli",
        "squadraSlug": "como",
@@ -2483,7 +2470,7 @@
        "id": 6678,
        "nome": "Liberali",
        "squadraSlug": "como",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6678.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2655,15 +2642,6 @@
      "ruoloMantra": null
     },
     {
-     "id": 7412,
-     "nome": "Milla",
-     "squadraSlug": "como",
-     "nota": "problema muscolare alla gamba, da valutare per Milano",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7412.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
      "id": 7127,
      "nome": "Addai",
      "squadraSlug": "como",
@@ -2694,7 +2672,7 @@
    "inDubbio": [],
    "presentazione": {
     "Milan": "Nei rossoneri mister Amorim si affiderà a Ramos come terminale offensivo, sostenuto alle spalle da Pulisic e sulle corsie laterali da Hutchinson e Moreira. In mezzo al campo Musah al fianco di Modric, dalla panchina Jashari. In difesa cerca conferma Tomori, ma viva la concorrenza con Bartesaghi e Diawara per una maglia. Tra i pali Maignan.",
-    "Como": "Nei lariani mister Fabregas rilancerà Couto sulla corsia destra di difesa dal 1' minuto, dal lato opposto spazio per Valle preferito a Kaiki. In mediana occasione per Ricci al fianco di Perrone, complice le condizioni non ottimali di Milla; dirottato sulla destra offensiva invece Da Cunha. Davanti Nico Paz a sostegno della punta Douvikas."
+    "Como": "Nei lariani mister Fabregas rilancerà Couto sulla corsia destra di difesa dal 1' minuto, dal lato opposto spazio per Valle preferito a Kaiki. In mediana occasione per Ricci al fianco di Perrone, pronto a subentrare il ristabilito Milla; dirottato sulla destra offensiva invece Da Cunha. Davanti Nico Paz a sostegno della punta Douvikas."
    }
   },
   {
@@ -2742,7 +2720,7 @@
        "id": 4807,
        "nome": "Hermoso",
        "squadraSlug": "roma",
-       "pct": 90,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3095,7 +3073,7 @@
        "id": 6822,
        "nome": "Ekhator",
        "squadraSlug": "juventus",
-       "pct": 40,
+       "pct": 25,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6822.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3120,6 +3098,28 @@
     }
    ],
    "ballottaggi": [
+    {
+     "giocatori": [
+      {
+       "id": 4807,
+       "nome": "Hermoso",
+       "squadraSlug": "roma",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7529,
+       "nome": "Koulierakis",
+       "squadraSlug": "roma",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7529.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
     {
      "giocatori": [
       {
@@ -3307,7 +3307,7 @@
     }
    ],
    "presentazione": {
-    "Roma": "Nei giallorossi emergenza sulle corsie esterne, sono infatti indisponibili Molina e Wesley; mister Gasperini si affiderà a Lulli e Ghilardi inizialmente, pronto poi a subentrare il ristabilito Rensch. Infortunato anche Mancini, spazio a Balerdi nel terzetto di difesa. Avanti Mora potrebbe scalzare Dybala per completare il pacchetto con Malen e Soulè.",
+    "Roma": "Nei giallorossi emergenza sulle corsie esterne, sono infatti indisponibili Molina e Wesley; mister Gasperini si affiderà a Lulli e Ghilardi inizialmente, pronto poi a subentrare il ristabilito Rensch. Infortunato anche Mancini, spazio a Balerdi nel terzetto di difesa nel quale non dovrebbe mancare Hermoso che sta smaltendo una contusione alla gamba che giovedì lo ha costretto ad allenarsi in disparte. Avanti Mora potrebbe scalzare Dybala per completare il pacchetto con Malen e Soulè.",
     "Juventus": "Nei bianconeri mister Spalletti ritrova a disposizione Kolo Muani, scontati i due turni di squalifica; davanti il francese sarà accompagnato da Woltemade e Conceicao, pronti poi a dar manforte a gara in corso Yildiz e Nico Gonzalez. In mezzo al campo Koopmeiners con McKennie, verso una nuova esclusione infatti Douglas Luiz. Difesa a tre diretta da Bremer, fasce presidiate da Cambiaso e Celik."
    }
   },
@@ -3448,7 +3448,7 @@
        "id": 5885,
        "nome": "Dodò",
        "squadraSlug": "fiorentina",
-       "pct": 40,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5885.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3475,7 +3475,7 @@
        "id": 6827,
        "nome": "Njie",
        "squadraSlug": "fiorentina",
-       "pct": 55,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3924,6 +3924,15 @@
    ],
    "inDubbio": [
     {
+     "id": 6827,
+     "nome": "Njie",
+     "squadraSlug": "fiorentina",
+     "nota": "noie muscolari, in dubbio contro il Bologna",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 4734,
      "nome": "Miranda J.",
      "squadraSlug": "bologna",
@@ -3943,7 +3952,7 @@
     }
    ],
    "presentazione": {
-    "Fiorentina": "Nella Viola sono recuperabili Njie e Goncalves, ma dall'inizio in avanti mister Vanoli potrebbe affidarsi a Mastantuono e Atta alle spalle della punta Pellegrino. Indisponibili Valdepenas, Parisi e Pongracic, non al meglio neppure Fagioli che in regia lascerà spazio a Oulai mentre al centro della difesa ci sarà Ranieri con Dragusin. In porta De Gea.",
+    "Fiorentina": "Nella Viola da valutare il recupero di Njie condizionato da noie muscolari dopo la gara di Coppa Italia a Napoli; è recuperato invece Goncalves, ma dall'inizio in avanti mister Vanoli potrebbe affidarsi a Mastantuono e Atta alle spalle della punta Pellegrino. Indisponibili Valdepenas, Parisi e Pongracic, non al meglio neppure Fagioli che in regia lascerà spazio a Oulai mentre al centro della difesa ci sarà Ranieri con Dragusin. In porta De Gea.",
     "Bologna": "Apprensione in casa rossoblù attorno alle condizioni di Orsolini, dolorante alla schiena dopo il colpo subìto martedì sera in Coppa Italia e salterà la trasferta di Firenze. Mister Palladino deve poi valutare, assieme allo staff medico, la caviglia di Bernardeschi che è malconcia e il tecnico tiene in preallarme Mbangula con Cambiaghi per sostenere la punta Odgaard, insidiata però da Piccoli per una maglia da titolare. Emergenza a centrocampo dove mancheranno l'infortunato Ferguson e lo squalificato Pobega, occasione per Moro e Amondarain in mezzo mentre sulla corsia mancina è in dubbio la titolarità di Miranda a causa di un lieve affaticamento e si tiene pronto Alhassane."
    }
   },
@@ -4324,6 +4333,15 @@
        "ruoloMantra": null
       },
       {
+       "id": 4210,
+       "nome": "Mina",
+       "squadraSlug": "cagliari",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 7621,
        "nome": "Sugawara",
        "squadraSlug": "cagliari",
@@ -4581,15 +4599,6 @@
      "squadraSlug": "cagliari",
      "nota": "problema al ginocchio destro, rientro da fine gennaio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7532.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
-     "id": 4210,
-     "nome": "Mina",
-     "squadraSlug": "cagliari",
-     "nota": "lesione di basso grado al quadricipite femorale, da valutare per Torino",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
     },
@@ -6501,7 +6510,7 @@
      "id": 6831,
      "nome": "Neres",
      "squadraSlug": "napoli",
-     "nota": "problema fisico, da valutare convocazione a Bergamo",
+     "nota": "problema fisico, assente contro Atalanta",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
