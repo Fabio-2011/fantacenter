@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T02:57:14.708Z",
+ "aggiornato": "2026-12-17T09:26:05.902Z",
  "giornata": 16,
  "partite": [
   {
@@ -3389,7 +3389,7 @@
        "id": 6827,
        "nome": "Njie",
        "squadraSlug": "fiorentina",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3826,7 +3826,7 @@
     }
    ],
    "presentazione": {
-    "Fiorentina": "Nella Viola sono recuperati Njie e Goncalves, ma dall'inizio in avanti mister Vanoli potrebbe affidarsi a Mastantuono e Atta alle spalle della punta Pellegrino. Indisponibili Valdepenas, Parisi e Pongracic, non al meglio neppure Fagioli che in regia lascerà spazio a Oulai mentre al centro della difesa ci sarà Ranieri con Dragusin. In porta De Gea.",
+    "Fiorentina": "Nella Viola sono recuperabili Njie e Goncalves, ma dall'inizio in avanti mister Vanoli potrebbe affidarsi a Mastantuono e Atta alle spalle della punta Pellegrino. Indisponibili Valdepenas, Parisi e Pongracic, non al meglio neppure Fagioli che in regia lascerà spazio a Oulai mentre al centro della difesa ci sarà Ranieri con Dragusin. In porta De Gea.",
     "Bologna": "Apprensione in casa rossoblù attorno alle condizioni di Orsolini, dolorante alla schiena dopo il colpo subìto martedì sera in Coppa Italia e salterà la trasferta di Firenze. Mister Palladino avanti tiene pronti Bernardeschi e Cambiaghi per sostenere la punta Odgaard, insidiata però da Piccoli per una maglia da titolare. Emergenza a centrocampo dove mancheranno l'infortunato Ferguson e lo squalificato Pobega, occasione per Moro e Amondarain in mezzo mentre sulla corsia mancina è in dubbio la titolarità di Miranda a causa di un lieve affaticamento e si tiene pronto Alhassane."
    }
   },
@@ -5466,7 +5466,7 @@
        "id": 6956,
        "nome": "Solet",
        "squadraSlug": "udinese",
-       "pct": 80,
+       "pct": 65,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6956.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5673,6 +5673,28 @@
     }
    ],
    "ballottaggi": [
+    {
+     "giocatori": [
+      {
+       "id": 6956,
+       "nome": "Solet",
+       "squadraSlug": "udinese",
+       "pct": 65,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6956.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 4263,
+       "nome": "Kabasele",
+       "squadraSlug": "udinese",
+       "pct": 35,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      }
+     ]
+    },
     {
      "giocatori": [
       {
