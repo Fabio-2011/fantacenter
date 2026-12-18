@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T23:52:10.080Z",
+ "aggiornato": "2026-12-18T03:15:43.162Z",
  "giorno": "2026-12-18",
  "totale": 2,
  "errori": [],
@@ -623,7 +623,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "-105",
+        "odds": "+100",
         "link": {
          "rel": [
           "homeSpread",
@@ -651,7 +651,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-130",
+        "odds": "-135",
         "link": {
          "rel": [
           "awaySpread",
@@ -681,7 +681,7 @@
         "odds": "+650"
        },
        "close": {
-        "odds": "+700",
+        "odds": "+750",
         "link": {
          "rel": [
           "home",
@@ -706,7 +706,7 @@
         "odds": "-370"
        },
        "close": {
-        "odds": "-360",
+        "odds": "-380",
         "link": {
          "rel": [
           "away",
@@ -752,7 +752,7 @@
        }
       }
      },
-     "details": "INT -360"
+     "details": "INT -380"
     }
    ],
    "tv": [
