@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:01:19.206Z",
+ "aggiornato": "2026-12-18T16:13:51.968Z",
  "giorno": "2026-12-18",
  "totale": 2,
  "errori": [],
@@ -85,7 +85,7 @@
       ]
      },
      "drawOdds": {
-      "moneyLine": 280,
+      "moneyLine": 275,
       "link": {
        "language": "en-US",
        "rel": [
@@ -112,7 +112,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "-115",
+        "odds": "-105",
         "link": {
          "rel": [
           "over",
@@ -140,7 +140,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-110",
+        "odds": "-120",
         "link": {
          "rel": [
           "under",
@@ -172,7 +172,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-135",
+        "odds": "-140",
         "link": {
          "rel": [
           "homeSpread",
@@ -280,7 +280,7 @@
         "odds": "+250"
        },
        "close": {
-        "odds": "+280",
+        "odds": "+275",
         "link": {
          "rel": [
           "draw",
@@ -536,7 +536,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 450,
+      "moneyLine": 475,
       "link": {
        "language": "en-US",
        "rel": [
@@ -591,7 +591,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-145",
+        "odds": "-150",
         "link": {
          "rel": [
           "under",
@@ -623,7 +623,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "-105",
+        "odds": "+100",
         "link": {
          "rel": [
           "homeSpread",
@@ -651,7 +651,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-135",
+        "odds": "-140",
         "link": {
          "rel": [
           "awaySpread",
@@ -681,7 +681,7 @@
         "odds": "+650"
        },
        "close": {
-        "odds": "+750",
+        "odds": "+850",
         "link": {
          "rel": [
           "home",
@@ -706,7 +706,7 @@
         "odds": "-370"
        },
        "close": {
-        "odds": "-360",
+        "odds": "-390",
         "link": {
          "rel": [
           "away",
@@ -731,7 +731,7 @@
         "odds": "+450"
        },
        "close": {
-        "odds": "+450",
+        "odds": "+475",
         "link": {
          "rel": [
           "draw",
@@ -752,7 +752,7 @@
        }
       }
      },
-     "details": "INT -360"
+     "details": "INT -390"
     }
    ],
    "tv": [

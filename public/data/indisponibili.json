@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-18T09:58:03.602Z",
+ "aggiornato": "2026-12-18T16:10:42.059Z",
  "giornata": 16,
- "totale": 91,
+ "totale": 84,
  "giocatori": [
   {
    "id": 4952,
@@ -60,18 +60,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7580.png?v=971",
    "stato": "infortunato",
    "nota": "problema muscolare al flessore, rientro fine dicembre",
-   "matchId": 18107,
-   "giornata": 16
-  },
-  {
-   "id": 632,
-   "nome": "Zaccagni",
-   "squadraSlug": "lazio",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/632.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "contusione al collaterale del ginocchio, in dubbio dal 1' a Frosinone",
    "matchId": 18107,
    "giornata": 16
   },
@@ -443,7 +431,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, tentativo rientro dalla metà di gennaio",
+   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, tentativo rientro dalla prima metà di gennaio",
    "matchId": 18111,
    "giornata": 16
   },
@@ -532,14 +520,14 @@
    "giornata": 16
   },
   {
-   "id": 6986,
-   "nome": "Rensch",
-   "squadraSlug": "roma",
+   "id": 6434,
+   "nome": "Yildiz",
+   "squadraSlug": "juventus",
    "ruolo": null,
    "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6986.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
    "stato": "in_dubbio",
-   "nota": "lesione di secondo grado dell'adduttore, in dubbio impiego dal 1' contro la Juve",
+   "nota": "influenza, da valutare per Roma",
    "matchId": 18111,
    "giornata": 16
   },
@@ -575,7 +563,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7294.png?v=971",
    "stato": "infortunato",
-   "nota": "problema muscolare alla gamba, out contro il Bologna",
+   "nota": "lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio",
    "matchId": 18106,
    "giornata": 16
   },
@@ -640,6 +628,18 @@
    "giornata": 16
   },
   {
+   "id": 6675,
+   "nome": "Dovbyk",
+   "squadraSlug": "bologna",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6675.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie muscolari, assente a Firenze",
+   "matchId": 18106,
+   "giornata": 16
+  },
+  {
    "id": 7627,
    "nome": "Enem",
    "squadraSlug": "bologna",
@@ -660,18 +660,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
    "stato": "in_dubbio",
    "nota": "noie muscolari, in dubbio contro il Bologna",
-   "matchId": 18106,
-   "giornata": 16
-  },
-  {
-   "id": 4734,
-   "nome": "Miranda J.",
-   "squadraSlug": "bologna",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4734.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "lieve affaticamento muscolare, in dubbio dal 1' contro la Fiorentina",
    "matchId": 18106,
    "giornata": 16
   },
@@ -856,18 +844,6 @@
    "giornata": 16
   },
   {
-   "id": 6659,
-   "nome": "Lucchesi",
-   "squadraSlug": "monza",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
-   "stato": "infortunato",
-   "nota": "infiammazione al ginocchio, da valutare contro il Venezia",
-   "matchId": 18114,
-   "giornata": 16
-  },
-  {
    "id": 5838,
    "nome": "Birindelli",
    "squadraSlug": "monza",
@@ -916,18 +892,6 @@
    "giornata": 16
   },
   {
-   "id": 5750,
-   "nome": "Ostigard",
-   "squadraSlug": "genoa",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5750.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema fisico, rientro dalla fine di dicembre",
-   "matchId": 18108,
-   "giornata": 16
-  },
-  {
    "id": 4923,
    "nome": "Colombo",
    "squadraSlug": "genoa",
@@ -960,18 +924,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5637.png?v=971",
    "stato": "infortunato",
    "nota": "lesione al bicipite femorale destro, ipotesi rientro da fine gennaio",
-   "matchId": 18108,
-   "giornata": 16
-  },
-  {
-   "id": 7272,
-   "nome": "Gueye",
-   "squadraSlug": "udinese",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7272.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema alla caviglia, rientro da fine gennaio",
    "matchId": 18108,
    "giornata": 16
   },
@@ -1048,18 +1000,6 @@
    "giornata": 16
   },
   {
-   "id": 6831,
-   "nome": "Neres",
-   "squadraSlug": "napoli",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema fisico, assente contro Atalanta",
-   "matchId": 18105,
-   "giornata": 16
-  },
-  {
    "id": 7162,
    "nome": "Giovane",
    "squadraSlug": "napoli",
@@ -1067,31 +1007,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7162.png?v=971",
    "stato": "infortunato",
-   "nota": "problema muscolare al flessore della coscia destra, assente a Bergamo",
-   "matchId": 18105,
-   "giornata": 16
-  },
-  {
-   "id": 4220,
-   "nome": "Zambo Anguissa",
-   "squadraSlug": "napoli",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie fisiche, da valutare impiego contro l'Atalanta",
-   "matchId": 18105,
-   "giornata": 16
-  },
-  {
-   "id": 2517,
-   "nome": "De Bruyne",
-   "squadraSlug": "napoli",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "trauma contusivo-distorsivo alla caviglia destra, in dubbio contro l'Atalanta",
+   "nota": "lesione di alto grado del bicipite femorale destro, ipotesi rientro da inizio marzo",
    "matchId": 18105,
    "giornata": 16
   }

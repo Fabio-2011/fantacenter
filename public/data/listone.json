@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T09:58:03.602Z",
+ "aggiornato": "2026-12-18T16:10:42.059Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -7884,6 +7884,19 @@
    "squadra_slug": "roma",
    "asterisco": false,
    "squadra": "ROM",
+   "qt_i": 1,
+   "qt_a": 1,
+   "fvm": 1,
+   "qt_i_m": 1,
+   "qt_a_m": 1,
+   "fvm_m": 1
+  },
+  {
+   "id": 7652,
+   "nome": "Vinciati",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
    "qt_i": 1,
    "qt_a": 1,
    "fvm": 1,

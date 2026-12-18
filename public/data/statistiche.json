@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T09:58:03.602Z",
+ "aggiornato": "2026-12-18T16:10:42.059Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -10308,6 +10308,23 @@
    "squadra_slug": "juventus",
    "asterisco": false,
    "squadra": "JUV",
+   "pv": 0,
+   "mv": 0,
+   "fm": 0,
+   "gol": 0,
+   "gs": 0,
+   "rig": "0 / 0",
+   "rp": 0,
+   "ass": 0,
+   "amm": 0,
+   "esp": 0
+  },
+  {
+   "id": 7652,
+   "nome": "Vinciati",
+   "squadra_slug": "udinese",
+   "asterisco": false,
+   "squadra": "UDI",
    "pv": 0,
    "mv": 0,
    "fm": 0,
