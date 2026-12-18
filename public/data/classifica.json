@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-18T16:10:42.059Z",
+ "aggiornato": "2026-12-18T20:44:22.971Z",
  "fonte": "espn",
  "squadre": [
   {
    "posizione": 1,
    "squadra": "Lazio",
    "squadraSlug": "lazio",
-   "punti": 39,
-   "giocate": 15,
-   "vinte": 12,
+   "punti": 42,
+   "giocate": 16,
+   "vinte": 13,
    "pareggiate": 3,
    "perse": 0,
-   "golFatti": 34,
-   "golSubiti": 13,
-   "differenzaReti": 21,
+   "golFatti": 40,
+   "golSubiti": 15,
+   "differenzaReti": 25,
    "espnId": "112"
   },
   {
@@ -77,13 +77,13 @@
    "squadra": "Frosinone",
    "squadraSlug": "frosinone",
    "punti": 27,
-   "giocate": 15,
+   "giocate": 16,
    "vinte": 8,
    "pareggiate": 3,
-   "perse": 4,
-   "golFatti": 35,
-   "golSubiti": 26,
-   "differenzaReti": 9,
+   "perse": 5,
+   "golFatti": 37,
+   "golSubiti": 32,
+   "differenzaReti": 5,
    "espnId": "4057"
   },
   {

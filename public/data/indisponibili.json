@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T16:10:42.059Z",
+ "aggiornato": "2026-12-18T20:44:22.971Z",
  "giornata": 16,
  "totale": 84,
  "giocatori": [
@@ -36,18 +36,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5620.png?v=971",
    "stato": "diffidato",
    "nota": null,
-   "matchId": 18107,
-   "giornata": 16
-  },
-  {
-   "id": 7610,
-   "nome": "Birligea",
-   "squadraSlug": "frosinone",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7610.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema muscolare al bicipite femorale destro, da valutare convocazione contro la Lazio",
    "matchId": 18107,
    "giornata": 16
   },
@@ -184,18 +172,6 @@
    "giornata": 16
   },
   {
-   "id": 6632,
-   "nome": "Gaspar K.",
-   "squadraSlug": "lecce",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6632.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie muscolari, in dubbio dal 1' contro Inter",
-   "matchId": 18109,
-   "giornata": 16
-  },
-  {
    "id": 6206,
    "nome": "Fabbian",
    "squadraSlug": "parma",
@@ -292,6 +268,18 @@
    "giornata": 16
   },
   {
+   "id": 7255,
+   "nome": "Britschgi",
+   "squadraSlug": "parma",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
+   "stato": "infortunato",
+   "nota": "affaticamento muscolare alla gamba destra, assente contro il Sassuolo",
+   "matchId": 18112,
+   "giornata": 16
+  },
+  {
    "id": 4137,
    "nome": "Diego Carlos",
    "squadraSlug": "parma",
@@ -383,7 +371,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7127.png?v=971",
    "stato": "infortunato",
-   "nota": "noie muscolari, da valutare",
+   "nota": "noie muscolari, assente a Milano",
    "matchId": 18110,
    "giornata": 16
   },
@@ -1007,7 +995,19 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7162.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione di alto grado del bicipite femorale destro, ipotesi rientro da inizio marzo",
+   "nota": "lesione di alto grado del bicipite femorale destro, rientro da metà febbraio",
+   "matchId": 18105,
+   "giornata": 16
+  },
+  {
+   "id": 2517,
+   "nome": "De Bruyne",
+   "squadraSlug": "napoli",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "problema alla caviglia, da valutare per Bergamo",
    "matchId": 18105,
    "giornata": 16
   }
