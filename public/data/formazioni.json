@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T03:12:32.592Z",
+ "aggiornato": "2026-12-18T09:58:03.602Z",
  "giornata": 16,
  "partite": [
   {
@@ -98,11 +98,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 5998,
-       "nome": "Zerbin",
+       "id": 6204,
+       "nome": "Kvernadze",
        "squadraSlug": "frosinone",
        "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -199,6 +199,15 @@
        "ruoloMantra": null
       },
       {
+       "id": 5998,
+       "nome": "Zerbin",
+       "squadraSlug": "frosinone",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 6903,
        "nome": "Hasa",
        "squadraSlug": "frosinone",
@@ -231,15 +240,6 @@
        "squadraSlug": "frosinone",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5436.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6204,
-       "nome": "Kvernadze",
-       "squadraSlug": "frosinone",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -308,17 +308,17 @@
        "id": 6191,
        "nome": "Belahyane",
        "squadraSlug": "lazio",
-       "pct": 90,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6191.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7314,
-       "nome": "Taylor K.",
+       "id": 4459,
+       "nome": "Rovella",
        "squadraSlug": "lazio",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -415,11 +415,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 4459,
-       "nome": "Rovella",
+       "id": 7314,
+       "nome": "Taylor K.",
        "squadraSlug": "lazio",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -491,20 +491,20 @@
     {
      "giocatori": [
       {
-       "id": 5998,
-       "nome": "Zerbin",
+       "id": 6204,
+       "nome": "Kvernadze",
        "squadraSlug": "frosinone",
        "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6204,
-       "nome": "Kvernadze",
+       "id": 5998,
+       "nome": "Zerbin",
        "squadraSlug": "frosinone",
        "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6204.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5998.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -557,20 +557,20 @@
     {
      "giocatori": [
       {
-       "id": 7314,
-       "nome": "Taylor K.",
+       "id": 4459,
+       "nome": "Rovella",
        "squadraSlug": "lazio",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4459,
-       "nome": "Rovella",
+       "id": 7314,
+       "nome": "Taylor K.",
        "squadraSlug": "lazio",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7314.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -663,7 +663,7 @@
    ],
    "presentazione": {
     "Frosinone": "Nella formazione ciociara è recuperato Kvernadze che contende una maglia dal primo minuto a Zerbin sulla sinistra offensiva. Da prima punta dovrebbe agire ancora Bobcek, mentre Raimondo si tiene pronto a subentrare a gara in corso. Squalificato Monterisi, al centro della difesa ci sarà la coppia formata da Calvani e Cittadini. Diga mediana composta da Masini e Calò.",
-    "Lazio": "Nelle fila dei biancocelesti restano monitorate le condizioni di Zaccagni, dolorante al ginocchio per una contusione al collaterale dopo il derby, ma dovrebbe riuscire a stringere i denti per essere impiegato dal primo minuto in attacco. In cabina di regia Belahyane coadiuvato da Taylor (ma attenzione a Rovella da mezz'ala) e Frattesi, dalla panchina Dele-Bashiru che torna arruolabile scontata dalla squalifica. Al centro della difesa Doekhi favorito su Diogo Leite, sulla sinistra spettro turnover per Tavares."
+    "Lazio": "Nelle fila dei biancocelesti restano monitorate le condizioni di Zaccagni, dolorante al ginocchio per una contusione al collaterale dopo il derby, ma dovrebbe riuscire a stringere i denti per essere impiegato dal primo minuto in attacco. In cabina di regia Belahyane coadiuvato da Rovella (può infatti tirare inizialmente il fiato Taylor) e Frattesi, dalla panchina Dele-Bashiru che torna arruolabile scontata dalla squalifica. Al centro della difesa Doekhi favorito su Diogo Leite, sulla sinistra spettro turnover per Tavares. Tavares."
    }
   },
   {
@@ -897,11 +897,11 @@
      "modulo": "3-5-2",
      "titolari": [
       {
-       "id": 5116,
-       "nome": "Martinez Jo.",
+       "id": 2814,
+       "nome": "Provedel",
        "squadraSlug": "inter",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5116.png?v=971",
+       "pct": 70,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2814.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -918,17 +918,17 @@
        "id": 4159,
        "nome": "Akanji",
        "squadraSlug": "inter",
-       "pct": 55,
+       "pct": 70,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4159.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 2120,
-       "nome": "Bastoni",
+       "id": 6217,
+       "nome": "Bisseck",
        "squadraSlug": "inter",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2120.png?v=971",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6217.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -951,11 +951,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 6503,
-       "nome": "Stankovic A.",
+       "id": 7070,
+       "nome": "Sucic P.",
        "squadraSlug": "inter",
        "pct": 70,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6503.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7070.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -998,11 +998,11 @@
      ],
      "panchina": [
       {
-       "id": 2814,
-       "nome": "Provedel",
+       "id": 5116,
+       "nome": "Martinez Jo.",
        "squadraSlug": "inter",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2814.png?v=971",
+       "pct": 30,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5116.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -1016,11 +1016,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 6217,
-       "nome": "Bisseck",
+       "id": 2120,
+       "nome": "Bastoni",
        "squadraSlug": "inter",
-       "pct": 50,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6217.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2120.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -1043,11 +1043,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7070,
-       "nome": "Sucic P.",
+       "id": 6503,
+       "nome": "Stankovic A.",
        "squadraSlug": "inter",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7070.png?v=971",
+       "pct": 50,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6503.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -1167,42 +1167,20 @@
     {
      "giocatori": [
       {
-       "id": 5116,
-       "nome": "Martinez Jo.",
-       "squadraSlug": "inter",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5116.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 2814,
-       "nome": "Provedel",
-       "squadraSlug": "inter",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2814.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 4159,
-       "nome": "Akanji",
-       "squadraSlug": "inter",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4159.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6217,
        "nome": "Bisseck",
        "squadraSlug": "inter",
-       "pct": 45,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6217.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 2120,
+       "nome": "Bastoni",
+       "squadraSlug": "inter",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2120.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -1220,11 +1198,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7070,
-       "nome": "Sucic P.",
+       "id": 5172,
+       "nome": "Jones C.",
        "squadraSlug": "inter",
        "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7070.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5172.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -1361,7 +1339,7 @@
    ],
    "presentazione": {
     "Lecce": "Nel tridente dei salentini agiranno N'Dri e Monteiro da ali per innescare la punta Geubbels, dalla panchina Fatah e Stulic. In mediana Ngom con Coulibaly e Maleh. Al centro della difesa riecco Gaspar, scontato il turno di squalifica, ma un fastidio muscolare alla gamba lo ha costretto a lavorare a parte in settimana e si candida allora Siebert per far coppia con Tiago Gabriel. Tra i pali Falcone.",
-    "Inter": "Nei nerazzurri è recuperato Thuram, contende una maglia in attacco a Pio Esposito per far coppia con Lautaro Martinez. A centrocampo spazio a Mkhitaryan, rischio turnover per Sucic. Fasce presidiate da Spence e Dimarco, indisponibili Diouf e Carlos Augusto. Recuperato Bastoni per la difesa, tornerà poi tra i convocati Bisseck che prova a insidiare la titolarità di Akanji. Tra i pali rimane aperto il duello tra Martinez e Provedel per una maglia."
+    "Inter": "Nei nerazzurri è recuperato Thuram, contende una maglia in attacco a Pio Esposito per far coppia con Lautaro Martinez. A centrocampo spazio a Mkhitaryan, rischio turnover per Barella. Fasce presidiate da Spence e Dimarco, indisponibili Diouf e Carlos Augusto. Torna tra i convocati Bisseck che prova a vincere la concorrenza in difesa del recuperato Bastoni. Tra i pali rimane aperto il duello tra Martinez e Provedel per una maglia."
    }
   },
   {
@@ -3587,11 +3565,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 184,
-       "nome": "Bernardeschi",
+       "id": 6833,
+       "nome": "Mbangula",
        "squadraSlug": "bologna",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3664,7 +3642,7 @@
        "id": 7326,
        "nome": "Helland",
        "squadraSlug": "bologna",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7326.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3682,17 +3660,17 @@
        "id": 6225,
        "nome": "El Azzouzi O.",
        "squadraSlug": "bologna",
-       "pct": 35,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6225.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6833,
-       "nome": "Mbangula",
+       "id": 184,
+       "nome": "Bernardeschi",
        "squadraSlug": "bologna",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
+       "pct": 50,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3794,20 +3772,20 @@
     {
      "giocatori": [
       {
-       "id": 184,
-       "nome": "Bernardeschi",
+       "id": 6833,
+       "nome": "Mbangula",
        "squadraSlug": "bologna",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6833,
-       "nome": "Mbangula",
+       "id": 184,
+       "nome": "Bernardeschi",
        "squadraSlug": "bologna",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -3907,7 +3885,7 @@
      "id": 2167,
      "nome": "Orsolini",
      "squadraSlug": "bologna",
-     "nota": "contusione alla schiena, assente contro la Fiorentina",
+     "nota": "contusione all'emitorace sinistro, assente contro la Fiorentina",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
      "ruolo": null,
      "ruoloMantra": null
@@ -4624,7 +4602,7 @@
    "inDubbio": [],
    "presentazione": {
     "Torino": "Nei granata da monitorare le condizioni di Perri, condizionato da una forte contusione al ginocchio rimediata domenica scorsa a San Siro, ma da giovedì il portiere è tornato a pieno regime in gruppo e salgono le sue quotazioni per una maglia da titolare tra i pali. Squalificato Comuzzo, il tecnico pensa alla difesa a quattro con l'adattamento di Gineitis sulla sinistra. A centrocampo cerca rilancio Vlasic, mentre davanti dovrebbe rivedersi Simeone dall'inizio in coppia con Adams. Recuperato anche Cacciamani, ma potrebbe iniziare la gara dalla panchina.",
-    "Cagliari": "Nei sardi mister Pisacane ritrova a disposizione Deiola che verrà impiegato al centro della difesa a quattro, terzini agiranno Obert e Zè Pedro. In regia Winks con al fianco Romano, esterni si sistemeranno Adopo e Fadera (insidiato da Fazzini per una maglia da titolare). Davanti Maldini con Nzola, ma scalpitano Trepy e Kevin Carlos per trovare spazio."
+    "Cagliari": "Nei sardi mister Pisacane ritrova a disposizione Deiola che verrà impiegato al centro della difesa a quattro, terzini agiranno Obert e Zè Pedro. Recuperato Mina, siederà in panchina. In regia Winks con al fianco Romano, esterni si sistemeranno Adopo e Fadera (insidiato da Fazzini per una maglia da titolare). Davanti Maldini con Nzola, ma scalpitano Trepy e Kevin Carlos per trovare spazio."
    }
   },
   {
@@ -6126,7 +6104,7 @@
        "id": 2137,
        "nome": "Scamacca",
        "squadraSlug": "atalanta",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2137.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -6546,7 +6524,7 @@
     }
    ],
    "presentazione": {
-    "Atalanta": "La Dea inizierà solo da venerdì la preparazione per la sfida di campionato contro i partenopei, giovedì infatti sarà prima chiamata a scendere in campo in Conference League. Recuperabile Raspadori per domenica, stringerà i denti anche Kessiè uscito claudicante lunedì scorso contro il Genoa.",
+    "Atalanta": "Nella Dea appare recuperabile Raspadori per domenica, si accomoderà in panchina; stringerà i denti anche Kessiè, uscito claudicante lunedì scorso contro il Genoa, e potrebbe far parte dell'11 titolare. Attacco guidato da Krstovic sostenuto da De Ketelaere e dalle ali Elmas e Zalewski. Difesa diretta da Scalvini. Indisponibili Hien e Carnesecchi, in porta Sportiello.",
     "Napoli": "Nei partenopei è da valutare la caviglia di De Bruyne, a rischio la convocazione del belga per Bergamo. Indisponibili Giovane, Beukema e Neres, da valutare un acciaccato Anguissa. Mister Allegri punterà su Politano e Lang ai lati della punta Hojlund. In mediana al rilancio Lobotka, al centro della difesa chiamato agli straordinari Badiashile. In porta Milinkovic-Savic."
    }
   }
