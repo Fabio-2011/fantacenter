@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T20:44:22.971Z",
+ "aggiornato": "2026-12-19T00:00:02.865Z",
  "giornata": 16,
  "partite": [
   {
@@ -5833,11 +5833,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 4409,
-       "nome": "Rrahmani",
+       "id": 6638,
+       "nome": "Marin R.",
        "squadraSlug": "napoli",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4409.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -5845,7 +5845,7 @@
        "id": 4664,
        "nome": "Badiashile",
        "squadraSlug": "napoli",
-       "pct": 60,
+       "pct": 85,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4664.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5925,15 +5925,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 6638,
-       "nome": "Marin R.",
-       "squadraSlug": "napoli",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 5840,
        "nome": "Olivera",
        "squadraSlug": "napoli",
@@ -5952,10 +5943,19 @@
        "ruoloMantra": null
       },
       {
+       "id": 4409,
+       "nome": "Rrahmani",
+       "squadraSlug": "napoli",
+       "pct": 15,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4409.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 6809,
        "nome": "Marianucci",
        "squadraSlug": "napoli",
-       "pct": 25,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -5991,7 +5991,7 @@
        "id": 6215,
        "nome": "Lucca",
        "squadraSlug": "napoli",
-       "pct": 55,
+       "pct": 25,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -6000,7 +6000,7 @@
        "id": 6831,
        "nome": "Neres",
        "squadraSlug": "napoli",
-       "pct": 25,
+       "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -6092,20 +6092,20 @@
     {
      "giocatori": [
       {
-       "id": 4664,
-       "nome": "Badiashile",
+       "id": 6638,
+       "nome": "Marin R.",
        "squadraSlug": "napoli",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4664.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6638,
-       "nome": "Marin R.",
+       "id": 6809,
+       "nome": "Marianucci",
        "squadraSlug": "napoli",
        "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }

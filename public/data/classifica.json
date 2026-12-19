@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T20:44:22.971Z",
+ "aggiornato": "2026-12-19T00:00:02.865Z",
  "fonte": "espn",
  "squadre": [
   {
@@ -20,14 +20,14 @@
    "posizione": 2,
    "squadra": "Internazionale",
    "squadraSlug": "inter",
-   "punti": 34,
-   "giocate": 15,
-   "vinte": 10,
+   "punti": 37,
+   "giocate": 16,
+   "vinte": 11,
    "pareggiate": 4,
    "perse": 1,
-   "golFatti": 43,
-   "golSubiti": 24,
-   "differenzaReti": 19,
+   "golFatti": 48,
+   "golSubiti": 25,
+   "differenzaReti": 23,
    "espnId": "110"
   },
   {
@@ -203,13 +203,13 @@
    "squadra": "Lecce",
    "squadraSlug": "lecce",
    "punti": 13,
-   "giocate": 15,
+   "giocate": 16,
    "vinte": 4,
    "pareggiate": 1,
-   "perse": 10,
-   "golFatti": 14,
-   "golSubiti": 28,
-   "differenzaReti": -14,
+   "perse": 11,
+   "golFatti": 15,
+   "golSubiti": 33,
+   "differenzaReti": -18,
    "espnId": "113"
   },
   {

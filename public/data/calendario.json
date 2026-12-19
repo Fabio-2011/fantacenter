@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T20:44:22.971Z",
+ "aggiornato": "2026-12-19T00:00:02.865Z",
  "stagione": "2026-27",
  "totale": 380,
  "partite": [
@@ -2431,9 +2431,9 @@
    "kickoff": "2026-12-18T19:45:00.000Z",
    "orarioLocale": "18/12 20:45",
    "stadio": "Via Del Mare",
-   "stato": "in_corso",
-   "golCasa": 0,
-   "golTrasferta": 3
+   "stato": "finita",
+   "golCasa": 1,
+   "golTrasferta": 5
   },
   {
    "matchId": 18112,
