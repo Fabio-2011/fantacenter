@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-19T10:30:30.148Z",
+ "aggiornato": "2026-12-19T15:35:05.595Z",
  "giornata": 16,
- "totale": 84,
+ "totale": 83,
  "giocatori": [
   {
    "id": 4952,
@@ -568,18 +568,6 @@
    "giornata": 16
   },
   {
-   "id": 7068,
-   "nome": "Vitik",
-   "squadraSlug": "bologna",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7068.png?v=971",
-   "stato": "infortunato",
-   "nota": "tendinopatia achillea al piede sinistro, da valutare per Firenze",
-   "matchId": 18106,
-   "giornata": 16
-  },
-  {
    "id": 5678,
    "nome": "Holm",
    "squadraSlug": "bologna",
@@ -700,18 +688,6 @@
    "giornata": 16
   },
   {
-   "id": 2169,
-   "nome": "Rodriguez R.",
-   "squadraSlug": "torino",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2169.png?v=971",
-   "stato": "infortunato",
-   "nota": "lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, da valutare convocazione nella 17a",
-   "matchId": 18113,
-   "giornata": 16
-  },
-  {
    "id": 7532,
    "nome": "Kofler",
    "squadraSlug": "cagliari",
@@ -731,7 +707,7 @@
    "ruoloMantra": null,
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7165.png?v=971",
    "stato": "infortunato",
-   "nota": "noie fisiche, da valutare convocazione contro il Torino",
+   "nota": "noie fisiche, da valutare convocazione da fine dicembre",
    "matchId": 18113,
    "giornata": 16
   },
@@ -744,6 +720,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6640.png?v=971",
    "stato": "infortunato",
    "nota": "rottura del legamento crociato anteriore, ipotesi rientro da marzo",
+   "matchId": 18113,
+   "giornata": 16
+  },
+  {
+   "id": 608,
+   "nome": "Zapata D.",
+   "squadraSlug": "torino",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/608.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "Lieve affaticamento muscolare alla gamba, in dubbio contro il Cagliari",
    "matchId": 18113,
    "giornata": 16
   },

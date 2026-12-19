@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T10:30:30.148Z",
+ "aggiornato": "2026-12-19T15:35:05.595Z",
  "stagione": "2026-27",
  "totale": 380,
  "partite": [
@@ -2447,9 +2447,9 @@
    "kickoff": "2026-12-19T14:00:00.000Z",
    "orarioLocale": "19/12 15:00",
    "stadio": "Mapei Stadium",
-   "stato": "da_giocare",
-   "golCasa": null,
-   "golTrasferta": null
+   "stato": "in_corso",
+   "golCasa": 1,
+   "golTrasferta": 1
   },
   {
    "matchId": 18110,
