@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T05:00:00.344Z",
+ "aggiornato": "2026-12-19T10:33:30.069Z",
  "giorno": "2026-12-19",
  "totale": 3,
  "errori": [],
@@ -112,7 +112,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-120",
+        "odds": "-115",
         "link": {
          "rel": [
           "over",
@@ -140,7 +140,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "-105",
+        "odds": "-110",
         "link": {
          "rel": [
           "under",
@@ -200,7 +200,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "+100",
+        "odds": "-105",
         "link": {
          "rel": [
           "awaySpread",
@@ -230,7 +230,7 @@
         "odds": "-140"
        },
        "close": {
-        "odds": "-130",
+        "odds": "-125",
         "link": {
          "rel": [
           "home",
@@ -255,7 +255,7 @@
         "odds": "+300"
        },
        "close": {
-        "odds": "+330",
+        "odds": "+320",
         "link": {
          "rel": [
           "away",
@@ -301,7 +301,7 @@
        }
       }
      },
-     "details": "SAS -130"
+     "details": "SAS -125"
     }
    ],
    "tv": [
@@ -623,7 +623,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-205",
+        "odds": "-200",
         "link": {
          "rel": [
           "homeSpread",
@@ -651,7 +651,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+145",
+        "odds": "+140",
         "link": {
          "rel": [
           "awaySpread",
@@ -1074,7 +1074,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-110",
+        "odds": "+100",
         "link": {
          "rel": [
           "homeSpread",
@@ -1102,7 +1102,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-125",
+        "odds": "-135",
         "link": {
          "rel": [
           "awaySpread",
@@ -1132,7 +1132,7 @@
         "odds": "-110"
        },
        "close": {
-        "odds": "-105",
+        "odds": "+105",
         "link": {
          "rel": [
           "home",
@@ -1157,7 +1157,7 @@
         "odds": "+270"
        },
        "close": {
-        "odds": "+255",
+        "odds": "+235",
         "link": {
          "rel": [
           "away",
@@ -1203,7 +1203,7 @@
        }
       }
      },
-     "details": "ROMA -105"
+     "details": "ROMA +105"
     }
    ],
    "tv": [

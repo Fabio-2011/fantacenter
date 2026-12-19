@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T04:56:51.278Z",
+ "aggiornato": "2026-12-19T10:30:30.148Z",
  "giornata": 16,
  "totale": 84,
  "giocatori": [
@@ -496,6 +496,18 @@
    "giornata": 16
   },
   {
+   "id": 6434,
+   "nome": "Yildiz",
+   "squadraSlug": "juventus",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
+   "stato": "infortunato",
+   "nota": "influenza, rientro dalla fine di dicembre",
+   "matchId": 18111,
+   "giornata": 16
+  },
+  {
    "id": 7603,
    "nome": "Grabara",
    "squadraSlug": "juventus",
@@ -504,18 +516,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7603.png?v=971",
    "stato": "infortunato",
    "nota": "lesione al crociato anteriore del ginocchio destro, rientro da aprile",
-   "matchId": 18111,
-   "giornata": 16
-  },
-  {
-   "id": 6434,
-   "nome": "Yildiz",
-   "squadraSlug": "juventus",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "influenza, da valutare per Roma",
    "matchId": 18111,
    "giornata": 16
   },
@@ -988,6 +988,18 @@
    "giornata": 16
   },
   {
+   "id": 2517,
+   "nome": "De Bruyne",
+   "squadraSlug": "napoli",
+   "ruolo": null,
+   "ruoloMantra": null,
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
+   "stato": "infortunato",
+   "nota": "problema alla caviglia, assente a Bergamo",
+   "matchId": 18105,
+   "giornata": 16
+  },
+  {
    "id": 7162,
    "nome": "Giovane",
    "squadraSlug": "napoli",
@@ -996,18 +1008,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7162.png?v=971",
    "stato": "infortunato",
    "nota": "lesione di alto grado del bicipite femorale destro, rientro da metà febbraio",
-   "matchId": 18105,
-   "giornata": 16
-  },
-  {
-   "id": 2517,
-   "nome": "De Bruyne",
-   "squadraSlug": "napoli",
-   "ruolo": null,
-   "ruoloMantra": null,
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "problema alla caviglia, da valutare per Bergamo",
    "matchId": 18105,
    "giornata": 16
   }

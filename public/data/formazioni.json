@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T04:56:51.278Z",
+ "aggiornato": "2026-12-19T10:30:30.148Z",
  "giornata": 16,
  "partite": [
   {
@@ -2724,19 +2724,10 @@
        "ruoloMantra": null
       },
       {
-       "id": 6434,
-       "nome": "Yildiz",
-       "squadraSlug": "juventus",
-       "pct": 25,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6822,
        "nome": "Ekhator",
        "squadraSlug": "juventus",
-       "pct": 25,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6822.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2949,6 +2940,15 @@
      "ruoloMantra": null
     },
     {
+     "id": 6434,
+     "nome": "Yildiz",
+     "squadraSlug": "juventus",
+     "nota": "influenza, rientro dalla fine di dicembre",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 7603,
      "nome": "Grabara",
      "squadraSlug": "juventus",
@@ -2958,20 +2958,10 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 6434,
-     "nome": "Yildiz",
-     "squadraSlug": "juventus",
-     "nota": "influenza, da valutare per Roma",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6434.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {
     "Roma": "Nei giallorossi emergenza sulle corsie esterne, sono infatti indisponibili Molina e Wesley; mister Gasperini si affiderà a Lulli e Ghilardi inizialmente, pronto poi a subentrare il ristabilito Rensch. Infortunato anche Mancini, spazio a Balerdi nel terzetto di difesa nel quale non dovrebbe mancare Hermoso che sta smaltendo una contusione alla gamba che giovedì lo ha costretto ad allenarsi in disparte. Avanti Mora potrebbe scalzare Dybala per completare il pacchetto con Malen e Soulè.",
-    "Juventus": "Nei bianconeri non al meglio Yildiz ed Ekhator per influenza, a rischio la convocazione. Mister Spalletti ritrova a disposizione Kolo Muani, scontati i due turni di squalifica; davanti il francese sarà accompagnato da Woltemade e Conceicao, pronti poi a dar manforte a gara in corso Alajbegovic e Nico Gonzalez. In mezzo al campo Koopmeiners con McKennie, verso una nuova esclusione infatti Douglas Luiz. Difesa a tre diretta da Bremer, fasce presidiate da Cambiaso e Celik."
+    "Juventus": "Nei bianconeri non convocato Yildiz per influenza. Mister Spalletti ritrova a disposizione Kolo Muani, scontati i due turni di squalifica; davanti il francese sarà accompagnato da Woltemade e Conceicao, pronti poi a dar manforte a gara in corso Alajbegovic e Nico Gonzalez. In mezzo al campo Koopmeiners con McKennie, verso una nuova esclusione infatti Douglas Luiz. Difesa a tre diretta da Bremer, fasce presidiate da Cambiaso e Celik."
    }
   },
   {
@@ -5943,15 +5933,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 4409,
-       "nome": "Rrahmani",
-       "squadraSlug": "napoli",
-       "pct": 15,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4409.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6809,
        "nome": "Marianucci",
        "squadraSlug": "napoli",
@@ -5970,15 +5951,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 2517,
-       "nome": "De Bruyne",
-       "squadraSlug": "napoli",
-       "pct": 30,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 7351,
        "nome": "Santos A.",
        "squadraSlug": "napoli",
@@ -5988,19 +5960,10 @@
        "ruoloMantra": null
       },
       {
-       "id": 6215,
-       "nome": "Lucca",
-       "squadraSlug": "napoli",
-       "pct": 25,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 6831,
        "nome": "Neres",
        "squadraSlug": "napoli",
-       "pct": 30,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6831.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -6214,6 +6177,15 @@
      "ruoloMantra": null
     },
     {
+     "id": 2517,
+     "nome": "De Bruyne",
+     "squadraSlug": "napoli",
+     "nota": "problema alla caviglia, assente a Bergamo",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
+    {
      "id": 7162,
      "nome": "Giovane",
      "squadraSlug": "napoli",
@@ -6223,20 +6195,10 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 2517,
-     "nome": "De Bruyne",
-     "squadraSlug": "napoli",
-     "nota": "problema alla caviglia, da valutare per Bergamo",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2517.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {
     "Atalanta": "Nella Dea appare recuperabile Raspadori per domenica, si accomoderà in panchina; stringerà i denti anche Kessiè, uscito claudicante lunedì scorso contro il Genoa, e potrebbe far parte dell'11 titolare. Attacco guidato da Krstovic sostenuto da De Ketelaere e dalle ali Elmas e Zalewski. Difesa diretta da Scalvini. Indisponibili Hien e Carnesecchi, in porta Sportiello.",
-    "Napoli": "Nei partenopei a rischio la convocazione per De Bruyne: condizionato da un fastidio alla caviglia e svolge ancora lavoro personalizzato a Castelvolturno, decisiva sarà la rifinitura di sabato per prendere una decisione. Indisponibili Giovane, Beukema e Vergara, prova il recupero invece Anguissa che si gioca una maglia in mediana con Lobotka. Mister Allegri punterà su Politano e Lang ai lati della punta Hojlund. Al centro della difesa chiamato agli straordinari Badiashile con al fianco Marin, visto che Rrahmani sembrerebbe essere a un passo dal trasferimento al Besiktas. In porta Milinkovic-Savic."
+    "Napoli": "Nei partenopei viaggia verso il forfait De Bruyne, condizionato da un fastidio alla caviglia e ancora venerdì ha svolto lavoro personalizzato a Castelvolturno; indisponibili inoltre Giovane, Beukema e Vergara, mentre per motivi di mercato sia Rrahmani che Lucca salteranno la trasferta bergamasca. Prova invece il recupero Anguissa, dopo le noie muscolari lamentate mercoledì in Coppa Italia, e si gioca una maglia in mediana con Lobotka. Mister Allegri punterà su Politano e Lang ai lati della punta Hojlund. Al centro della difesa chiamato agli straordinari Badiashile con al fianco Marin. In porta Milinkovic-Savic."
    }
   }
  ]
