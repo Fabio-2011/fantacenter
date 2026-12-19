@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T15:35:05.595Z",
+ "aggiornato": "2026-12-19T19:26:00.534Z",
  "fonte": "espn",
  "squadre": [
   {
@@ -34,13 +34,13 @@
    "posizione": 3,
    "squadra": "AC Milan",
    "squadraSlug": "milan",
-   "punti": 34,
-   "giocate": 15,
+   "punti": 35,
+   "giocate": 16,
    "vinte": 10,
-   "pareggiate": 4,
+   "pareggiate": 5,
    "perse": 1,
-   "golFatti": 31,
-   "golSubiti": 15,
+   "golFatti": 32,
+   "golSubiti": 16,
    "differenzaReti": 16,
    "espnId": "103"
   },
@@ -62,13 +62,13 @@
    "posizione": 5,
    "squadra": "Como",
    "squadraSlug": "como",
-   "punti": 32,
-   "giocate": 15,
+   "punti": 33,
+   "giocate": 16,
    "vinte": 10,
-   "pareggiate": 2,
+   "pareggiate": 3,
    "perse": 3,
-   "golFatti": 25,
-   "golSubiti": 13,
+   "golFatti": 26,
+   "golSubiti": 14,
    "differenzaReti": 12,
    "espnId": "2572"
   },
@@ -200,6 +200,20 @@
   },
   {
    "posizione": 15,
+   "squadra": "Sassuolo",
+   "squadraSlug": "sassuolo",
+   "punti": 15,
+   "giocate": 16,
+   "vinte": 4,
+   "pareggiate": 3,
+   "perse": 9,
+   "golFatti": 22,
+   "golSubiti": 34,
+   "differenzaReti": -12,
+   "espnId": "3997"
+  },
+  {
+   "posizione": 16,
    "squadra": "Lecce",
    "squadraSlug": "lecce",
    "punti": 13,
@@ -213,7 +227,7 @@
    "espnId": "113"
   },
   {
-   "posizione": 16,
+   "posizione": 17,
    "squadra": "Fiorentina",
    "squadraSlug": "fiorentina",
    "punti": 12,
@@ -227,35 +241,7 @@
    "espnId": "109"
   },
   {
-   "posizione": 17,
-   "squadra": "Sassuolo",
-   "squadraSlug": "sassuolo",
-   "punti": 12,
-   "giocate": 15,
-   "vinte": 3,
-   "pareggiate": 3,
-   "perse": 9,
-   "golFatti": 18,
-   "golSubiti": 33,
-   "differenzaReti": -15,
-   "espnId": "3997"
-  },
-  {
    "posizione": 18,
-   "squadra": "Parma",
-   "squadraSlug": "parma",
-   "punti": 11,
-   "giocate": 15,
-   "vinte": 3,
-   "pareggiate": 2,
-   "perse": 10,
-   "golFatti": 11,
-   "golSubiti": 26,
-   "differenzaReti": -15,
-   "espnId": "115"
-  },
-  {
-   "posizione": 19,
    "squadra": "Venezia",
    "squadraSlug": "venezia",
    "punti": 11,
@@ -267,6 +253,20 @@
    "golSubiti": 26,
    "differenzaReti": -16,
    "espnId": "17530"
+  },
+  {
+   "posizione": 19,
+   "squadra": "Parma",
+   "squadraSlug": "parma",
+   "punti": 11,
+   "giocate": 16,
+   "vinte": 3,
+   "pareggiate": 2,
+   "perse": 11,
+   "golFatti": 12,
+   "golSubiti": 30,
+   "differenzaReti": -18,
+   "espnId": "115"
   },
   {
    "posizione": 20,
