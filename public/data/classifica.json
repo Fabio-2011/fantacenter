@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T19:26:00.534Z",
+ "aggiornato": "2026-12-19T22:28:20.191Z",
  "fonte": "espn",
  "squadre": [
   {
@@ -49,13 +49,13 @@
    "squadra": "AS Roma",
    "squadraSlug": "roma",
    "punti": 33,
-   "giocate": 15,
+   "giocate": 16,
    "vinte": 10,
    "pareggiate": 3,
-   "perse": 2,
+   "perse": 3,
    "golFatti": 41,
-   "golSubiti": 14,
-   "differenzaReti": 27,
+   "golSubiti": 17,
+   "differenzaReti": 24,
    "espnId": "104"
   },
   {
@@ -74,6 +74,20 @@
   },
   {
    "posizione": 6,
+   "squadra": "Juventus",
+   "squadraSlug": "juventus",
+   "punti": 27,
+   "giocate": 16,
+   "vinte": 8,
+   "pareggiate": 3,
+   "perse": 5,
+   "golFatti": 27,
+   "golSubiti": 17,
+   "differenzaReti": 10,
+   "espnId": "111"
+  },
+  {
+   "posizione": 7,
    "squadra": "Frosinone",
    "squadraSlug": "frosinone",
    "punti": 27,
@@ -85,20 +99,6 @@
    "golSubiti": 32,
    "differenzaReti": 5,
    "espnId": "4057"
-  },
-  {
-   "posizione": 7,
-   "squadra": "Juventus",
-   "squadraSlug": "juventus",
-   "punti": 24,
-   "giocate": 15,
-   "vinte": 7,
-   "pareggiate": 3,
-   "perse": 5,
-   "golFatti": 24,
-   "golSubiti": 17,
-   "differenzaReti": 7,
-   "espnId": "111"
   },
   {
    "posizione": 8,
