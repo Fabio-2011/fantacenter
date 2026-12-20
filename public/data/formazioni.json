@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T13:05:19.781Z",
+ "aggiornato": "2026-12-20T17:42:36.913Z",
  "giornata": 16,
  "partite": [
   {
@@ -3929,7 +3929,7 @@
        "id": 4485,
        "nome": "Thiam",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4485.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3938,7 +3938,7 @@
        "id": 7238,
        "nome": "Kouadio",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7238.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3947,7 +3947,7 @@
        "id": 7260,
        "nome": "Ziolkowski",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7260.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3956,7 +3956,7 @@
        "id": 4925,
        "nome": "Carboni A.",
        "squadraSlug": "monza",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4925.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3965,7 +3965,7 @@
        "id": 7146,
        "nome": "Tourè I.",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7146.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3974,7 +3974,7 @@
        "id": 7477,
        "nome": "Colombo L.",
        "squadraSlug": "monza",
-       "pct": 80,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7477.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3983,7 +3983,7 @@
        "id": 2741,
        "nome": "Pessina",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2741.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3992,8 +3992,17 @@
        "id": 7485,
        "nome": "Mangas",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7485.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6593,
+       "nome": "Akinsanmiro",
+       "squadraSlug": "monza",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6593.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4001,17 +4010,8 @@
        "id": 7546,
        "nome": "Robinson J.",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7546.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5882,
-       "nome": "Mota",
-       "squadraSlug": "monza",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5882.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4019,7 +4019,7 @@
        "id": 7523,
        "nome": "Varela G.",
        "squadraSlug": "monza",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7523.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4108,20 +4108,20 @@
        "ruoloMantra": null
       },
       {
-       "id": 6593,
-       "nome": "Akinsanmiro",
-       "squadraSlug": "monza",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6593.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 5878,
        "nome": "Colpani",
        "squadraSlug": "monza",
        "pct": 25,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5878.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 5882,
+       "nome": "Mota",
+       "squadraSlug": "monza",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5882.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4153,52 +4153,7 @@
      "panchina": []
     }
    ],
-   "ballottaggi": [
-    {
-     "giocatori": [
-      {
-       "id": 4925,
-       "nome": "Carboni A.",
-       "squadraSlug": "monza",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4925.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6659,
-       "nome": "Lucchesi",
-       "squadraSlug": "monza",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5882,
-       "nome": "Mota",
-       "squadraSlug": "monza",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5882.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7620,
-       "nome": "Zeballos",
-       "squadraSlug": "monza",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7620.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    }
-   ],
+   "ballottaggi": [],
    "squalificati": [],
    "diffidati": [
     {
@@ -4286,9 +4241,7 @@
     }
    ],
    "inDubbio": [],
-   "presentazione": {
-    "Monza": "Nell'attacco brianzolo ci sarà Varela come terminale di riferimento sostenuto da Robinson e Mota, pronti a subentrare Cutrone e Zeballos. In mezzo al campo Colombo con Pessina, sulle fasce agiranno Tourè e Mangas. Terzetto di difesa guidato da Ziolkowski, mentre Carboni è insidiato dal recuperato Lucchesi. Tra i pali conferma per Thiam."
-   }
+   "presentazione": {}
   },
   {
    "matchId": 18108,
@@ -4308,7 +4261,7 @@
        "id": 7332,
        "nome": "Bijlow",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7332.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4317,7 +4270,7 @@
        "id": 6047,
        "nome": "Ehizibue",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6047.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4326,7 +4279,7 @@
        "id": 6660,
        "nome": "Marcandalli",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6660.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4335,7 +4288,7 @@
        "id": 5514,
        "nome": "Vasquez",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5514.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4344,7 +4297,7 @@
        "id": 6020,
        "nome": "Ellertsson",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6020.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4353,7 +4306,7 @@
        "id": 5791,
        "nome": "Frendrup",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5791.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4362,7 +4315,7 @@
        "id": 5946,
        "nome": "Sow",
        "squadraSlug": "genoa",
-       "pct": 75,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5946.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4371,7 +4324,7 @@
        "id": 2857,
        "nome": "Traorè Hj.",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2857.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4380,7 +4333,7 @@
        "id": 7537,
        "nome": "Mitaj",
        "squadraSlug": "genoa",
-       "pct": 75,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7537.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4389,7 +4342,7 @@
        "id": 4970,
        "nome": "Messias",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4398,7 +4351,7 @@
        "id": 7600,
        "nome": "Osmajic",
        "squadraSlug": "genoa",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7600.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4551,26 +4504,26 @@
        "id": 6462,
        "nome": "Okoye",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6462.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6021,
-       "nome": "Abankwah",
+       "id": 6925,
+       "nome": "Palma",
        "squadraSlug": "udinese",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6021.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6925.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 2404,
-       "nome": "Alaba",
+       "id": 4263,
+       "nome": "Kabasele",
        "squadraSlug": "udinese",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2404.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4578,17 +4531,17 @@
        "id": 6956,
        "nome": "Solet",
        "squadraSlug": "udinese",
-       "pct": 65,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6956.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4994,
-       "nome": "Vojvoda",
+       "id": 6021,
+       "nome": "Abankwah",
        "squadraSlug": "udinese",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4994.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6021.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4596,7 +4549,7 @@
        "id": 5850,
        "nome": "Lovric",
        "squadraSlug": "udinese",
-       "pct": 85,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5850.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4605,7 +4558,7 @@
        "id": 6680,
        "nome": "Karlstrom",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6680.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4614,7 +4567,7 @@
        "id": 6684,
        "nome": "Ekkelenkamp",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6684.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4623,7 +4576,7 @@
        "id": 5555,
        "nome": "Kamara H.",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5555.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4632,7 +4585,7 @@
        "id": 2766,
        "nome": "Zaniolo",
        "squadraSlug": "udinese",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2766.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4641,7 +4594,7 @@
        "id": 7161,
        "nome": "Bayo V.",
        "squadraSlug": "udinese",
-       "pct": 80,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7161.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4667,29 +4620,29 @@
        "ruoloMantra": null
       },
       {
+       "id": 2404,
+       "nome": "Alaba",
+       "squadraSlug": "udinese",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2404.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 7312,
        "nome": "Arizala",
        "squadraSlug": "udinese",
-       "pct": 60,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7312.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4263,
-       "nome": "Kabasele",
+       "id": 4994,
+       "nome": "Vojvoda",
        "squadraSlug": "udinese",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6925,
-       "nome": "Palma",
-       "squadraSlug": "udinese",
-       "pct": 50,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6925.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4994.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4724,7 +4677,7 @@
        "id": 7418,
        "nome": "Chakvetadze",
        "squadraSlug": "udinese",
-       "pct": 60,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7418.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4793,52 +4746,7 @@
      "panchina": []
     }
    ],
-   "ballottaggi": [
-    {
-     "giocatori": [
-      {
-       "id": 6956,
-       "nome": "Solet",
-       "squadraSlug": "udinese",
-       "pct": 65,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6956.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4263,
-       "nome": "Kabasele",
-       "squadraSlug": "udinese",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4263.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 4994,
-       "nome": "Vojvoda",
-       "squadraSlug": "udinese",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4994.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6925,
-       "nome": "Palma",
-       "squadraSlug": "udinese",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6925.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    }
-   ],
+   "ballottaggi": [],
    "squalificati": [],
    "diffidati": [
     {
@@ -4890,10 +4798,7 @@
     }
    ],
    "inDubbio": [],
-   "presentazione": {
-    "Genoa": "Nel Grifone solo panchina per Ostigard, difesa guidata da Marcandalli con Ehizibue e Vasquez dinanzi la porta di Bijlow. Corsie esterne occupate da Ellertsson e Mitaj, in mediana Sow coadiuvato da Frendrup e Traorè. In attacco Messias si schiererà alle spalle della punta Osmajic.",
-    "Udinese": "Nei friulani mister Zanetti dovrebbe dare continuità a Bayo in attacco con alle spalle Zaniolo, indisponibili Gueye e Davis. A centrocampo Lovric ed Ekkelenkamp ai lati del regista Karlstrom, mentre sulle corsie esterne si rivedranno Vojvoda e Kamara. Difesa a tre guidata da Alaba con ai suoi lati Abankwah e Solet. In porta Okoye."
-   }
+   "presentazione": {}
   },
   {
    "matchId": 18105,

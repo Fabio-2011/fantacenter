@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T13:05:19.781Z",
+ "aggiornato": "2026-12-20T17:42:36.913Z",
  "stagione": "2026-27",
  "totale": 380,
  "partite": [
@@ -2495,9 +2495,9 @@
    "kickoff": "2026-12-20T11:30:00.000Z",
    "orarioLocale": "20/12 12:30",
    "stadio": "Stadio Artemio Franchi",
-   "stato": "in_corso",
+   "stato": "finita",
    "golCasa": 1,
-   "golTrasferta": 2
+   "golTrasferta": 3
   },
   {
    "matchId": 18113,
@@ -2511,9 +2511,9 @@
    "kickoff": "2026-12-20T14:00:00.000Z",
    "orarioLocale": "20/12 15:00",
    "stadio": "Stadio Olimpico Grande Torino",
-   "stato": "da_giocare",
-   "golCasa": null,
-   "golTrasferta": null
+   "stato": "finita",
+   "golCasa": 1,
+   "golTrasferta": 0
   },
   {
    "matchId": 18114,
@@ -2527,9 +2527,9 @@
    "kickoff": "2026-12-20T14:00:00.000Z",
    "orarioLocale": "20/12 15:00",
    "stadio": "Stadio Pier Luigi Penzo",
-   "stato": "da_giocare",
-   "golCasa": null,
-   "golTrasferta": null
+   "stato": "finita",
+   "golCasa": 1,
+   "golTrasferta": 2
   },
   {
    "matchId": 18108,
@@ -2543,9 +2543,9 @@
    "kickoff": "2026-12-20T17:00:00.000Z",
    "orarioLocale": "20/12 18:00",
    "stadio": "Stadio Luigi Ferraris",
-   "stato": "da_giocare",
-   "golCasa": null,
-   "golTrasferta": null
+   "stato": "in_corso",
+   "golCasa": 0,
+   "golTrasferta": 0
   },
   {
    "matchId": 18105,
