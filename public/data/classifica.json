@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T17:42:36.913Z",
+ "aggiornato": "2026-12-20T20:55:20.006Z",
  "fonte": "espn",
  "squadre": [
   {
@@ -172,20 +172,6 @@
   },
   {
    "posizione": 13,
-   "squadra": "Genoa",
-   "squadraSlug": "genoa",
-   "punti": 17,
-   "giocate": 15,
-   "vinte": 5,
-   "pareggiate": 2,
-   "perse": 8,
-   "golFatti": 15,
-   "golSubiti": 25,
-   "differenzaReti": -10,
-   "espnId": "3263"
-  },
-  {
-   "posizione": 14,
    "squadra": "Cagliari",
    "squadraSlug": "cagliari",
    "punti": 17,
@@ -197,6 +183,20 @@
    "golSubiti": 22,
    "differenzaReti": -11,
    "espnId": "2925"
+  },
+  {
+   "posizione": 14,
+   "squadra": "Genoa",
+   "squadraSlug": "genoa",
+   "punti": 17,
+   "giocate": 16,
+   "vinte": 5,
+   "pareggiate": 2,
+   "perse": 9,
+   "golFatti": 15,
+   "golSubiti": 27,
+   "differenzaReti": -12,
+   "espnId": "3263"
   },
   {
    "posizione": 15,
@@ -242,6 +242,20 @@
   },
   {
    "posizione": 18,
+   "squadra": "Udinese",
+   "squadraSlug": "udinese",
+   "punti": 12,
+   "giocate": 16,
+   "vinte": 3,
+   "pareggiate": 3,
+   "perse": 10,
+   "golFatti": 18,
+   "golSubiti": 33,
+   "differenzaReti": -15,
+   "espnId": "118"
+  },
+  {
+   "posizione": 19,
    "squadra": "Venezia",
    "squadraSlug": "venezia",
    "punti": 11,
@@ -255,7 +269,7 @@
    "espnId": "17530"
   },
   {
-   "posizione": 19,
+   "posizione": 20,
    "squadra": "Parma",
    "squadraSlug": "parma",
    "punti": 11,
@@ -267,20 +281,6 @@
    "golSubiti": 30,
    "differenzaReti": -18,
    "espnId": "115"
-  },
-  {
-   "posizione": 20,
-   "squadra": "Udinese",
-   "squadraSlug": "udinese",
-   "punti": 9,
-   "giocate": 15,
-   "vinte": 2,
-   "pareggiate": 3,
-   "perse": 10,
-   "golFatti": 16,
-   "golSubiti": 33,
-   "differenzaReti": -17,
-   "espnId": "118"
   }
  ]
 }
