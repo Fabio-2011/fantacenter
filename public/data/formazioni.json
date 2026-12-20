@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T06:56:29.485Z",
+ "aggiornato": "2026-12-20T13:05:19.781Z",
  "giornata": 16,
  "partite": [
   {
@@ -2662,17 +2662,17 @@
        "id": 2521,
        "nome": "De Gea",
        "squadraSlug": "fiorentina",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2521.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6531,
-       "nome": "Jimenez A.",
+       "id": 5885,
+       "nome": "Dodò",
        "squadraSlug": "fiorentina",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6531.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5885.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2680,35 +2680,35 @@
        "id": 5365,
        "nome": "Dragusin",
        "squadraSlug": "fiorentina",
-       "pct": 85,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5365.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4378,
-       "nome": "Ranieri L.",
+       "id": 7410,
+       "nome": "Viery",
        "squadraSlug": "fiorentina",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4378.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7175,
-       "nome": "Joao Mario",
+       "id": 6531,
+       "nome": "Jimenez A.",
        "squadraSlug": "fiorentina",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7175.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6531.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6294,
-       "nome": "Ndour",
+       "id": 6908,
+       "nome": "Atta",
        "squadraSlug": "fiorentina",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6294.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6908.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2716,7 +2716,7 @@
        "id": 7464,
        "nome": "Oulai",
        "squadraSlug": "fiorentina",
-       "pct": 85,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7464.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2725,26 +2725,17 @@
        "id": 4947,
        "nome": "Brescianini",
        "squadraSlug": "fiorentina",
-       "pct": 75,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4947.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7078,
-       "nome": "Mastantuono",
+       "id": 7623,
+       "nome": "Gnonto",
        "squadraSlug": "fiorentina",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7078.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6908,
-       "nome": "Atta",
-       "squadraSlug": "fiorentina",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6908.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7623.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2752,8 +2743,17 @@
        "id": 7023,
        "nome": "Pellegrino M.",
        "squadraSlug": "fiorentina",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7023.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7625,
+       "nome": "Goncalves P.",
+       "squadraSlug": "fiorentina",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       }
@@ -2778,20 +2778,29 @@
        "ruoloMantra": null
       },
       {
-       "id": 5885,
-       "nome": "Dodò",
+       "id": 7175,
+       "nome": "Joao Mario",
        "squadraSlug": "fiorentina",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5885.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7175.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7410,
-       "nome": "Viery",
+       "id": 4378,
+       "nome": "Ranieri L.",
        "squadraSlug": "fiorentina",
-       "pct": 50,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
+       "pct": 40,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4378.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6294,
+       "nome": "Ndour",
+       "squadraSlug": "fiorentina",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6294.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2808,26 +2817,17 @@
        "id": 6827,
        "nome": "Njie",
        "squadraSlug": "fiorentina",
-       "pct": 40,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7625,
-       "nome": "Goncalves P.",
+       "id": 7078,
+       "nome": "Mastantuono",
        "squadraSlug": "fiorentina",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7623,
-       "nome": "Gnonto",
-       "squadraSlug": "fiorentina",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7623.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7078.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2851,7 +2851,7 @@
        "id": 133,
        "nome": "Skorupski",
        "squadraSlug": "bologna",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/133.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2860,7 +2860,7 @@
        "id": 2525,
        "nome": "Darmian",
        "squadraSlug": "bologna",
-       "pct": 85,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2525.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2869,7 +2869,7 @@
        "id": 5498,
        "nome": "Casale",
        "squadraSlug": "bologna",
-       "pct": 80,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5498.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2878,7 +2878,7 @@
        "id": 5675,
        "nome": "Theate",
        "squadraSlug": "bologna",
-       "pct": 65,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5675.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2887,17 +2887,17 @@
        "id": 4433,
        "nome": "Zortea",
        "squadraSlug": "bologna",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4433.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7528,
-       "nome": "Amondarain",
+       "id": 6225,
+       "nome": "El Azzouzi O.",
        "squadraSlug": "bologna",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7528.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6225.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -2905,7 +2905,7 @@
        "id": 6054,
        "nome": "Moro N.",
        "squadraSlug": "bologna",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6054.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2914,7 +2914,7 @@
        "id": 4734,
        "nome": "Miranda J.",
        "squadraSlug": "bologna",
-       "pct": 75,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4734.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2923,7 +2923,7 @@
        "id": 6833,
        "nome": "Mbangula",
        "squadraSlug": "bologna",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2932,7 +2932,7 @@
        "id": 4436,
        "nome": "Cambiaghi",
        "squadraSlug": "bologna",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4436.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -2941,7 +2941,7 @@
        "id": 2765,
        "nome": "Odgaard",
        "squadraSlug": "bologna",
-       "pct": 55,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2765.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3003,20 +3003,20 @@
        "ruoloMantra": null
       },
       {
+       "id": 7528,
+       "nome": "Amondarain",
+       "squadraSlug": "bologna",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7528.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
        "id": 7629,
        "nome": "Libra",
        "squadraSlug": "bologna",
        "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7629.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6225,
-       "nome": "El Azzouzi O.",
-       "squadraSlug": "bologna",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6225.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3048,118 +3048,7 @@
      "panchina": []
     }
    ],
-   "ballottaggi": [
-    {
-     "giocatori": [
-      {
-       "id": 4378,
-       "nome": "Ranieri L.",
-       "squadraSlug": "fiorentina",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4378.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7410,
-       "nome": "Viery",
-       "squadraSlug": "fiorentina",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7410.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 6908,
-       "nome": "Atta",
-       "squadraSlug": "fiorentina",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6908.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7625,
-       "nome": "Goncalves P.",
-       "squadraSlug": "fiorentina",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5675,
-       "nome": "Theate",
-       "squadraSlug": "bologna",
-       "pct": 65,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5675.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7212,
-       "nome": "Heggem",
-       "squadraSlug": "bologna",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7212.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 6833,
-       "nome": "Mbangula",
-       "squadraSlug": "bologna",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 184,
-       "nome": "Bernardeschi",
-       "squadraSlug": "bologna",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 2765,
-       "nome": "Odgaard",
-       "squadraSlug": "bologna",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2765.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4359,
-       "nome": "Piccoli",
-       "squadraSlug": "bologna",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4359.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    }
-   ],
+   "ballottaggi": [],
    "squalificati": [
     {
      "id": 5298,
@@ -3246,30 +3135,8 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 6827,
-     "nome": "Njie",
-     "squadraSlug": "fiorentina",
-     "nota": "noie muscolari, in dubbio contro il Bologna",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6827.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    },
-    {
-     "id": 184,
-     "nome": "Bernardeschi",
-     "squadraSlug": "bologna",
-     "nota": "fastidio alla caviglia, in dubbio dal 1' contro la Fiorentina",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
-   "presentazione": {
-    "Fiorentina": "Nella Viola da valutare il recupero di Njie condizionato da noie muscolari dopo la gara di Coppa Italia a Napoli; è recuperato invece Goncalves, ma dall'inizio in avanti mister Vanoli potrebbe affidarsi a Mastantuono e Atta alle spalle della punta Pellegrino. Indisponibili Valdepenas, Parisi e Pongracic, non al meglio neppure Fagioli che in regia lascerà spazio a Oulai mentre al centro della difesa ci sarà Ranieri con Dragusin. In porta De Gea.",
-    "Bologna": "Apprensione in casa rossoblù attorno alle condizioni di Orsolini, dolorante alla schiena dopo il colpo subìto martedì sera in Coppa Italia e salterà la trasferta di Firenze. Mister Palladino ha recuperato in extremis Bernardeschi, ma tiene pronto Mbangula con Cambiaghi per sostenere la punta Odgaard, insidiata però da Piccoli per una maglia da titolare. Emergenza a centrocampo dove mancheranno l'infortunato Ferguson e lo squalificato Pobega, occasione per Moro e Amondarain in mezzo mentre sulla corsia mancina non dovrebbe mancare Miranda, smaltito un lieve affaticamento e regolarmente convocato."
-   }
+   "inDubbio": [],
+   "presentazione": {}
   },
   {
    "matchId": 18113,
@@ -3283,13 +3150,13 @@
     {
      "squadra": "Torino",
      "squadraSlug": "torino",
-     "modulo": "4-4-2",
+     "modulo": "3-5-2",
      "titolari": [
       {
        "id": 6534,
        "nome": "Perri",
        "squadraSlug": "torino",
-       "pct": 75,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6534.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3298,7 +3165,7 @@
        "id": 5751,
        "nome": "Patterson",
        "squadraSlug": "torino",
-       "pct": 80,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5751.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3307,7 +3174,7 @@
        "id": 6642,
        "nome": "Coco",
        "squadraSlug": "torino",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6642.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3316,26 +3183,17 @@
        "id": 5010,
        "nome": "Ismajli",
        "squadraSlug": "torino",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5010.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6170,
-       "nome": "Gineitis",
+       "id": 6218,
+       "nome": "Oristanio",
        "squadraSlug": "torino",
-       "pct": 65,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6170.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5687,
-       "nome": "Vlasic",
-       "squadraSlug": "torino",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5687.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6218.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3343,7 +3201,7 @@
        "id": 5888,
        "nome": "Casadei",
        "squadraSlug": "torino",
-       "pct": 80,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5888.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3352,17 +3210,26 @@
        "id": 1933,
        "nome": "Mandragora",
        "squadraSlug": "torino",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1933.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7069,
-       "nome": "Fortini",
+       "id": 7624,
+       "nome": "Braganca",
        "squadraSlug": "torino",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7069.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7624.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6170,
+       "nome": "Gineitis",
+       "squadraSlug": "torino",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6170.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3370,7 +3237,7 @@
        "id": 2061,
        "nome": "Simeone",
        "squadraSlug": "torino",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2061.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3379,7 +3246,7 @@
        "id": 6646,
        "nome": "Adams C.",
        "squadraSlug": "torino",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6646.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3423,11 +3290,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7624,
-       "nome": "Braganca",
+       "id": 7069,
+       "nome": "Fortini",
        "squadraSlug": "torino",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7624.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7069.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3437,6 +3304,15 @@
        "squadraSlug": "torino",
        "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7535.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 5687,
+       "nome": "Vlasic",
+       "squadraSlug": "torino",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5687.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3468,24 +3344,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 6218,
-       "nome": "Oristanio",
-       "squadraSlug": "torino",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6218.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 608,
-       "nome": "Zapata D.",
-       "squadraSlug": "torino",
-       "pct": 15,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/608.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 2103,
        "nome": "Pellegri",
        "squadraSlug": "torino",
@@ -3508,13 +3366,13 @@
     {
      "squadra": "Cagliari",
      "squadraSlug": "cagliari",
-     "modulo": "4-4-2",
+     "modulo": "3-5-2",
      "titolari": [
       {
        "id": 4360,
        "nome": "Caprile",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4360.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3523,17 +3381,17 @@
        "id": 7274,
        "nome": "Zè Pedro",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7274.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 1871,
-       "nome": "Deiola",
+       "id": 4210,
+       "nome": "Mina",
        "squadraSlug": "cagliari",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1871.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3541,26 +3399,26 @@
        "id": 7268,
        "nome": "Rodriguez Ju.",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7268.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 5701,
-       "nome": "Obert",
+       "id": 7621,
+       "nome": "Sugawara",
        "squadraSlug": "cagliari",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5701.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7621.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 4870,
-       "nome": "Adopo",
+       "id": 1871,
+       "nome": "Deiola",
        "squadraSlug": "cagliari",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4870.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1871.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3568,26 +3426,26 @@
        "id": 4260,
        "nome": "Winks",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4260.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7311,
-       "nome": "Romano",
+       "id": 4870,
+       "nome": "Adopo",
        "squadraSlug": "cagliari",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7311.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4870.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6815,
-       "nome": "Fadera",
+       "id": 5701,
+       "nome": "Obert",
        "squadraSlug": "cagliari",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6815.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5701.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3595,7 +3453,7 @@
        "id": 4896,
        "nome": "Maldini",
        "squadraSlug": "cagliari",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4896.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3604,7 +3462,7 @@
        "id": 5336,
        "nome": "Nzola",
        "squadraSlug": "cagliari",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3648,29 +3506,29 @@
        "ruoloMantra": null
       },
       {
-       "id": 4210,
-       "nome": "Mina",
-       "squadraSlug": "cagliari",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7621,
-       "nome": "Sugawara",
-       "squadraSlug": "cagliari",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7621.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
        "id": 7662,
        "nome": "Grandu",
        "squadraSlug": "cagliari",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7662.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7311,
+       "nome": "Romano",
+       "squadraSlug": "cagliari",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7311.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 6815,
+       "nome": "Fadera",
+       "squadraSlug": "cagliari",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6815.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3738,118 +3596,7 @@
      "panchina": []
     }
    ],
-   "ballottaggi": [
-    {
-     "giocatori": [
-      {
-       "id": 6170,
-       "nome": "Gineitis",
-       "squadraSlug": "torino",
-       "pct": 65,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6170.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7526,
-       "nome": "Comert",
-       "squadraSlug": "torino",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7526.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5687,
-       "nome": "Vlasic",
-       "squadraSlug": "torino",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5687.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7624,
-       "nome": "Braganca",
-       "squadraSlug": "torino",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7624.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 7069,
-       "nome": "Fortini",
-       "squadraSlug": "torino",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7069.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7060,
-       "nome": "Cacciamani",
-       "squadraSlug": "torino",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7060.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 6815,
-       "nome": "Fadera",
-       "squadraSlug": "cagliari",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6815.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6010,
-       "nome": "Fazzini",
-       "squadraSlug": "cagliari",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6010.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5336,
-       "nome": "Nzola",
-       "squadraSlug": "cagliari",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 7630,
-       "nome": "Sugamele",
-       "squadraSlug": "cagliari",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7630.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    }
-   ],
+   "ballottaggi": [],
    "squalificati": [
     {
      "id": 6495,
@@ -3872,6 +3619,15 @@
    ],
    "diffidati": [],
    "infortunati": [
+    {
+     "id": 608,
+     "nome": "Zapata D.",
+     "squadraSlug": "torino",
+     "nota": "Lieve affaticamento muscolare alla gamba, out contro il Cagliari",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/608.png?v=971",
+     "ruolo": null,
+     "ruoloMantra": null
+    },
     {
      "id": 7220,
      "nome": "Belghali",
@@ -3909,21 +3665,8 @@
      "ruoloMantra": null
     }
    ],
-   "inDubbio": [
-    {
-     "id": 608,
-     "nome": "Zapata D.",
-     "squadraSlug": "torino",
-     "nota": "Lieve affaticamento muscolare alla gamba, in dubbio contro il Cagliari",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/608.png?v=971",
-     "ruolo": null,
-     "ruoloMantra": null
-    }
-   ],
-   "presentazione": {
-    "Torino": "Nei granata da monitorare le condizioni di Perri, condizionato da una forte contusione al ginocchio rimediata domenica scorsa a San Siro, ma da giovedì il portiere è tornato a pieno regime in gruppo e salgono le sue quotazioni per una maglia da titolare tra i pali. Squalificato Comuzzo, il tecnico pensa alla difesa a quattro con l'adattamento di Gineitis sulla sinistra. A centrocampo cerca rilancio Vlasic, mentre davanti dovrebbe rivedersi Simeone dall'inizio in coppia con Adams. Recuperato anche Cacciamani, ma potrebbe iniziare la gara dalla panchina.",
-    "Cagliari": "Nei sardi mister Pisacane ritrova a disposizione Deiola che verrà impiegato al centro della difesa a quattro, terzini agiranno Obert e Zè Pedro. Recuperato Mina, indisponibili Liteta, Kofler e Felici. In regia Winks con al fianco Romano, esterni si sistemeranno Adopo e Fadera (insidiato da Fazzini per una maglia da titolare). Davanti Maldini con Nzola, ma scalpita Sugamele. Non figurano tra i convocati Kevin Carlos e Trepy."
-   }
+   "inDubbio": [],
+   "presentazione": {}
   },
   {
    "matchId": 18114,
@@ -3943,7 +3686,7 @@
        "id": 6248,
        "nome": "Stankovic F.",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6248.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3952,17 +3695,17 @@
        "id": 7538,
        "nome": "Halhal",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7538.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 7253,
-       "nome": "Bella-Kotchap",
+       "id": 6890,
+       "nome": "Moreno M.",
        "squadraSlug": "venezia",
-       "pct": 70,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7253.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6890.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3970,7 +3713,7 @@
        "id": 256,
        "nome": "Juan Jesus",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/256.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -3979,17 +3722,17 @@
        "id": 6821,
        "nome": "Hainaut",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6821.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 5319,
-       "nome": "Sohm",
+       "id": 7481,
+       "nome": "Dagasso",
        "squadraSlug": "venezia",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5319.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7481.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -3997,7 +3740,7 @@
        "id": 5507,
        "nome": "Busio",
        "squadraSlug": "venezia",
-       "pct": 90,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5507.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4006,26 +3749,26 @@
        "id": 5674,
        "nome": "Basic",
        "squadraSlug": "venezia",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5674.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 5481,
-       "nome": "Mazzocchi",
+       "id": 5695,
+       "nome": "Haps",
        "squadraSlug": "venezia",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5481.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5695.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
       {
-       "id": 6904,
-       "nome": "Yeboah J.",
+       "id": 7232,
+       "nome": "Fernandez T.",
        "squadraSlug": "venezia",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6904.png?v=971",
+       "pct": 100,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7232.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4033,7 +3776,7 @@
        "id": 7484,
        "nome": "Adams A.",
        "squadraSlug": "venezia",
-       "pct": 60,
+       "pct": 100,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7484.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
@@ -4068,11 +3811,20 @@
        "ruoloMantra": null
       },
       {
-       "id": 6890,
-       "nome": "Moreno M.",
+       "id": 5481,
+       "nome": "Mazzocchi",
        "squadraSlug": "venezia",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6890.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5481.png?v=971",
+       "ruolo": null,
+       "ruoloMantra": null
+      },
+      {
+       "id": 7253,
+       "nome": "Bella-Kotchap",
+       "squadraSlug": "venezia",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7253.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4082,15 +3834,6 @@
        "squadraSlug": "venezia",
        "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6681.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5695,
-       "nome": "Haps",
-       "squadraSlug": "venezia",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5695.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4122,11 +3865,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7481,
-       "nome": "Dagasso",
+       "id": 5319,
+       "nome": "Sohm",
        "squadraSlug": "venezia",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7481.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5319.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4140,11 +3883,11 @@
        "ruoloMantra": null
       },
       {
-       "id": 7232,
-       "nome": "Fernandez T.",
+       "id": 6904,
+       "nome": "Yeboah J.",
        "squadraSlug": "venezia",
-       "pct": 35,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7232.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6904.png?v=971",
        "ruolo": null,
        "ruoloMantra": null
       },
@@ -4414,72 +4157,6 @@
     {
      "giocatori": [
       {
-       "id": 5674,
-       "nome": "Basic",
-       "squadraSlug": "venezia",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5674.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 6994,
-       "nome": "Perez K.",
-       "squadraSlug": "venezia",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6994.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 5481,
-       "nome": "Mazzocchi",
-       "squadraSlug": "venezia",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5481.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 5695,
-       "nome": "Haps",
-       "squadraSlug": "venezia",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5695.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 7484,
-       "nome": "Adams A.",
-       "squadraSlug": "venezia",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7484.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      },
-      {
-       "id": 4387,
-       "nome": "Adorante",
-       "squadraSlug": "venezia",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4387.png?v=971",
-       "ruolo": null,
-       "ruoloMantra": null
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
        "id": 4925,
        "nome": "Carboni A.",
        "squadraSlug": "monza",
@@ -4610,7 +4287,6 @@
    ],
    "inDubbio": [],
    "presentazione": {
-    "Venezia": "Nei lagunari mister Nicola valuta la possibile titolarità di Adorante al fianco di Yeboah in attacco, ne farebbe in caso le spese Adams. A centrocampo cerca conferma Basic con Busio e Sohm, rischia di partire nuovamente dalla panchina Perez. Fasce occupate da Hainaut e Mazzocchi, preferito a Haps sulla sinistra. Difesa guidata da Bella-Kotchap dinanzi la porta di Stankovic.",
     "Monza": "Nell'attacco brianzolo ci sarà Varela come terminale di riferimento sostenuto da Robinson e Mota, pronti a subentrare Cutrone e Zeballos. In mezzo al campo Colombo con Pessina, sulle fasce agiranno Tourè e Mangas. Terzetto di difesa guidato da Ziolkowski, mentre Carboni è insidiato dal recuperato Lucchesi. Tra i pali conferma per Thiam."
    }
   },

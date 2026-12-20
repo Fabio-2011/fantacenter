@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T06:56:29.485Z",
+ "aggiornato": "2026-12-20T13:05:19.781Z",
  "stagione": "2026-27",
  "totale": 380,
  "partite": [
@@ -2495,9 +2495,9 @@
    "kickoff": "2026-12-20T11:30:00.000Z",
    "orarioLocale": "20/12 12:30",
    "stadio": "Stadio Artemio Franchi",
-   "stato": "da_giocare",
-   "golCasa": null,
-   "golTrasferta": null
+   "stato": "in_corso",
+   "golCasa": 1,
+   "golTrasferta": 2
   },
   {
    "matchId": 18113,
