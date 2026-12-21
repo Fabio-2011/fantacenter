@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T20:55:20.006Z",
+ "aggiornato": "2026-12-21T00:11:50.342Z",
  "stagione": "2026-27",
  "totale": 380,
  "partite": [
@@ -2559,8 +2559,8 @@
    "kickoff": "2026-12-20T19:45:00.000Z",
    "orarioLocale": "20/12 20:45",
    "stadio": "New Balance Arena",
-   "stato": "in_corso",
-   "golCasa": 1,
+   "stato": "finita",
+   "golCasa": 2,
    "golTrasferta": 2
   },
   {
