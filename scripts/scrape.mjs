@@ -290,6 +290,7 @@ async function main() {
       return {
         id,
         nome: r.nome,
+        asterisco: r.asterisco === true,
         squadra: squadraNome,
         squadraSlug: r.squadra_slug ?? (squadraNome ? slugify(squadraNome) : null),
         ruolo: ruoli?.ruolo ?? null,
