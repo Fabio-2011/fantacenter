@@ -21,6 +21,8 @@ const OUT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'publi
 const GIORNATE = Number(process.env.GIORNATE || 38);
 const DELAY_MS = Number(process.env.DELAY_MS || 600);
 
+// calendario e classifica sono spenti di default (non servono al foglio, rallentano il build): per riaccenderli imposta WITH_CALENDARIO=1
+const WITH_CAL = process.env.WITH_CALENDARIO === '1';
 const IMG_V = process.env.IMG_V || '971';
 const errors = [];
 const log = (...a) => console.log(...a);
@@ -102,6 +104,7 @@ async function main() {
 
   // --- calendario completo
   const partite = [];
+  if (WITH_CAL) {
   for (let g = 1; g <= GIORNATE; g++) {
     const res = await step(`calendario giornata ${g}`, async () => {
       const html = await fetchText(`${BASE}/serie-a/calendario/${g}`);
@@ -162,6 +165,7 @@ async function main() {
     await save('classifica.json', { aggiornato: now.toISOString(), fonte, squadre: rows });
   });
   await sleep(DELAY_MS);
+  }
 
   // --- probabili formazioni, ballottaggi, squalificati, infortunati, in dubbio
   const matches = await step('probabili formazioni', async () => {
