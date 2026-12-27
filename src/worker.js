@@ -66,6 +66,29 @@ export default {
       ctx.waitUntil(cache.put(key, res.clone()));
       return res;
     }
+    if (url.pathname === '/api/test') {
+      // diagnostica: il Worker riesce a leggere fantacalcio.it? (apri /api/test nel browser)
+      const H = {
+        'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+        'accept-language': 'it-IT,it;q=0.9',
+      };
+      const urls = [
+        'https://www.fantacalcio.it/quotazioni-fantacalcio',
+        'https://www.fantacalcio.it/api/v1/Excel/prices/21/1',
+        'https://www.fantacalcio.it/probabili-formazioni-serie-a',
+        'https://www.fantacalcio.it/statistiche-serie-a',
+      ];
+      const out = {};
+      for (const u of urls) {
+        try {
+          const r = await fetch(u, { headers: H });
+          out[u] = { status: r.status, tipo: r.headers.get('content-type') };
+        } catch (e) {
+          out[u] = { errore: String(e) };
+        }
+      }
+      return new Response(JSON.stringify(out, null, 1), { headers: { 'content-type': 'application/json; charset=utf-8' } });
+    }
     return env.ASSETS.fetch(request);
   },
 
