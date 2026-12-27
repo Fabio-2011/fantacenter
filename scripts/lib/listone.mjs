@@ -28,10 +28,12 @@ export function parseHtmlPlayerTable(html, cols) {
       .find('td')
       .map((__, td) => clean($(td).text()))
       .get();
-    const nome = clean(a.text());
-    const rest = cells.filter((c) => c !== '' && c !== nome);
-    const asterisco = rest.includes('*');
-    const vals = rest.filter((c) => c !== '*');
+    const nome = clean(a.text()).replace(/\*/g, '').trim();
+    // asterisco = giocatore non più nella lista (ceduto/uscito dalla Serie A): può stare nel nome, nella cella del nome o in una cella a parte
+    const nameCell = clean($(tr).find('th.player-name').text());
+    const asterisco = clean(a.text()).includes('*') || nameCell.includes('*') || cells.some((c) => c.includes('*'));
+    const rest = cells.filter((c) => c !== '' && c !== nome && c !== '*');
+    const vals = rest;
 
     // ruoli: attributi della riga, oppure le icone dentro la riga
     const classic =
