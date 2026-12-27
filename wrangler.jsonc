@@ -1,12 +1,14 @@
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fantacenter",
-  "main": "worker.js",
-  "compatibility_date": "2026-12-08",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "keep_vars": true,
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    // Senza questa riga Cloudflare serve direttamente il vecchio public/data/oggi.json
-    // e il Worker non viene mai eseguito per quel file.
-    "run_worker_first": ["/data/oggi.json", "/api/*"]
-  }
+    "run_worker_first": ["/api/*"]
+  },
+  "triggers": { "crons": ["30 4 * * *"] },
+  "observability": { "enabled": true }
 }
