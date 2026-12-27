@@ -11,9 +11,9 @@ import {
   parseCalendarioGiornata,
   parseExcelTable,
   parseFormazioni,
-  parseHtmlPlayerTable,
   slugify,
 } from './lib/parse.mjs';
+import { parseHtmlPlayerTable } from './lib/listone.mjs';
 import { buildRoleMap, calcolaClassifica, fetchClassificaEspn, fetchEspnPartite } from './lib/extra.mjs';
 
 const BASE = 'https://www.fantacalcio.it';
@@ -56,12 +56,13 @@ async function step(label, fn) {
 async function loadTable(kind, pageUrl, excelPath, cols, season) {
   // 1) Excel ufficiale (più pulito); 2) fallback: tabella HTML della pagina
   try {
+    if (process.env.USE_EXCEL !== '1') throw new Error('Excel disattivato (richiede il login)');
     const buf = await fetchBuffer(`${BASE}${excelPath}`);
     const t = parseExcelTable(buf);
     if (t.righe.length < 100) throw new Error(`Excel con solo ${t.righe.length} righe`);
     return { ...t, fonte: 'excel' };
   } catch (e) {
-    log(`  ${kind}: Excel non disponibile (${e.message}), uso la tabella HTML`);
+    if (process.env.USE_EXCEL === '1') log(`  ${kind}: Excel non disponibile (${e.message}), uso la tabella HTML`);
     const html = await fetchText(pageUrl);
     const t = parseHtmlPlayerTable(html, cols);
     if (t.righe.length < 100) throw new Error(`Tabella HTML con solo ${t.righe.length} righe`);
@@ -181,22 +182,14 @@ async function main() {
     process.exit(1);
   }
 
-  // ruoli: dall'Excel ufficiale del listone (colonne dei ruoli Classic e Mantra)
-  const roleMap =
-    (await step('ruoli (Excel)', async () => {
-      const buf = await fetchBuffer(`${BASE}/api/v1/Excel/prices/${season.id}/${season.modalita}`, {
-        browser: true,
-        accept: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*',
-      });
-      const t = parseExcelTable(buf);
-      const map = buildRoleMap(t.righe);
-      const ok = [...map.values()].filter((v) => v.ruolo || v.ruoloMantra).length;
-      log(`  ruoli Excel: ${ok} giocatori con ruolo; colonne: ${t.colonne.join(', ')}`);
-      if (!ok) {
-        throw new Error(`colonne ruolo non riconosciute. Colonne: ${t.colonne.join(', ')}. Prima riga: ${JSON.stringify(t.righe[0])}`);
-      }
-      return map;
-    })) ?? new Map();
+  // ruoli (Classic e Mantra): letti dalla tabella HTML del listone
+  const lstForRoles = listone ?? (await readOld('listone.json'));
+  const roleMap = new Map();
+  for (const r of lstForRoles?.righe ?? []) {
+    const id = rowId(r);
+    if (id != null) roleMap.set(id, { ruolo: r.ruolo ?? null, ruoloMantra: r.ruoloMantra ?? null });
+  }
+  log(`  ruoli: ${[...roleMap.values()].filter((v) => v.ruolo).length} giocatori con ruolo`);
   const img = (id) => (id != null ? `https://content.fantacalcio.it/web/campioncini/${season.id}/card/${id}.png?v=${IMG_V}` : null);
   const addRole = (p) => {
     p.immagine = img(p.id);
