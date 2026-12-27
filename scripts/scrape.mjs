@@ -175,6 +175,12 @@ async function main() {
     return list;
   });
 
+  // se fantacalcio.it non risponde (es. blocco IP) il build si ferma: resta online la versione precedente, senza dati finti
+  if (!listone && !stats && !matches) {
+    console.error('\nERRORE CRITICO: fantacalcio.it non risponde (probabile blocco IP). Build interrotto, resta online la versione precedente.');
+    process.exit(1);
+  }
+
   // ruoli: dall'Excel ufficiale del listone (colonne dei ruoli Classic e Mantra)
   const roleMap =
     (await step('ruoli (Excel)', async () => {
@@ -325,7 +331,7 @@ async function main() {
   log('\nRiepilogo:', JSON.stringify(meta.conteggi));
   if (errors.length) {
     console.error(`\n${errors.length} errori:\n- ${errors.join('\n- ')}`);
-    process.exitCode = 2;
+    // errori parziali: restano scritti in meta.json, il build prosegue
   }
 }
 
