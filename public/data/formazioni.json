@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T17:29:26.195Z",
+ "aggiornato": "2026-12-29T22:48:37.452Z",
  "giornata": 17,
  "partite": [
   {
@@ -272,7 +272,7 @@
        "id": 5750,
        "nome": "Ostigard",
        "squadraSlug": "genoa",
-       "pct": 70,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5750.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
@@ -332,13 +332,13 @@
        "ruoloMantra": "E;C"
       },
       {
-       "id": 4970,
-       "nome": "Messias",
+       "id": 5823,
+       "nome": "Baldanzi",
        "squadraSlug": "genoa",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
+       "pct": 70,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
        "ruolo": "C",
-       "ruoloMantra": "W;T"
+       "ruoloMantra": "T"
       },
       {
        "id": 7600,
@@ -451,19 +451,10 @@
        "ruoloMantra": "M;C"
       },
       {
-       "id": 5823,
-       "nome": "Baldanzi",
-       "squadraSlug": "genoa",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
-       "ruolo": "C",
-       "ruoloMantra": "T"
-      },
-      {
        "id": 7409,
        "nome": "Meichtry",
        "squadraSlug": "genoa",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7409.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -577,6 +568,15 @@
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7547.png?v=971",
      "ruolo": "A",
      "ruoloMantra": "Pc"
+    },
+    {
+     "id": 4970,
+     "nome": "Messias",
+     "squadraSlug": "genoa",
+     "nota": "lesione di media entità al polpaccio, tentativo rientro dalla metà di febbraio",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
+     "ruolo": "C",
+     "ruoloMantra": "W;T"
     },
     {
      "id": 4923,
@@ -5754,7 +5754,7 @@
        "id": 7068,
        "nome": "Vitik",
        "squadraSlug": "bologna",
-       "pct": 30,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7068.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
@@ -5763,7 +5763,7 @@
        "id": 7483,
        "nome": "Alhassane",
        "squadraSlug": "bologna",
-       "pct": 50,
+       "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7483.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Ds;E"
@@ -5781,7 +5781,7 @@
        "id": 7326,
        "nome": "Helland",
        "squadraSlug": "bologna",
-       "pct": 40,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7326.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;Dc"

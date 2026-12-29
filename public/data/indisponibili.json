@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-29T17:29:26.195Z",
+ "aggiornato": "2026-12-29T22:48:37.452Z",
  "giornata": 17,
- "totale": 84,
+ "totale": 85,
  "giocatori": [
   {
    "id": 5750,
@@ -72,6 +72,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7547.png?v=971",
    "stato": "infortunato",
    "nota": "fastidio ai flessori della coscia sinistra, da valutare contro il Genoa",
+   "matchId": 18116,
+   "giornata": 17
+  },
+  {
+   "id": 4970,
+   "nome": "Messias",
+   "squadraSlug": "genoa",
+   "ruolo": "C",
+   "ruoloMantra": "W;T",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
+   "stato": "infortunato",
+   "nota": "lesione di media entità al polpaccio, tentativo rientro dalla metà di febbraio",
    "matchId": 18116,
    "giornata": 17
   },
