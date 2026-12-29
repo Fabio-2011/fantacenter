@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T02:02:59.490Z",
+ "aggiornato": "2026-12-29T17:29:26.195Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -11560,6 +11560,25 @@
    "ruolo": "P",
    "ruoloMantra": "Por",
    "squadra": "ATA",
+   "pv": 0,
+   "mv": 0,
+   "fm": 0,
+   "gol": 0,
+   "gs": 0,
+   "rig": "0 / 0",
+   "rp": 0,
+   "ass": 0,
+   "amm": 0,
+   "esp": 0
+  },
+  {
+   "id": 7679,
+   "nome": "Abraham P.",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "ruolo": "A",
+   "ruoloMantra": "A",
+   "squadra": "FRO",
    "pv": 0,
    "mv": 0,
    "fm": 0,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T02:02:59.490Z",
+ "aggiornato": "2026-12-29T17:29:26.195Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -5069,6 +5069,21 @@
    "qt_i_m": 8,
    "qt_a_m": 5,
    "fvm_m": 1
+  },
+  {
+   "id": 7679,
+   "nome": "Abraham P.",
+   "squadra_slug": "frosinone",
+   "asterisco": false,
+   "ruolo": "A",
+   "ruoloMantra": "A",
+   "squadra": "FRO",
+   "qt_i": 5,
+   "qt_a": 5,
+   "fvm": 11,
+   "qt_i_m": 5,
+   "qt_a_m": 5,
+   "fvm_m": 11
   },
   {
    "id": 554,

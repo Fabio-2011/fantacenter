@@ -1,16 +1,16 @@
 {
- "aggiornato": "2026-12-29T02:02:59.490Z",
+ "aggiornato": "2026-12-29T17:29:26.195Z",
  "stagione": {
   "id": 21,
   "modalita": 1,
   "label": "2026/27"
  },
  "conteggi": {
-  "listone": 608,
-  "statistiche": 608,
+  "listone": 609,
+  "statistiche": 609,
   "partite": 0,
   "partiteConFormazioni": 10,
-  "indisponibili": 83
+  "indisponibili": 84
  },
  "fonti": {
   "listone": "html",

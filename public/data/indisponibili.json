@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-29T02:02:59.490Z",
+ "aggiornato": "2026-12-29T17:29:26.195Z",
  "giornata": 17,
- "totale": 83,
+ "totale": 84,
  "giocatori": [
   {
    "id": 5750,
@@ -180,6 +180,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
    "stato": "infortunato",
    "nota": "problema alla caviglia, da valutare",
+   "matchId": 18118,
+   "giornata": 17
+  },
+  {
+   "id": 6320,
+   "nome": "Doekhi",
+   "squadraSlug": "lazio",
+   "ruolo": "D",
+   "ruoloMantra": "Dc",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6320.png?v=971",
+   "stato": "infortunato",
+   "nota": "risentimento muscolare al soleo, da valutare",
    "matchId": 18118,
    "giornata": 17
   },
@@ -364,6 +376,18 @@
    "giornata": 17
   },
   {
+   "id": 2296,
+   "nome": "Mancini",
+   "squadraSlug": "roma",
+   "ruolo": "D",
+   "ruoloMantra": "Dc",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+   "stato": "infortunato",
+   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione contro il Frosinone",
+   "matchId": 18122,
+   "giornata": 17
+  },
+  {
    "id": 4998,
    "nome": "Molina N.",
    "squadraSlug": "roma",
@@ -376,14 +400,14 @@
    "giornata": 17
   },
   {
-   "id": 2296,
-   "nome": "Mancini",
+   "id": 4807,
+   "nome": "Hermoso",
    "squadraSlug": "roma",
    "ruolo": "D",
    "ruoloMantra": "Dc",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
    "stato": "in_dubbio",
-   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione contro il Frosinone",
+   "nota": "noie muscolari alla gamba, in dubbio dal 1' contro il Frosinone",
    "matchId": 18122,
    "giornata": 17
   },
@@ -503,7 +527,7 @@
    "ruoloMantra": "C;T",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2379.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione del muscolo bicipite femorale della coscia sinistra, ipotesi rientro dalla prima metà di gennaio",
+   "nota": "lesione del muscolo bicipite femorale della coscia sinistra, rientro dalla prima metà di gennaio",
    "matchId": 18120,
    "giornata": 17
   },
@@ -624,18 +648,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7127.png?v=971",
    "stato": "infortunato",
    "nota": "noie muscolari, assente contro il Lecce",
-   "matchId": 18117,
-   "giornata": 17
-  },
-  {
-   "id": 7129,
-   "nome": "Rodriguez Je.",
-   "squadraSlug": "como",
-   "ruolo": "C",
-   "ruoloMantra": "W;A",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7129.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema muscolare al quadricipite alto, da valutare rientro contro il Lecce",
    "matchId": 18117,
    "giornata": 17
   },
