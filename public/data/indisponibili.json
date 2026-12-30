@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-30T11:08:48.962Z",
+ "aggiornato": "2026-12-30T18:39:45.945Z",
  "giornata": 17,
- "totale": 85,
+ "totale": 83,
  "giocatori": [
   {
    "id": 5750,
@@ -83,7 +83,7 @@
    "ruoloMantra": "W;T",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione di media entità al polpaccio, tentativo rientro dalla metà di febbraio",
+   "nota": "lesione di media entità al polpaccio, ipotesi rientro dalla metà di febbraio",
    "matchId": 18116,
    "giornata": 17
   },
@@ -191,7 +191,7 @@
    "ruoloMantra": "W;T",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
    "stato": "infortunato",
-   "nota": "problema alla caviglia, da valutare",
+   "nota": "problema alla caviglia, da valutare contro la Lazio",
    "matchId": 18118,
    "giornata": 17
   },
@@ -419,7 +419,7 @@
    "ruoloMantra": "Dc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
    "stato": "in_dubbio",
-   "nota": "noie muscolari alla gamba, in dubbio dal 1' contro il Frosinone",
+   "nota": "noie muscolari alla gamba, in forte dubbio contro il Frosinone",
    "matchId": 18122,
    "giornata": 17
   },
@@ -676,18 +676,6 @@
    "giornata": 17
   },
   {
-   "id": 6015,
-   "nome": "Berisha M.",
-   "squadraSlug": "lecce",
-   "ruolo": "C",
-   "ruoloMantra": "C;T",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
-   "stato": "infortunato",
-   "nota": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, da valutare per Como",
-   "matchId": 18117,
-   "giornata": 17
-  },
-  {
    "id": 7318,
    "nome": "Gandelman",
    "squadraSlug": "lecce",
@@ -720,6 +708,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5007.png?v=971",
    "stato": "infortunato",
    "nota": "lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile",
+   "matchId": 18117,
+   "giornata": 17
+  },
+  {
+   "id": 6015,
+   "nome": "Berisha M.",
+   "squadraSlug": "lecce",
+   "ruolo": "C",
+   "ruoloMantra": "C;T",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, in dubbio convocazione per Como",
    "matchId": 18117,
    "giornata": 17
   },
@@ -904,18 +904,6 @@
    "giornata": 17
   },
   {
-   "id": 2816,
-   "nome": "Di Lorenzo",
-   "squadraSlug": "napoli",
-   "ruolo": "D",
-   "ruoloMantra": "Dd;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie muscolari, in dubbio dal 1' a Parma",
-   "matchId": 18121,
-   "giornata": 17
-  },
-  {
    "id": 5678,
    "nome": "Holm",
    "squadraSlug": "bologna",
@@ -1008,18 +996,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7603.png?v=971",
    "stato": "infortunato",
    "nota": "lesione al crociato anteriore del ginocchio destro, rientro da fine aprile",
-   "matchId": 18115,
-   "giornata": 17
-  },
-  {
-   "id": 2167,
-   "nome": "Orsolini",
-   "squadraSlug": "bologna",
-   "ruolo": "C",
-   "ruoloMantra": "W;A",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "contusione all'emitorace sinistro, da valutare contro la Juventus",
    "matchId": 18115,
    "giornata": 17
   }

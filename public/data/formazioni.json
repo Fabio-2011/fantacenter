@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T11:08:48.962Z",
+ "aggiornato": "2026-12-30T18:39:45.945Z",
  "giornata": 17,
  "partite": [
   {
@@ -229,7 +229,7 @@
        "id": 5336,
        "nome": "Nzola",
        "squadraSlug": "cagliari",
-       "pct": 25,
+       "pct": 15,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -573,7 +573,7 @@
      "id": 4970,
      "nome": "Messias",
      "squadraSlug": "genoa",
-     "nota": "lesione di media entità al polpaccio, tentativo rientro dalla metà di febbraio",
+     "nota": "lesione di media entità al polpaccio, ipotesi rientro dalla metà di febbraio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4970.png?v=971",
      "ruolo": "C",
      "ruoloMantra": "W;T"
@@ -618,7 +618,7 @@
        "id": 5885,
        "nome": "Dodò",
        "squadraSlug": "fiorentina",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5885.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -681,7 +681,7 @@
        "id": 7078,
        "nome": "Mastantuono",
        "squadraSlug": "fiorentina",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7078.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -728,7 +728,7 @@
        "id": 5603,
        "nome": "Pongracic",
        "squadraSlug": "fiorentina",
-       "pct": 30,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5603.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
@@ -737,7 +737,7 @@
        "id": 7175,
        "nome": "Joao Mario",
        "squadraSlug": "fiorentina",
-       "pct": 60,
+       "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7175.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -746,7 +746,7 @@
        "id": 4378,
        "nome": "Ranieri L.",
        "squadraSlug": "fiorentina",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4378.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Ds;Dc"
@@ -1011,7 +1011,7 @@
        "id": 5885,
        "nome": "Dodò",
        "squadraSlug": "fiorentina",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5885.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -1020,7 +1020,7 @@
        "id": 7175,
        "nome": "Joao Mario",
        "squadraSlug": "fiorentina",
-       "pct": 45,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7175.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -1033,7 +1033,7 @@
        "id": 7078,
        "nome": "Mastantuono",
        "squadraSlug": "fiorentina",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7078.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -1042,7 +1042,7 @@
        "id": 7623,
        "nome": "Gnonto",
        "squadraSlug": "fiorentina",
-       "pct": 40,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7623.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "W;A"
@@ -1122,7 +1122,7 @@
      "id": 7625,
      "nome": "Goncalves P.",
      "squadraSlug": "fiorentina",
-     "nota": "problema alla caviglia, da valutare",
+     "nota": "problema alla caviglia, da valutare contro la Lazio",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
      "ruolo": "C",
      "ruoloMantra": "W;T"
@@ -1851,11 +1851,11 @@
        "ruoloMantra": "Por"
       },
       {
-       "id": 4705,
-       "nome": "Balerdi",
+       "id": 6631,
+       "nome": "Ghilardi",
        "squadraSlug": "roma",
-       "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4705.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6631.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
       },
@@ -1869,20 +1869,20 @@
        "ruoloMantra": "Dc"
       },
       {
-       "id": 4807,
-       "nome": "Hermoso",
+       "id": 4705,
+       "nome": "Balerdi",
        "squadraSlug": "roma",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
+       "pct": 90,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4705.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
       },
       {
-       "id": 7181,
-       "nome": "Wesley",
+       "id": 7599,
+       "nome": "Lulli",
        "squadraSlug": "roma",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7181.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7599.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "E"
       },
@@ -1905,11 +1905,11 @@
        "ruoloMantra": "M;C"
       },
       {
-       "id": 7599,
-       "nome": "Lulli",
+       "id": 7181,
+       "nome": "Wesley",
        "squadraSlug": "roma",
        "pct": 80,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7599.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7181.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "E"
       },
@@ -1961,20 +1961,20 @@
        "ruoloMantra": "Por"
       },
       {
-       "id": 7529,
-       "nome": "Koulierakis",
+       "id": 4807,
+       "nome": "Hermoso",
        "squadraSlug": "roma",
-       "pct": 50,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7529.png?v=971",
+       "pct": 25,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
       },
       {
-       "id": 6631,
-       "nome": "Ghilardi",
+       "id": 7529,
+       "nome": "Koulierakis",
        "squadraSlug": "roma",
        "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6631.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7529.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
       },
@@ -2289,11 +2289,11 @@
     {
      "giocatori": [
       {
-       "id": 4807,
-       "nome": "Hermoso",
+       "id": 6631,
+       "nome": "Ghilardi",
        "squadraSlug": "roma",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6631.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
       },
@@ -2301,7 +2301,7 @@
        "id": 7529,
        "nome": "Koulierakis",
        "squadraSlug": "roma",
-       "pct": 45,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7529.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
@@ -2311,11 +2311,11 @@
     {
      "giocatori": [
       {
-       "id": 7181,
-       "nome": "Wesley",
+       "id": 7599,
+       "nome": "Lulli",
        "squadraSlug": "roma",
        "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7181.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7599.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "E"
       },
@@ -2461,7 +2461,7 @@
      "id": 4807,
      "nome": "Hermoso",
      "squadraSlug": "roma",
-     "nota": "noie muscolari alla gamba, in dubbio dal 1' contro il Frosinone",
+     "nota": "noie muscolari alla gamba, in forte dubbio contro il Frosinone",
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
      "ruolo": "D",
      "ruoloMantra": "Dc"
@@ -4123,6 +4123,15 @@
        "ruoloMantra": "M;C"
       },
       {
+       "id": 6015,
+       "nome": "Berisha M.",
+       "squadraSlug": "lecce",
+       "pct": 30,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "C;T"
+      },
+      {
        "id": 7319,
        "nome": "Fofana Sa.",
        "squadraSlug": "lecce",
@@ -4299,15 +4308,6 @@
      "ruoloMantra": "Pc"
     },
     {
-     "id": 6015,
-     "nome": "Berisha M.",
-     "squadraSlug": "lecce",
-     "nota": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, da valutare per Como",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
-     "ruolo": "C",
-     "ruoloMantra": "C;T"
-    },
-    {
      "id": 7318,
      "nome": "Gandelman",
      "squadraSlug": "lecce",
@@ -4335,7 +4335,17 @@
      "ruoloMantra": "M;C"
     }
    ],
-   "inDubbio": [],
+   "inDubbio": [
+    {
+     "id": 6015,
+     "nome": "Berisha M.",
+     "squadraSlug": "lecce",
+     "nota": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, in dubbio convocazione per Como",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
+     "ruolo": "C",
+     "ruoloMantra": "C;T"
+    }
+   ],
    "presentazione": {}
   },
   {
@@ -5062,13 +5072,13 @@
        "ruoloMantra": "Pc"
       },
       {
-       "id": 7561,
-       "nome": "Lontani",
+       "id": 7554,
+       "nome": "Romero D.",
        "squadraSlug": "parma",
        "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7561.png?v=971",
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7554.png?v=971",
        "ruolo": "A",
-       "ruoloMantra": "A"
+       "ruoloMantra": "Pc"
       }
      ],
      "panchina": [
@@ -5157,7 +5167,7 @@
        "id": 6229,
        "nome": "Tourè E.",
        "squadraSlug": "parma",
-       "pct": 60,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6229.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -5166,19 +5176,19 @@
        "id": 7213,
        "nome": "Frigan",
        "squadraSlug": "parma",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7213.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "A"
       },
       {
-       "id": 7554,
-       "nome": "Romero D.",
+       "id": 7561,
+       "nome": "Lontani",
        "squadraSlug": "parma",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7554.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7561.png?v=971",
        "ruolo": "A",
-       "ruoloMantra": "Pc"
+       "ruoloMantra": "A"
       }
      ]
     },
@@ -5197,13 +5207,13 @@
        "ruoloMantra": "Por"
       },
       {
-       "id": 6809,
-       "nome": "Marianucci",
+       "id": 2816,
+       "nome": "Di Lorenzo",
        "squadraSlug": "napoli",
-       "pct": 70,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
+       "pct": 85,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
        "ruolo": "D",
-       "ruoloMantra": "Dc"
+       "ruoloMantra": "Dd;E"
       },
       {
        "id": 4664,
@@ -5218,19 +5228,19 @@
        "id": 5840,
        "nome": "Olivera",
        "squadraSlug": "napoli",
-       "pct": 80,
+       "pct": 70,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5840.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "B;Ds;E"
       },
       {
-       "id": 2816,
-       "nome": "Di Lorenzo",
+       "id": 7563,
+       "nome": "Favasuli",
        "squadraSlug": "napoli",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7563.png?v=971",
        "ruolo": "D",
-       "ruoloMantra": "Dd;E"
+       "ruoloMantra": "Dd;Ds;E"
       },
       {
        "id": 5131,
@@ -5251,13 +5261,13 @@
        "ruoloMantra": "C;T"
       },
       {
-       "id": 7563,
-       "nome": "Favasuli",
+       "id": 1852,
+       "nome": "Spinazzola",
        "squadraSlug": "napoli",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7563.png?v=971",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1852.png?v=971",
        "ruolo": "D",
-       "ruoloMantra": "Dd;Ds;E"
+       "ruoloMantra": "Ds;E"
       },
       {
        "id": 536,
@@ -5298,6 +5308,15 @@
        "ruoloMantra": "Por"
       },
       {
+       "id": 6809,
+       "nome": "Marianucci",
+       "squadraSlug": "napoli",
+       "pct": 50,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Dc"
+      },
+      {
        "id": 6638,
        "nome": "Marin R.",
        "squadraSlug": "napoli",
@@ -5305,15 +5324,6 @@
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6638.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dc"
-      },
-      {
-       "id": 1852,
-       "nome": "Spinazzola",
-       "squadraSlug": "napoli",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1852.png?v=971",
-       "ruolo": "D",
-       "ruoloMantra": "Ds;E"
       },
       {
        "id": 4220,
@@ -5396,44 +5406,22 @@
     {
      "giocatori": [
       {
+       "id": 7554,
+       "nome": "Romero D.",
+       "squadraSlug": "parma",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7554.png?v=971",
+       "ruolo": "A",
+       "ruoloMantra": "Pc"
+      },
+      {
        "id": 7561,
        "nome": "Lontani",
        "squadraSlug": "parma",
-       "pct": 55,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7561.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "A"
-      },
-      {
-       "id": 6229,
-       "nome": "Tourè E.",
-       "squadraSlug": "parma",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6229.png?v=971",
-       "ruolo": "A",
-       "ruoloMantra": "Pc"
-      }
-     ]
-    },
-    {
-     "giocatori": [
-      {
-       "id": 2816,
-       "nome": "Di Lorenzo",
-       "squadraSlug": "napoli",
-       "pct": 55,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
-       "ruolo": "D",
-       "ruoloMantra": "Dd;E"
-      },
-      {
-       "id": 1852,
-       "nome": "Spinazzola",
-       "squadraSlug": "napoli",
-       "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1852.png?v=971",
-       "ruolo": "D",
-       "ruoloMantra": "Ds;E"
       }
      ]
     },
@@ -5456,6 +5444,28 @@
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4287.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "M;C"
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
+       "id": 1852,
+       "nome": "Spinazzola",
+       "squadraSlug": "napoli",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/1852.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Ds;E"
+      },
+      {
+       "id": 6809,
+       "nome": "Marianucci",
+       "squadraSlug": "napoli",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6809.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Dc"
       }
      ]
     },
@@ -5586,17 +5596,7 @@
      "ruoloMantra": "A"
     }
    ],
-   "inDubbio": [
-    {
-     "id": 2816,
-     "nome": "Di Lorenzo",
-     "squadraSlug": "napoli",
-     "nota": "noie muscolari, in dubbio dal 1' a Parma",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2816.png?v=971",
-     "ruolo": "D",
-     "ruoloMantra": "Dd;E"
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {}
   },
   {
@@ -5689,7 +5689,7 @@
        "id": 184,
        "nome": "Bernardeschi",
        "squadraSlug": "bologna",
-       "pct": 65,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -5808,7 +5808,7 @@
        "id": 6833,
        "nome": "Mbangula",
        "squadraSlug": "bologna",
-       "pct": 55,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6833.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
@@ -5817,7 +5817,7 @@
        "id": 2167,
        "nome": "Orsolini",
        "squadraSlug": "bologna",
-       "pct": 50,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
@@ -6102,7 +6102,7 @@
        "id": 184,
        "nome": "Bernardeschi",
        "squadraSlug": "bologna",
-       "pct": 65,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/184.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -6111,7 +6111,7 @@
        "id": 2167,
        "nome": "Orsolini",
        "squadraSlug": "bologna",
-       "pct": 35,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
@@ -6239,17 +6239,7 @@
      "ruoloMantra": "Por"
     }
    ],
-   "inDubbio": [
-    {
-     "id": 2167,
-     "nome": "Orsolini",
-     "squadraSlug": "bologna",
-     "nota": "contusione all'emitorace sinistro, da valutare contro la Juventus",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2167.png?v=971",
-     "ruolo": "C",
-     "ruoloMantra": "W;A"
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {}
   }
  ]
