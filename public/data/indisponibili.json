@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T00:13:37.912Z",
+ "aggiornato": "2026-12-31T15:14:31.406Z",
  "giornata": 17,
- "totale": 83,
+ "totale": 82,
  "giocatori": [
   {
    "id": 5750,
@@ -580,6 +580,18 @@
    "giornata": 17
   },
   {
+   "id": 5877,
+   "nome": "Carlos Augusto",
+   "squadraSlug": "inter",
+   "ruolo": "D",
+   "ruoloMantra": "B;Ds;E",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
+   "stato": "infortunato",
+   "nota": "lieve risentimento al soleo della gamba destra, da valutare convocazione contro il Sassuolo",
+   "matchId": 18119,
+   "giornata": 17
+  },
+  {
    "id": 254,
    "nome": "Dimarco",
    "squadraSlug": "inter",
@@ -624,18 +636,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7564.png?v=971",
    "stato": "infortunato",
    "nota": "lesione crociato anteriore del ginocchio sinistro, ipotesi rientro da aprile",
-   "matchId": 18119,
-   "giornata": 17
-  },
-  {
-   "id": 5877,
-   "nome": "Carlos Augusto",
-   "squadraSlug": "inter",
-   "ruolo": "D",
-   "ruoloMantra": "B;Ds;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "lieve risentimento al soleo della gamba destra, da valutare convocazione contro il Sassuolo",
    "matchId": 18119,
    "giornata": 17
   },
@@ -924,18 +924,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5858.png?v=971",
    "stato": "infortunato",
    "nota": "lesione di secondo grado al retto femorale destro, rientro da inizio febbraio",
-   "matchId": 18115,
-   "giornata": 17
-  },
-  {
-   "id": 6675,
-   "nome": "Dovbyk",
-   "squadraSlug": "bologna",
-   "ruolo": "A",
-   "ruoloMantra": "Pc",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6675.png?v=971",
-   "stato": "infortunato",
-   "nota": "noie muscolari, da valutare contro la Juventus",
    "matchId": 18115,
    "giornata": 17
   },

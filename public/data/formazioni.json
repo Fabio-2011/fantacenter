@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T00:13:37.912Z",
+ "aggiornato": "2026-12-31T15:14:31.406Z",
  "giornata": 17,
  "partite": [
   {
@@ -481,7 +481,7 @@
        "id": 6164,
        "nome": "Vitinha O.",
        "squadraSlug": "genoa",
-       "pct": 40,
+       "pct": 20,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6164.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "A"
@@ -939,7 +939,7 @@
        "id": 2263,
        "nome": "Lazzari",
        "squadraSlug": "lazio",
-       "pct": 30,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2263.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -966,7 +966,7 @@
        "id": 2728,
        "nome": "Pellegrini Lu.",
        "squadraSlug": "lazio",
-       "pct": 40,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2728.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Ds;E"
@@ -984,7 +984,7 @@
        "id": 333,
        "nome": "Cataldi",
        "squadraSlug": "lazio",
-       "pct": 30,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/333.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "M;C"
@@ -993,7 +993,7 @@
        "id": 4459,
        "nome": "Rovella",
        "squadraSlug": "lazio",
-       "pct": 60,
+       "pct": 25,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "M;C"
@@ -1002,7 +1002,7 @@
        "id": 5500,
        "nome": "Cancellieri",
        "squadraSlug": "lazio",
-       "pct": 60,
+       "pct": 50,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5500.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
@@ -1011,7 +1011,7 @@
        "id": 5800,
        "nome": "Gudmundsson A.",
        "squadraSlug": "lazio",
-       "pct": 50,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5800.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "T;A"
@@ -2164,7 +2164,7 @@
        "id": 5436,
        "nome": "Raimondo",
        "squadraSlug": "frosinone",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5436.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -2411,7 +2411,7 @@
        "id": 5436,
        "nome": "Raimondo",
        "squadraSlug": "frosinone",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5436.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -2420,7 +2420,7 @@
        "id": 7612,
        "nome": "Bobcek",
        "squadraSlug": "frosinone",
-       "pct": 40,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7612.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -3267,15 +3267,6 @@
        "ruoloMantra": null
       },
       {
-       "id": 5877,
-       "nome": "Carlos Augusto",
-       "squadraSlug": "inter",
-       "pct": 25,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
-       "ruolo": "D",
-       "ruoloMantra": "B;Ds;E"
-      },
-      {
        "id": 5172,
        "nome": "Jones C.",
        "squadraSlug": "inter",
@@ -3683,6 +3674,15 @@
    ],
    "infortunati": [
     {
+     "id": 5877,
+     "nome": "Carlos Augusto",
+     "squadraSlug": "inter",
+     "nota": "lieve risentimento al soleo della gamba destra, da valutare convocazione contro il Sassuolo",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
+     "ruolo": "D",
+     "ruoloMantra": "B;Ds;E"
+    },
+    {
      "id": 254,
      "nome": "Dimarco",
      "squadraSlug": "inter",
@@ -3719,17 +3719,7 @@
      "ruoloMantra": "Ds;Dc"
     }
    ],
-   "inDubbio": [
-    {
-     "id": 5877,
-     "nome": "Carlos Augusto",
-     "squadraSlug": "inter",
-     "nota": "lieve risentimento al soleo della gamba destra, da valutare convocazione contro il Sassuolo",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
-     "ruolo": "D",
-     "ruoloMantra": "B;Ds;E"
-    }
-   ],
+   "inDubbio": [],
    "presentazione": {}
   },
   {
@@ -5198,7 +5188,7 @@
        "id": 6229,
        "nome": "Tourè E.",
        "squadraSlug": "parma",
-       "pct": 50,
+       "pct": 20,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6229.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
@@ -5362,6 +5352,15 @@
        "squadraSlug": "napoli",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4220.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "C"
+      },
+      {
+       "id": 7686,
+       "nome": "Andrè",
+       "squadraSlug": "napoli",
+       "pct": 35,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7686.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "C"
       },
@@ -6214,15 +6213,6 @@
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5858.png?v=971",
      "ruolo": "C",
      "ruoloMantra": "M;C"
-    },
-    {
-     "id": 6675,
-     "nome": "Dovbyk",
-     "squadraSlug": "bologna",
-     "nota": "noie muscolari, da valutare contro la Juventus",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6675.png?v=971",
-     "ruolo": "A",
-     "ruoloMantra": "Pc"
     },
     {
      "id": 7627,

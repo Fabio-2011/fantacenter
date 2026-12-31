@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T00:13:37.912Z",
+ "aggiornato": "2026-12-31T15:14:31.406Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -11579,6 +11579,25 @@
    "ruolo": "A",
    "ruoloMantra": "A",
    "squadra": "FRO",
+   "pv": 0,
+   "mv": 0,
+   "fm": 0,
+   "gol": 0,
+   "gs": 0,
+   "rig": "0 / 0",
+   "rp": 0,
+   "ass": 0,
+   "amm": 0,
+   "esp": 0
+  },
+  {
+   "id": 7686,
+   "nome": "Andrè",
+   "squadra_slug": "napoli",
+   "asterisco": false,
+   "ruolo": "C",
+   "ruoloMantra": "C",
+   "squadra": "NAP",
    "pv": 0,
    "mv": 0,
    "fm": 0,
