@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T18:39:45.945Z",
+ "aggiornato": "2026-12-31T00:13:37.912Z",
  "giornata": 17,
  "partite": [
   {
@@ -248,7 +248,7 @@
     {
      "squadra": "Genoa",
      "squadraSlug": "genoa",
-     "modulo": "3-5-1-1",
+     "modulo": "3-5-2",
      "titolari": [
       {
        "id": 7332,
@@ -335,7 +335,7 @@
        "id": 5823,
        "nome": "Baldanzi",
        "squadraSlug": "genoa",
-       "pct": 70,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "T"
@@ -427,7 +427,7 @@
        "id": 795,
        "nome": "El Shaarawy",
        "squadraSlug": "genoa",
-       "pct": 60,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/795.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W"
@@ -454,7 +454,7 @@
        "id": 7409,
        "nome": "Meichtry",
        "squadraSlug": "genoa",
-       "pct": 55,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7409.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -465,6 +465,15 @@
        "squadraSlug": "genoa",
        "pct": 30,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7453.png?v=971",
+       "ruolo": "A",
+       "ruoloMantra": "Pc"
+      },
+      {
+       "id": 6215,
+       "nome": "Lucca",
+       "squadraSlug": "genoa",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
       },
@@ -507,6 +516,28 @@
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6010.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "C;T"
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
+       "id": 5823,
+       "nome": "Baldanzi",
+       "squadraSlug": "genoa",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "T"
+      },
+      {
+       "id": 6215,
+       "nome": "Lucca",
+       "squadraSlug": "genoa",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
+       "ruolo": "A",
+       "ruoloMantra": "Pc"
       }
      ]
     }

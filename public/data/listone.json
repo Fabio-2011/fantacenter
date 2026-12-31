@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T18:39:45.945Z",
+ "aggiornato": "2026-12-31T00:13:37.912Z",
  "sheet": "html",
  "colonne": [
   "id",
@@ -6333,11 +6333,11 @@
   {
    "id": 6215,
    "nome": "Lucca",
-   "squadra_slug": "napoli",
+   "squadra_slug": "genoa",
    "asterisco": false,
    "ruolo": "A",
    "ruoloMantra": "Pc",
-   "squadra": "NAP",
+   "squadra": "GEN",
    "qt_i": 3,
    "qt_a": 3,
    "fvm": 8,
