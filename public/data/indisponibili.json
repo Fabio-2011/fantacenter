@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T15:14:31.406Z",
+ "aggiornato": "2026-12-31T21:29:32.545Z",
  "giornata": 17,
  "totale": 82,
  "giocatori": [
@@ -412,6 +412,18 @@
    "giornata": 17
   },
   {
+   "id": 6238,
+   "nome": "Oyono A.",
+   "squadraSlug": "frosinone",
+   "ruolo": "D",
+   "ruoloMantra": "Dd;E",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6238.png?v=971",
+   "stato": "infortunato",
+   "nota": "distorsione mediotarsica, rientro dalla seconda metà di gennaio",
+   "matchId": 18122,
+   "giornata": 17
+  },
+  {
    "id": 4807,
    "nome": "Hermoso",
    "squadraSlug": "roma",
@@ -792,18 +804,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6664.png?v=971",
    "stato": "diffidato",
    "nota": null,
-   "matchId": 18121,
-   "giornata": 17
-  },
-  {
-   "id": 7255,
-   "nome": "Britschgi",
-   "squadraSlug": "parma",
-   "ruolo": "D",
-   "ruoloMantra": "Dd;Ds;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
-   "stato": "infortunato",
-   "nota": "affaticamento muscolare alla gamba destra, da valutare contro il Napoli",
    "matchId": 18121,
    "giornata": 17
   },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T15:14:31.406Z",
+ "aggiornato": "2026-12-31T21:29:32.545Z",
  "giornata": 17,
  "partite": [
   {
@@ -222,15 +222,6 @@
        "squadraSlug": "cagliari",
        "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7317.png?v=971",
-       "ruolo": "A",
-       "ruoloMantra": "Pc"
-      },
-      {
-       "id": 5336,
-       "nome": "Nzola",
-       "squadraSlug": "cagliari",
-       "pct": 15,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5336.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "Pc"
       },
@@ -2080,11 +2071,11 @@
        "ruoloMantra": "Por"
       },
       {
-       "id": 6238,
-       "nome": "Oyono A.",
+       "id": 7605,
+       "nome": "Tchato",
        "squadraSlug": "frosinone",
-       "pct": 90,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6238.png?v=971",
+       "pct": 80,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7605.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
       },
@@ -2199,15 +2190,6 @@
        "ruoloMantra": "Dc"
       },
       {
-       "id": 5757,
-       "nome": "Cittadini",
-       "squadraSlug": "frosinone",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5757.png?v=971",
-       "ruolo": "D",
-       "ruoloMantra": "Dc"
-      },
-      {
        "id": 5424,
        "nome": "Amey",
        "squadraSlug": "frosinone",
@@ -2217,13 +2199,22 @@
        "ruoloMantra": "Dc"
       },
       {
-       "id": 7605,
-       "nome": "Tchato",
+       "id": 5757,
+       "nome": "Cittadini",
        "squadraSlug": "frosinone",
-       "pct": 40,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7605.png?v=971",
+       "pct": 60,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5757.png?v=971",
        "ruolo": "D",
-       "ruoloMantra": "Dd;E"
+       "ruoloMantra": "Dc"
+      },
+      {
+       "id": 7540,
+       "nome": "Akpoguma",
+       "squadraSlug": "frosinone",
+       "pct": 15,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7540.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Dc"
       },
       {
        "id": 7473,
@@ -2485,6 +2476,15 @@
      "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4998.png?v=971",
      "ruolo": "D",
      "ruoloMantra": "E"
+    },
+    {
+     "id": 6238,
+     "nome": "Oyono A.",
+     "squadraSlug": "frosinone",
+     "nota": "distorsione mediotarsica, rientro dalla seconda metà di gennaio",
+     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6238.png?v=971",
+     "ruolo": "D",
+     "ruoloMantra": "Dd;E"
     }
    ],
    "inDubbio": [
@@ -5140,6 +5140,15 @@
        "ruoloMantra": "Dc"
       },
       {
+       "id": 7255,
+       "nome": "Britschgi",
+       "squadraSlug": "parma",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Dd;Ds;E"
+      },
+      {
        "id": 7581,
        "nome": "Konate A.",
        "squadraSlug": "parma",
@@ -5152,7 +5161,7 @@
        "id": 7536,
        "nome": "Diallo O.",
        "squadraSlug": "parma",
-       "pct": 55,
+       "pct": 35,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7536.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
@@ -5423,13 +5432,13 @@
        "ruoloMantra": "E;C"
       },
       {
-       "id": 7536,
-       "nome": "Diallo O.",
+       "id": 7255,
+       "nome": "Britschgi",
        "squadraSlug": "parma",
        "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7536.png?v=971",
-       "ruolo": "C",
-       "ruoloMantra": "W;A"
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
+       "ruolo": "D",
+       "ruoloMantra": "Dd;Ds;E"
       }
      ]
     },
@@ -5544,15 +5553,6 @@
     }
    ],
    "infortunati": [
-    {
-     "id": 7255,
-     "nome": "Britschgi",
-     "squadraSlug": "parma",
-     "nota": "affaticamento muscolare alla gamba destra, da valutare contro il Napoli",
-     "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7255.png?v=971",
-     "ruolo": "D",
-     "ruoloMantra": "Dd;Ds;E"
-    },
     {
      "id": 6207,
      "nome": "Almqvist",
