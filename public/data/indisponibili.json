@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-01T02:03:39.188Z",
+ "aggiornato": "2027-01-01T17:49:35.108Z",
  "giornata": 17,
- "totale": 82,
+ "totale": 79,
  "giocatori": [
   {
    "id": 5750,
@@ -28,18 +28,6 @@
    "giornata": 17
   },
   {
-   "id": 4210,
-   "nome": "Mina",
-   "squadraSlug": "cagliari",
-   "ruolo": "D",
-   "ruoloMantra": "Dc",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4210.png?v=971",
-   "stato": "infortunato",
-   "nota": "lesione al soleo della gamba sinistra, rientro dalla seconda metà di gennaio",
-   "matchId": 18116,
-   "giornata": 17
-  },
-  {
    "id": 7165,
    "nome": "Liteta",
    "squadraSlug": "cagliari",
@@ -47,7 +35,7 @@
    "ruoloMantra": "M;C",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7165.png?v=971",
    "stato": "infortunato",
-   "nota": "noie fisiche, da valutare convocazione contro il Genoa",
+   "nota": "noie fisiche, assente contro il Genoa",
    "matchId": 18116,
    "giornata": 17
   },
@@ -71,7 +59,7 @@
    "ruoloMantra": "Pc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7547.png?v=971",
    "stato": "infortunato",
-   "nota": "fastidio ai flessori della coscia sinistra, da valutare contro il Genoa",
+   "nota": "fastidio ai flessori della coscia sinistra, assente contro il Genoa",
    "matchId": 18116,
    "giornata": 17
   },
@@ -203,7 +191,19 @@
    "ruoloMantra": "Dc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6320.png?v=971",
    "stato": "infortunato",
-   "nota": "risentimento muscolare al soleo, da valutare",
+   "nota": "risentimento muscolare al soleo, out contro la Fiorentina",
+   "matchId": 18118,
+   "giornata": 17
+  },
+  {
+   "id": 4459,
+   "nome": "Rovella",
+   "squadraSlug": "lazio",
+   "ruolo": "C",
+   "ruoloMantra": "M;C",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4459.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie fisiche, assente contro la Fiorentina",
    "matchId": 18118,
    "giornata": 17
   },
@@ -215,7 +215,7 @@
    "ruoloMantra": "Dc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7580.png?v=971",
    "stato": "infortunato",
-   "nota": "problema muscolare al flessore, da valutare convocazione a Firenze",
+   "nota": "problema muscolare al flessore, da valutare convocazione nella 19a giornata",
    "matchId": 18118,
    "giornata": 17
   },
@@ -323,19 +323,7 @@
    "ruoloMantra": "Ds;Dc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6673.png?v=971",
    "stato": "infortunato",
-   "nota": "problema all'anca, rientro inizio gennaio",
-   "matchId": 18123,
-   "giornata": 17
-  },
-  {
-   "id": 7478,
-   "nome": "Franjic",
-   "squadraSlug": "venezia",
-   "ruolo": "D",
-   "ruoloMantra": "B;Ds;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7478.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema alla spalla, rientro dall'inizio di gennaio",
+   "nota": "problema all'anca, rientro metà gennaio",
    "matchId": 18123,
    "giornata": 17
   },
@@ -388,6 +376,18 @@
    "giornata": 17
   },
   {
+   "id": 4807,
+   "nome": "Hermoso",
+   "squadraSlug": "roma",
+   "ruolo": "D",
+   "ruoloMantra": "Dc",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie muscolari alla gamba, da valutare contro il Frosinone",
+   "matchId": 18122,
+   "giornata": 17
+  },
+  {
    "id": 2296,
    "nome": "Mancini",
    "squadraSlug": "roma",
@@ -395,7 +395,7 @@
    "ruoloMantra": "Dc",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2296.png?v=971",
    "stato": "infortunato",
-   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione contro il Frosinone",
+   "nota": "lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia, da valutare convocazione nella 18a giornata",
    "matchId": 18122,
    "giornata": 17
   },
@@ -412,6 +412,18 @@
    "giornata": 17
   },
   {
+   "id": 4952,
+   "nome": "Monterisi",
+   "squadraSlug": "frosinone",
+   "ruolo": "D",
+   "ruoloMantra": "Dc",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4952.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie fisiche, assente contro la Roma",
+   "matchId": 18122,
+   "giornata": 17
+  },
+  {
    "id": 6238,
    "nome": "Oyono A.",
    "squadraSlug": "frosinone",
@@ -420,18 +432,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6238.png?v=971",
    "stato": "infortunato",
    "nota": "distorsione mediotarsica, rientro dalla seconda metà di gennaio",
-   "matchId": 18122,
-   "giornata": 17
-  },
-  {
-   "id": 4807,
-   "nome": "Hermoso",
-   "squadraSlug": "roma",
-   "ruolo": "D",
-   "ruoloMantra": "Dc",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4807.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "noie muscolari alla gamba, in forte dubbio contro il Frosinone",
    "matchId": 18122,
    "giornata": 17
   },
@@ -520,18 +520,6 @@
    "giornata": 17
   },
   {
-   "id": 5273,
-   "nome": "Estupinan",
-   "squadraSlug": "milan",
-   "ruolo": "D",
-   "ruoloMantra": "Ds;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5273.png?v=971",
-   "stato": "infortunato",
-   "nota": "noie fisiche, da valutare contro il Monza",
-   "matchId": 18120,
-   "giornata": 17
-  },
-  {
    "id": 4892,
    "nome": "Saelemaekers",
    "squadraSlug": "milan",
@@ -539,7 +527,7 @@
    "ruoloMantra": "E;W",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4892.png?v=971",
    "stato": "infortunato",
-   "nota": "problema alla caviglia destra, rientro da fine febbraio",
+   "nota": "problema alla caviglia destra, rientro da inizio febbraio",
    "matchId": 18120,
    "giornata": 17
   },
@@ -563,7 +551,7 @@
    "ruoloMantra": "E;W",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/4856.png?v=971",
    "stato": "infortunato",
-   "nota": "rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra, rientro da inizio marzo",
+   "nota": "rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra, rientro da metà febbraio",
    "matchId": 18120,
    "giornata": 17
   },
@@ -588,18 +576,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
    "stato": "diffidato",
    "nota": null,
-   "matchId": 18119,
-   "giornata": 17
-  },
-  {
-   "id": 5877,
-   "nome": "Carlos Augusto",
-   "squadraSlug": "inter",
-   "ruolo": "D",
-   "ruoloMantra": "B;Ds;E",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5877.png?v=971",
-   "stato": "infortunato",
-   "nota": "lieve risentimento al soleo della gamba destra, da valutare convocazione contro il Sassuolo",
    "matchId": 18119,
    "giornata": 17
   },
@@ -720,18 +696,6 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5007.png?v=971",
    "stato": "infortunato",
    "nota": "lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile",
-   "matchId": 18117,
-   "giornata": 17
-  },
-  {
-   "id": 6015,
-   "nome": "Berisha M.",
-   "squadraSlug": "lecce",
-   "ruolo": "C",
-   "ruoloMantra": "C;T",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6015.png?v=971",
-   "stato": "in_dubbio",
-   "nota": "lesione di primo grado del terzo inferiore del retto femorale della gamba destra, in dubbio convocazione per Como",
    "matchId": 18117,
    "giornata": 17
   },
