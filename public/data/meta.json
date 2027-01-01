@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T17:49:35.108Z",
+ "aggiornato": "2027-01-01T22:59:48.723Z",
  "stagione": {
   "id": 21,
   "modalita": 1,
@@ -10,7 +10,7 @@
   "statistiche": 610,
   "partite": 0,
   "partiteConFormazioni": 10,
-  "indisponibili": 79
+  "indisponibili": 81
  },
  "fonti": {
   "listone": "html",

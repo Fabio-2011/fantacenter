@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-01T17:49:35.108Z",
+ "aggiornato": "2027-01-01T22:59:48.723Z",
  "giornata": 17,
- "totale": 79,
+ "totale": 81,
  "giocatori": [
   {
    "id": 5750,
@@ -172,18 +172,6 @@
    "giornata": 17
   },
   {
-   "id": 7625,
-   "nome": "Goncalves P.",
-   "squadraSlug": "fiorentina",
-   "ruolo": "C",
-   "ruoloMantra": "W;T",
-   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
-   "stato": "infortunato",
-   "nota": "problema alla caviglia, da valutare contro la Lazio",
-   "matchId": 18118,
-   "giornata": 17
-  },
-  {
    "id": 6320,
    "nome": "Doekhi",
    "squadraSlug": "lazio",
@@ -216,6 +204,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7580.png?v=971",
    "stato": "infortunato",
    "nota": "problema muscolare al flessore, da valutare convocazione nella 19a giornata",
+   "matchId": 18118,
+   "giornata": 17
+  },
+  {
+   "id": 7625,
+   "nome": "Goncalves P.",
+   "squadraSlug": "fiorentina",
+   "ruolo": "C",
+   "ruoloMantra": "W;T",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7625.png?v=971",
+   "stato": "in_dubbio",
+   "nota": "problema alla caviglia, in dubbio impiego contro la Lazio",
    "matchId": 18118,
    "giornata": 17
   },
@@ -324,6 +324,18 @@
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6673.png?v=971",
    "stato": "infortunato",
    "nota": "problema all'anca, rientro metà gennaio",
+   "matchId": 18123,
+   "giornata": 17
+  },
+  {
+   "id": 5319,
+   "nome": "Sohm",
+   "squadraSlug": "venezia",
+   "ruolo": "C",
+   "ruoloMantra": "C",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5319.png?v=971",
+   "stato": "infortunato",
+   "nota": "noie fisiche, assente a Torino",
    "matchId": 18123,
    "giornata": 17
   },
@@ -460,6 +472,18 @@
    "giornata": 17
   },
   {
+   "id": 6659,
+   "nome": "Lucchesi",
+   "squadraSlug": "monza",
+   "ruolo": "D",
+   "ruoloMantra": "Dc",
+   "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6659.png?v=971",
+   "stato": "infortunato",
+   "nota": "infiammazione al ginocchio, assente contro il Milan",
+   "matchId": 18120,
+   "giornata": 17
+  },
+  {
    "id": 5838,
    "nome": "Birindelli",
    "squadraSlug": "monza",
@@ -479,7 +503,7 @@
    "ruoloMantra": "A",
    "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6145.png?v=971",
    "stato": "infortunato",
-   "nota": "noie fisiche, da valutare contro il Milan",
+   "nota": "noie fisiche, assente contro il Milan",
    "matchId": 18120,
    "giornata": 17
   },
