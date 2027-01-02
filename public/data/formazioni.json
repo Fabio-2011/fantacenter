@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T03:20:04.764Z",
+ "aggiornato": "2027-01-02T10:43:48.371Z",
  "giornata": 17,
  "partite": [
   {
@@ -281,7 +281,7 @@
        "id": 6047,
        "nome": "Ehizibue",
        "squadraSlug": "genoa",
-       "pct": 80,
+       "pct": 70,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6047.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -535,13 +535,13 @@
        "ruoloMantra": "W"
       },
       {
-       "id": 5823,
-       "nome": "Baldanzi",
+       "id": 6215,
+       "nome": "Lucca",
        "squadraSlug": "genoa",
        "pct": 45,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5823.png?v=971",
-       "ruolo": "C",
-       "ruoloMantra": "T"
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6215.png?v=971",
+       "ruolo": "A",
+       "ruoloMantra": "Pc"
       }
      ]
     },
@@ -1276,7 +1276,7 @@
        "id": 5751,
        "nome": "Patterson",
        "squadraSlug": "torino",
-       "pct": 65,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5751.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -1510,7 +1510,7 @@
        "id": 5674,
        "nome": "Basic",
        "squadraSlug": "venezia",
-       "pct": 85,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5674.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "M;C"
@@ -1519,7 +1519,7 @@
        "id": 5695,
        "nome": "Haps",
        "squadraSlug": "venezia",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5695.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Ds;E"
@@ -1528,7 +1528,7 @@
        "id": 6904,
        "nome": "Yeboah J.",
        "squadraSlug": "venezia",
-       "pct": 70,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6904.png?v=971",
        "ruolo": "A",
        "ruoloMantra": "A"
@@ -1696,7 +1696,7 @@
        "id": 5751,
        "nome": "Patterson",
        "squadraSlug": "torino",
-       "pct": 65,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5751.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;E"
@@ -1705,7 +1705,7 @@
        "id": 7069,
        "nome": "Fortini",
        "squadraSlug": "torino",
-       "pct": 35,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7069.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "E"
@@ -1759,10 +1759,32 @@
     {
      "giocatori": [
       {
+       "id": 5674,
+       "nome": "Basic",
+       "squadraSlug": "venezia",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5674.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "M;C"
+      },
+      {
+       "id": 7481,
+       "nome": "Dagasso",
+       "squadraSlug": "venezia",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7481.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "C"
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
        "id": 5695,
        "nome": "Haps",
        "squadraSlug": "venezia",
-       "pct": 55,
+       "pct": 60,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5695.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Ds;E"
@@ -1771,7 +1793,7 @@
        "id": 5481,
        "nome": "Mazzocchi",
        "squadraSlug": "venezia",
-       "pct": 45,
+       "pct": 40,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/5481.png?v=971",
        "ruolo": "D",
        "ruoloMantra": "Dd;Ds;E"
@@ -2782,7 +2804,7 @@
        "id": 6372,
        "nome": "Moreira",
        "squadraSlug": "milan",
-       "pct": 90,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6372.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "E;W"
@@ -2818,7 +2840,7 @@
        "id": 2423,
        "nome": "Pulisic",
        "squadraSlug": "milan",
-       "pct": 90,
+       "pct": 55,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2423.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "T;A"
@@ -2827,7 +2849,7 @@
        "id": 6618,
        "nome": "Cissè A.",
        "squadraSlug": "milan",
-       "pct": 60,
+       "pct": 80,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6618.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;T"
@@ -2982,22 +3004,44 @@
     {
      "giocatori": [
       {
-       "id": 6618,
-       "nome": "Cissè A.",
+       "id": 6372,
+       "nome": "Moreira",
        "squadraSlug": "milan",
-       "pct": 60,
-       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6618.png?v=971",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/6372.png?v=971",
        "ruolo": "C",
-       "ruoloMantra": "W;T"
+       "ruoloMantra": "E;W"
       },
       {
        "id": 7618,
        "nome": "Hutchinson",
        "squadraSlug": "milan",
-       "pct": 40,
+       "pct": 45,
        "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7618.png?v=971",
        "ruolo": "C",
        "ruoloMantra": "W;A"
+      }
+     ]
+    },
+    {
+     "giocatori": [
+      {
+       "id": 2423,
+       "nome": "Pulisic",
+       "squadraSlug": "milan",
+       "pct": 55,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/2423.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "T;A"
+      },
+      {
+       "id": 7203,
+       "nome": "Jashari",
+       "squadraSlug": "milan",
+       "pct": 45,
+       "immagine": "https://content.fantacalcio.it/web/campioncini/21/card/7203.png?v=971",
+       "ruolo": "C",
+       "ruoloMantra": "M;C"
       }
      ]
     }
@@ -3109,7 +3153,7 @@
    "inDubbio": [],
    "presentazione": {
     "Monza": "Nei brianzoli mister Juric deve ovviare all'assenza dell'infortunato Birindelli, le corsie esterne saranno presidiate allora da Tourè e Mangas mentre in mezzo al campo ci saranno Colombo e Pessina. Verso la conferma nell'11 di partenza poi Akinsanmiro, che con Robinson avranno il compito di innescare la punta Varela. Difesa diretta da Ziolkowski dinanzi i pali di Thiam (ancora preferito a Tornqvist). Non figurano tra i convocati infine Lucchesi, Folorunsho e Forson.",
-    "Milan": "Nei rossoneri non dovrebbe essere rischiato Rabiot, in recupero dall'infortunio e nel mirino la convocazione per martedì contro la Fiorentina. Mister Amorim a centrocampo si affiderà a Musah e Modric, sulle corsie esterne andranno a sistemarsi Moreira e Bartesaghi. Avanti ci saranno Pulisic e Cisse (favorito nel ballottaggio con Hutchinson) per sostenere la punta Ramos. Infortunato Gila, spazio per Tomori in difesa."
+    "Milan": "Nei rossoneri non verrà rischiato Rabiot, in recupero dall'infortunio e nel mirino la convocazione per martedì contro la Fiorentina. Mister Amorim a centrocampo si affiderà a Musah e Modric, sulle corsie esterne andranno a sistemarsi Moreira (insidiato da Hutchinson) e Bartesaghi. Avanti ci saranno Pulisic (vivo però il ballottaggio con Jashari, provato da titolare nella rifinitura al posto dell'americano) e Cisse per sostenere la punta Ramos. Infortunato Gila, spazio per Tomori in difesa."
    }
   },
   {
