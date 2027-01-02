@@ -1,7 +1,2278 @@
 {
- "aggiornato": "2027-01-01T22:59:54.270Z",
- "giorno": "2027-01-01",
- "totale": 0,
+ "aggiornato": "2027-01-02T03:20:08.344Z",
+ "giorno": "2027-01-02",
+ "totale": 5,
  "errori": [],
- "partite": []
+ "partite": [
+  {
+   "id": "401875057",
+   "nome": "Genoa at Cagliari",
+   "kickoff": "2027-01-02T11:30:00.000Z",
+   "oraLocale": "12:30",
+   "stato": "da_giocare",
+   "statoEspn": "Scheduled",
+   "minuto": "0'",
+   "periodo": null,
+   "stadio": "Unipol Domus",
+   "citta": "Cagliari",
+   "casa": {
+    "id": "2925",
+    "nome": "Cagliari",
+    "sigla": "CAG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LDLLL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "5-2-9"
+     }
+    ],
+    "statistiche": []
+   },
+   "trasferta": {
+    "id": "3263",
+    "nome": "Genoa",
+    "sigla": "GEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LLDLL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "5-2-9"
+     }
+    ],
+    "statistiche": []
+   },
+   "quote": [
+    {
+     "overUnder": 2.5,
+     "link": {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false,
+      "isHidden": false
+     },
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1,
+      "displayName": "DraftKings",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+        "rel": [
+         "light"
+        ]
+       },
+       {
+        "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+        "rel": [
+         "dark"
+        ]
+       }
+      ]
+     },
+     "drawOdds": {
+      "moneyLine": 190,
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0ML87687428_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "isHidden": false
+      }
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o2.5",
+        "odds": "+130"
+       },
+       "close": {
+        "line": "o2.5",
+        "odds": "+140",
+        "link": {
+         "rel": [
+          "over",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0OU87687452O250_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "over",
+           "betType": "straight",
+           "betDetails": "Over:2.5"
+          }
+         }
+        }
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u2.5",
+        "odds": "-180"
+       },
+       "close": {
+        "line": "u2.5",
+        "odds": "-175",
+        "link": {
+         "rel": [
+          "under",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0OU87687452U250_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "under",
+           "betType": "straight",
+           "betDetails": "Under:2.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "+0.5",
+        "odds": "-235"
+       },
+       "close": {
+        "line": "-0.5",
+        "odds": "+155",
+        "link": {
+         "rel": [
+          "homeSpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0HC87687457N50_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "home",
+           "betType": "straight",
+           "betDetails": "Spread:CAG-0.5"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "line": "-0.5",
+        "odds": "+150"
+       },
+       "close": {
+        "line": "+0.5",
+        "odds": "-220",
+        "link": {
+         "rel": [
+          "awaySpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0HC87687457P50_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "away",
+           "betType": "straight",
+           "betDetails": "Spread:GEN+0.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "+165"
+       },
+       "close": {
+        "odds": "+160",
+        "link": {
+         "rel": [
+          "home",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0ML87687428_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "home",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "+160"
+       },
+       "close": {
+        "odds": "+185",
+        "link": {
+         "rel": [
+          "away",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0ML87687428_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "away",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+190"
+       },
+       "close": {
+        "odds": "+190",
+        "link": {
+         "rel": [
+          "draw",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195806%3Foutcomes%3D0ML87687428_2",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875057,
+           "betSide": "draw",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      }
+     },
+     "details": "CAG +160"
+    }
+   ],
+   "tv": [
+    {
+     "market": "national",
+     "names": [
+      "Paramount+"
+     ]
+    }
+   ],
+   "arbitri": null,
+   "spettatori": null,
+   "eventi": [],
+   "formazioni": [
+    {
+     "homeAway": "home",
+     "winner": false,
+     "team": {
+      "id": "2925",
+      "abbreviation": "CAG",
+      "displayName": "Cagliari",
+      "color": "282846",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/2925.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     }
+    },
+    {
+     "homeAway": "away",
+     "winner": false,
+     "team": {
+      "id": "3263",
+      "abbreviation": "GEN",
+      "displayName": "Genoa",
+      "color": "08305d",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/3263.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     }
+    }
+   ],
+   "statisticheSquadre": [
+    {
+     "team": {
+      "id": "2925",
+      "uid": "s:600~t:2925",
+      "slug": "ita.cagliari",
+      "location": "Cagliari",
+      "name": "Cagliari",
+      "abbreviation": "CAG",
+      "displayName": "Cagliari",
+      "shortDisplayName": "Cagliari",
+      "color": "282846",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-11",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "11",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "8",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "22",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 1,
+     "homeAway": "home"
+    },
+    {
+     "team": {
+      "id": "3263",
+      "uid": "s:600~t:3263",
+      "slug": "ita.genoa",
+      "location": "Genoa",
+      "name": "Genoa",
+      "abbreviation": "GEN",
+      "displayName": "Genoa",
+      "shortDisplayName": "Genoa",
+      "color": "08305d",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-12",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "15",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "12",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "27",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 2,
+     "homeAway": "away"
+    }
+   ],
+   "commento": null,
+   "link": "https://www.espn.com/soccer/match/_/gameId/401875057/genoa-cagliari"
+  },
+  {
+   "id": "401875014",
+   "nome": "Lazio at Fiorentina",
+   "kickoff": "2027-01-02T14:00:00.000Z",
+   "oraLocale": "15:00",
+   "stato": "da_giocare",
+   "statoEspn": "Scheduled",
+   "minuto": "0'",
+   "periodo": null,
+   "stadio": "Stadio Artemio Franchi",
+   "citta": "Firenze",
+   "casa": {
+    "id": "109",
+    "nome": "Fiorentina",
+    "sigla": "FIO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LWLWL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "3-3-10"
+     }
+    ],
+    "statistiche": []
+   },
+   "trasferta": {
+    "id": "112",
+    "nome": "Lazio",
+    "sigla": "LAZ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "WWWDW",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "13-3-0"
+     }
+    ],
+    "statistiche": []
+   },
+   "quote": [
+    {
+     "overUnder": 2.5,
+     "link": {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false,
+      "isHidden": false
+     },
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1
+     },
+     "drawOdds": {
+      "moneyLine": 270,
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0ML87687433_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "isHidden": false
+      }
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o2.5",
+        "odds": "-145"
+       },
+       "close": {
+        "line": "o2.5",
+        "odds": "-170",
+        "link": {
+         "rel": [
+          "over",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0OU87687554O250_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "over",
+           "betType": "straight",
+           "betDetails": "Over:2.5"
+          }
+         }
+        }
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u2.5",
+        "odds": "+105"
+       },
+       "close": {
+        "line": "u2.5",
+        "odds": "+135",
+        "link": {
+         "rel": [
+          "under",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0OU87687554U250_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "under",
+           "betType": "straight",
+           "betDetails": "Under:2.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "+0.5",
+        "odds": "-200"
+       },
+       "close": {
+        "line": "+0.5",
+        "odds": "-130",
+        "link": {
+         "rel": [
+          "homeSpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0HC87687559P50_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "home",
+           "betType": "straight",
+           "betDetails": "Spread:FIO+0.5"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "line": "-0.5",
+        "odds": "+130"
+       },
+       "close": {
+        "line": "-0.5",
+        "odds": "-105",
+        "link": {
+         "rel": [
+          "awaySpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0HC87687559N50_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "away",
+           "betType": "straight",
+           "betDetails": "Spread:LAZ-0.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "+155"
+       },
+       "close": {
+        "odds": "+225",
+        "link": {
+         "rel": [
+          "home",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0ML87687433_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "home",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "+140"
+       },
+       "close": {
+        "odds": "+100",
+        "link": {
+         "rel": [
+          "away",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0ML87687433_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "away",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+240"
+       },
+       "close": {
+        "odds": "+270",
+        "link": {
+         "rel": [
+          "draw",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195809%3Foutcomes%3D0ML87687433_2",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875014,
+           "betSide": "draw",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      }
+     },
+     "details": "LAZ +100"
+    }
+   ],
+   "tv": [
+    {
+     "market": "national",
+     "names": [
+      "Paramount+"
+     ]
+    }
+   ],
+   "arbitri": null,
+   "spettatori": null,
+   "eventi": [],
+   "formazioni": [
+    {
+     "homeAway": "home",
+     "winner": false,
+     "team": {
+      "id": "109",
+      "abbreviation": "FIO",
+      "displayName": "Fiorentina",
+      "color": "4c1d84",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/109.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     }
+    },
+    {
+     "homeAway": "away",
+     "winner": false,
+     "team": {
+      "id": "112",
+      "abbreviation": "LAZ",
+      "displayName": "Lazio",
+      "color": "74bde7",
+      "alternateColor": "FFFFFF",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-01-04T17:49Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/112.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-01-04T17:53Z"
+       }
+      ]
+     }
+    }
+   ],
+   "statisticheSquadre": [
+    {
+     "team": {
+      "id": "109",
+      "uid": "s:600~t:109",
+      "slug": "ita.fiorentina",
+      "location": "Fiorentina",
+      "name": "Fiorentina",
+      "abbreviation": "FIO",
+      "displayName": "Fiorentina",
+      "shortDisplayName": "Fiorentina",
+      "color": "4c1d84",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-13",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "21",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "16",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "34",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 1,
+     "homeAway": "home"
+    },
+    {
+     "team": {
+      "id": "112",
+      "uid": "s:600~t:112",
+      "slug": "ita.lazio_rome",
+      "location": "Lazio",
+      "name": "Lazio",
+      "abbreviation": "LAZ",
+      "displayName": "Lazio",
+      "shortDisplayName": "Lazio",
+      "color": "74bde7",
+      "alternateColor": "FFFFFF",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "25",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "40",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "32",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "15",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 2,
+     "homeAway": "away"
+    }
+   ],
+   "commento": null,
+   "link": "https://www.espn.com/soccer/match/_/gameId/401875014/lazio-fiorentina"
+  },
+  {
+   "id": "401875042",
+   "nome": "Venezia at Torino",
+   "kickoff": "2027-01-02T14:00:00.000Z",
+   "oraLocale": "15:00",
+   "stato": "da_giocare",
+   "statoEspn": "Scheduled",
+   "minuto": "0'",
+   "periodo": null,
+   "stadio": "Stadio Olimpico Grande Torino",
+   "citta": "Torino",
+   "casa": {
+    "id": "239",
+    "nome": "Torino",
+    "sigla": "TOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "WDDLL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "5-4-7"
+     }
+    ],
+    "statistiche": []
+   },
+   "trasferta": {
+    "id": "17530",
+    "nome": "Venezia",
+    "sigla": "VEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LDWDL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "3-2-11"
+     }
+    ],
+    "statistiche": []
+   },
+   "quote": [
+    {
+     "overUnder": 2.5,
+     "link": {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false,
+      "isHidden": false
+     },
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1
+     },
+     "drawOdds": {
+      "moneyLine": 215,
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0ML87687430_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "isHidden": false
+      }
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o2.5",
+        "odds": "-110"
+       },
+       "close": {
+        "line": "o2.5",
+        "odds": "+100",
+        "link": {
+         "rel": [
+          "over",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0OU87687520O250_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "over",
+           "betType": "straight",
+           "betDetails": "Over:2.5"
+          }
+         }
+        }
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u2.5",
+        "odds": "-125"
+       },
+       "close": {
+        "line": "u2.5",
+        "odds": "-125",
+        "link": {
+         "rel": [
+          "under",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0OU87687520U250_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "under",
+           "betType": "straight",
+           "betDetails": "Under:2.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "-0.5",
+        "odds": "+115"
+       },
+       "close": {
+        "line": "-0.5",
+        "odds": "+115",
+        "link": {
+         "rel": [
+          "homeSpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0HC87687525N50_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "home",
+           "betType": "straight",
+           "betDetails": "Spread:TOR-0.5"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "line": "+0.5",
+        "odds": "-180"
+       },
+       "close": {
+        "line": "+0.5",
+        "odds": "-165",
+        "link": {
+         "rel": [
+          "awaySpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0HC87687525P50_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "away",
+           "betType": "straight",
+           "betDetails": "Spread:VEN+0.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "+125"
+       },
+       "close": {
+        "odds": "+120",
+        "link": {
+         "rel": [
+          "home",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0ML87687430_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "home",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "+190"
+       },
+       "close": {
+        "odds": "+220",
+        "link": {
+         "rel": [
+          "away",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0ML87687430_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "away",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+220"
+       },
+       "close": {
+        "odds": "+215",
+        "link": {
+         "rel": [
+          "draw",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195808%3Foutcomes%3D0ML87687430_2",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875042,
+           "betSide": "draw",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      }
+     },
+     "details": "TOR +120"
+    }
+   ],
+   "tv": [
+    {
+     "market": "national",
+     "names": [
+      "Paramount+"
+     ]
+    }
+   ],
+   "arbitri": null,
+   "spettatori": null,
+   "eventi": [],
+   "formazioni": [
+    {
+     "homeAway": "home",
+     "winner": false,
+     "team": {
+      "id": "239",
+      "abbreviation": "TOR",
+      "displayName": "Torino",
+      "color": "9f0000",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/239.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     }
+    },
+    {
+     "homeAway": "away",
+     "winner": false,
+     "team": {
+      "id": "17530",
+      "abbreviation": "VEN",
+      "displayName": "Venezia",
+      "color": "000000",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2023-01-14T04:21Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/17530.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2023-01-14T04:22Z"
+       }
+      ]
+     }
+    }
+   ],
+   "statisticheSquadre": [
+    {
+     "team": {
+      "id": "239",
+      "uid": "s:600~t:239",
+      "slug": "ita.torino",
+      "location": "Torino",
+      "name": "Torino",
+      "abbreviation": "TOR",
+      "displayName": "Torino",
+      "shortDisplayName": "Torino",
+      "color": "9f0000",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-3",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "22",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "15",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "25",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 1,
+     "homeAway": "home"
+    },
+    {
+     "team": {
+      "id": "17530",
+      "uid": "s:600~t:17530",
+      "slug": "f.b.c_unione_venezia",
+      "location": "Venezia",
+      "name": "Venezia",
+      "abbreviation": "VEN",
+      "displayName": "Venezia",
+      "shortDisplayName": "Venezia",
+      "color": "000000",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-17",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "11",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "10",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "28",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 2,
+     "homeAway": "away"
+    }
+   ],
+   "commento": null,
+   "link": "https://www.espn.com/soccer/match/_/gameId/401875042/venezia-torino"
+  },
+  {
+   "id": "401875076",
+   "nome": "Frosinone at AS Roma",
+   "kickoff": "2027-01-02T17:00:00.000Z",
+   "oraLocale": "18:00",
+   "stato": "da_giocare",
+   "statoEspn": "Scheduled",
+   "minuto": "0'",
+   "periodo": null,
+   "stadio": "Olimpico",
+   "citta": "Roma",
+   "casa": {
+    "id": "104",
+    "nome": "AS Roma",
+    "sigla": "ROMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LLDLW",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "10-3-3"
+     }
+    ],
+    "statistiche": []
+   },
+   "trasferta": {
+    "id": "4057",
+    "nome": "Frosinone",
+    "sigla": "FRO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "LWDWL",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "8-3-5"
+     }
+    ],
+    "statistiche": []
+   },
+   "quote": [
+    {
+     "overUnder": 4.5,
+     "link": {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false,
+      "isHidden": false
+     },
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1
+     },
+     "drawOdds": {
+      "moneyLine": 425,
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0ML87687429_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "isHidden": false
+      }
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o3.5",
+        "odds": "-155"
+       },
+       "close": {
+        "line": "o4.5",
+        "odds": "+105",
+        "link": {
+         "rel": [
+          "over",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0OU87687486O450_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "over",
+           "betType": "straight",
+           "betDetails": "Over:4.5"
+          }
+         }
+        }
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u3.5",
+        "odds": "+115"
+       },
+       "close": {
+        "line": "u4.5",
+        "odds": "-130",
+        "link": {
+         "rel": [
+          "under",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0OU87687486U450_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "under",
+           "betType": "straight",
+           "betDetails": "Under:4.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "-1.5",
+        "odds": "-115"
+       },
+       "close": {
+        "line": "-1.5",
+        "odds": "-105",
+        "link": {
+         "rel": [
+          "homeSpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0HC87687491N150_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "home",
+           "betType": "straight",
+           "betDetails": "Spread:ROMA-1.5"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "line": "+1.5",
+        "odds": "-135"
+       },
+       "close": {
+        "line": "+1.5",
+        "odds": "-130",
+        "link": {
+         "rel": [
+          "awaySpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0HC87687491P150_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "away",
+           "betType": "straight",
+           "betDetails": "Spread:FRO+1.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "-260"
+       },
+       "close": {
+        "odds": "-230",
+        "link": {
+         "rel": [
+          "home",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0ML87687429_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "home",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "+450"
+       },
+       "close": {
+        "odds": "+425",
+        "link": {
+         "rel": [
+          "away",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0ML87687429_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "away",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+400"
+       },
+       "close": {
+        "odds": "+425",
+        "link": {
+         "rel": [
+          "draw",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195807%3Foutcomes%3D0ML87687429_2",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401875076,
+           "betSide": "draw",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      }
+     },
+     "details": "ROMA -230"
+    }
+   ],
+   "tv": [
+    {
+     "market": "national",
+     "names": [
+      "Paramount+"
+     ]
+    }
+   ],
+   "arbitri": null,
+   "spettatori": null,
+   "eventi": [],
+   "formazioni": [
+    {
+     "homeAway": "home",
+     "winner": false,
+     "team": {
+      "id": "104",
+      "abbreviation": "ROMA",
+      "displayName": "AS Roma",
+      "color": "990a2c",
+      "alternateColor": "F5F3E5",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-01-04T17:49Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/104.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-01-04T17:53Z"
+       }
+      ]
+     }
+    },
+    {
+     "homeAway": "away",
+     "winner": false,
+     "team": {
+      "id": "4057",
+      "abbreviation": "FRO",
+      "displayName": "Frosinone",
+      "color": "FACF08",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/4057.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     }
+    }
+   ],
+   "statisticheSquadre": [
+    {
+     "team": {
+      "id": "104",
+      "uid": "s:600~t:104",
+      "slug": "ita.as_roma",
+      "location": "AS Roma",
+      "name": "AS Roma",
+      "abbreviation": "ROMA",
+      "displayName": "AS Roma",
+      "shortDisplayName": "AS Roma",
+      "color": "990a2c",
+      "alternateColor": "F5F3E5",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "24",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "41",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "29",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "17",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 1,
+     "homeAway": "home"
+    },
+    {
+     "team": {
+      "id": "4057",
+      "uid": "s:600~t:4057",
+      "slug": "ita.frosinone",
+      "location": "Frosinone",
+      "name": "Frosinone",
+      "abbreviation": "FRO",
+      "displayName": "Frosinone",
+      "shortDisplayName": "Frosinone",
+      "color": "FACF08",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "5",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "37",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "26",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "32",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 2,
+     "homeAway": "away"
+    }
+   ],
+   "commento": null,
+   "link": "https://www.espn.com/soccer/match/_/gameId/401875076/frosinone-as-roma"
+  },
+  {
+   "id": "401874986",
+   "nome": "AC Milan at Monza",
+   "kickoff": "2027-01-02T19:45:00.000Z",
+   "oraLocale": "20:45",
+   "stato": "da_giocare",
+   "statoEspn": "Scheduled",
+   "minuto": "0'",
+   "periodo": null,
+   "stadio": "U-Power Stadium",
+   "citta": "Monza",
+   "casa": {
+    "id": "4007",
+    "nome": "Monza",
+    "sigla": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "WWWLW",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "6-1-9"
+     }
+    ],
+    "statistiche": []
+   },
+   "trasferta": {
+    "id": "103",
+    "nome": "AC Milan",
+    "sigla": "MIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "gol": 0,
+    "vincente": false,
+    "forma": "DDWWW",
+    "record": [
+     {
+      "tipo": "All Splits",
+      "valore": "10-5-1"
+     }
+    ],
+    "statistiche": []
+   },
+   "quote": [
+    {
+     "overUnder": 2.5,
+     "link": {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false,
+      "isHidden": false
+     },
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1
+     },
+     "drawOdds": {
+      "moneyLine": 265,
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0ML87687432_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "isHidden": false
+      }
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o2.5",
+        "odds": "-135"
+       },
+       "close": {
+        "line": "o2.5",
+        "odds": "-130",
+        "link": {
+         "rel": [
+          "over",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0OU87687588O250_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "over",
+           "betType": "straight",
+           "betDetails": "Over:2.5"
+          }
+         }
+        }
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u2.5",
+        "odds": "-105"
+       },
+       "close": {
+        "line": "u2.5",
+        "odds": "+105",
+        "link": {
+         "rel": [
+          "under",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0OU87687588U250_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "under",
+           "betType": "straight",
+           "betDetails": "Under:2.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "+0.5",
+        "odds": "+105"
+       },
+       "close": {
+        "line": "+0.5",
+        "odds": "-105",
+        "link": {
+         "rel": [
+          "homeSpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0HC87687593P50_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "home",
+           "betType": "straight",
+           "betDetails": "Spread:MON+0.5"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "line": "-0.5",
+        "odds": "-160"
+       },
+       "close": {
+        "line": "-0.5",
+        "odds": "-135",
+        "link": {
+         "rel": [
+          "awaySpread",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0HC87687593N50_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "away",
+           "betType": "straight",
+           "betDetails": "Spread:MIL-0.5"
+          }
+         }
+        }
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "+340"
+       },
+       "close": {
+        "odds": "+300",
+        "link": {
+         "rel": [
+          "home",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0ML87687432_1",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "home",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "-155"
+       },
+       "close": {
+        "odds": "-125",
+        "link": {
+         "rel": [
+          "away",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0ML87687432_3",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "away",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+265"
+       },
+       "close": {
+        "odds": "+265",
+        "link": {
+         "rel": [
+          "draw",
+          "bets"
+         ],
+         "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35195810%3Foutcomes%3D0ML87687432_2",
+         "tracking": {
+          "campaign": "betting-integrations",
+          "tags": {
+           "league": "ita.1",
+           "sport": "soccer",
+           "gameId": 401874986,
+           "betSide": "draw",
+           "betType": "straight"
+          }
+         }
+        }
+       }
+      }
+     },
+     "details": "MIL -125"
+    }
+   ],
+   "tv": [
+    {
+     "market": "national",
+     "names": [
+      "Paramount+"
+     ]
+    }
+   ],
+   "arbitri": null,
+   "spettatori": null,
+   "eventi": [],
+   "formazioni": [
+    {
+     "homeAway": "home",
+     "winner": false,
+     "team": {
+      "id": "4007",
+      "abbreviation": "MON",
+      "displayName": "Monza",
+      "color": "C8142F",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2020-09-22T18:26Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/4007.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2020-09-22T18:27Z"
+       }
+      ]
+     }
+    },
+    {
+     "homeAway": "away",
+     "winner": false,
+     "team": {
+      "id": "103",
+      "abbreviation": "MIL",
+      "displayName": "AC Milan",
+      "color": "e4002b",
+      "alternateColor": "ffffff",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-01-04T17:49Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-01-04T17:53Z"
+       }
+      ]
+     }
+    }
+   ],
+   "statisticheSquadre": [
+    {
+     "team": {
+      "id": "4007",
+      "uid": "s:600~t:4007",
+      "slug": "ita.monza",
+      "location": "Monza",
+      "name": "Monza",
+      "abbreviation": "MON",
+      "displayName": "Monza",
+      "shortDisplayName": "Monza",
+      "color": "C8142F",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "-5",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "26",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "16",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "31",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 1,
+     "homeAway": "home"
+    },
+    {
+     "team": {
+      "id": "103",
+      "uid": "s:600~t:103",
+      "slug": "ita.ac_milan",
+      "location": "AC Milan",
+      "name": "AC Milan",
+      "abbreviation": "MIL",
+      "displayName": "AC Milan",
+      "shortDisplayName": "Milan",
+      "color": "e4002b",
+      "alternateColor": "ffffff",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+     },
+     "statistics": [
+      {
+       "name": "goalDifference",
+       "displayValue": "16",
+       "label": "Goal Difference"
+      },
+      {
+       "name": "totalGoals",
+       "displayValue": "32",
+       "label": "Total Goals"
+      },
+      {
+       "name": "goalAssists",
+       "displayValue": "21",
+       "label": "Assists"
+      },
+      {
+       "name": "goalsConceded",
+       "displayValue": "16",
+       "label": "Goals Against"
+      }
+     ],
+     "displayOrder": 2,
+     "homeAway": "away"
+    }
+   ],
+   "commento": null,
+   "link": "https://www.espn.com/soccer/match/_/gameId/401874986/ac-milan-monza"
+  }
+ ]
 }
